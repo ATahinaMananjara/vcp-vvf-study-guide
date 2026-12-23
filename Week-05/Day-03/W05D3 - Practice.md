@@ -36,7 +36,7 @@ Choose a supporting check below if time permits. Save one artifact and the befor
 
 - [ ] Inspect the Backup page and record the last successful job if available. Draft a recovery sequence using the appliance installer and an external backup. Record no secrets.
 
-- [ ] Inspect the assigned product and expiration in vCenter 8 without recording keys. Diagram connected registration and disconnected file exchange using [Broadcom guidance](https://knowledge.broadcom.com/external/article/437250/upgrade-path-from-vsphere-8x-to-vmware.html).
+- [ ] Inspect the assigned product and expiration in vCenter 8 without recording keys. Diagram connected registration and disconnected file exchange using [Broadcom guidance](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/licensing/licensing-overview.html).
 
 ## 20 min · Check yourself
 

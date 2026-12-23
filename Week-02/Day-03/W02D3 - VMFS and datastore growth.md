@@ -78,7 +78,7 @@ Follow one arrow at a time. Explain whether it represents data flow, control or 
 
 **vSphere 8 lab.** Use a supported training environment. For unavailable features use the case and label the result simulated.
 
-**Reading** · [Broadcom exam guide](https://docs.broadcom.com/docs/vmware-vsphere-foundation-administrator-exam-guide) · [Vendor reference or worked support case](https://knowledge.broadcom.com/external/article/400844/the-reported-capacity-of-a-vmfs-datastor.html) · [[Blueprint evidence map]]
+**Reading** · [Broadcom exam guide](https://docs.broadcom.com/docs/vmware-vsphere-foundation-administrator-exam-guide) · [vSphere VMFS Datastore Concepts and Operations](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vsphere-storage/working-with-datastores-in-vsphere-storage-environment/vsphere-vmfs-datastore-concepts-and-operations.html) · [Rescan Operations for ESX Storage](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vsphere-storage/managing-esxi-storage-devices/rescan-operations-for-esxi-storage.html) · [[Blueprint evidence map]]
 
 ## Continue
 

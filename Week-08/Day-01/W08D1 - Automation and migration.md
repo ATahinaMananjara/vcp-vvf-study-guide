@@ -84,7 +84,7 @@ Follow one arrow at a time. Explain whether it represents data flow, control or 
 
 **Mixed lab.** vSphere 8 supports the inventory checks. Use the workbook for missing Supervisor, monitoring or Orchestrator infrastructure.
 
-**Reading** · [Broadcom exam guide](https://docs.broadcom.com/docs/vmware-vsphere-foundation-administrator-exam-guide) · [Vendor reference or worked support case](https://knowledge.broadcom.com/external/article/345984/aria-automation-orchestrator-8x-workflow.html) · [[Blueprint evidence map]]
+**Reading** · [Broadcom exam guide](https://docs.broadcom.com/docs/vmware-vsphere-foundation-administrator-exam-guide) · [vSphere Virtual Machines Migration](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vcenter-and-host-management/migrating-virtual-machines.html) · [Key Workflow Concepts](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/configuration-of-vmware-cloud-foundation-operations-orchestrator/developing-workflows-with-vcf-operations-orchestrator/vcfoo-key-workflow-concepts.html) · [[Blueprint evidence map]]
 
 ## Continue
 

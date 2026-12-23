@@ -54,4 +54,4 @@ For each component record present build, approved target, dependency, supported 
 
 Stop at step 2. Resolve placement and capacity, repeat the precheck and verify one complete recovery before proceeding. A backup of one component is not a rollback plan for the whole environment.
 
-[VVF 9 overview](https://blogs.vmware.com/cloud-foundation/2025/06/17/now-available-vmware-vsphere-foundation-9-0/) · [Licensing](https://knowledge.broadcom.com/external/article/437250/upgrade-path-from-vsphere-8x-to-vmware.html) · [Compatibility guide](https://compatibilityguide.broadcom.com/) · [Broadcom documentation](https://techdocs.broadcom.com/)
+[VVF 9 overview](https://blogs.vmware.com/cloud-foundation/2025/06/17/now-available-vmware-vsphere-foundation-9-0/) · [Licensing](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/licensing/licensing-overview.html) · [Compatibility guide](https://compatibilityguide.broadcom.com/) · [Broadcom documentation](https://techdocs.broadcom.com/)

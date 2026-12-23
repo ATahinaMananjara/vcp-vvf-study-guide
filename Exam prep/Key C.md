@@ -4,7 +4,7 @@ Count one point only for the exact selection. Record incorrect and uncertain cho
 
 ## 1 · A
 
-Objective 4.2 · [[W05D2 - Identity and authorization]] · [Technical reading](https://knowledge.broadcom.com/external/article/379446/failure-to-create-new-vapp-on-vcenter-or.html)
+Objective 4.2 · [[W05D2 - Identity and authorization]] · Reading: [Understanding Authorization in vSphere](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vsphere-security/vsphere-permissions-and-user-management-tasks/understanding-authorization-in-vsphere.html)
 
 - **A · Negative access check** — Use this to demonstrate that a training operator cannot alter a production VM.
 - **B · Least privilege** — Use this to choose the narrowest rights and scope that allow a task.
@@ -13,7 +13,7 @@ Objective 4.2 · [[W05D2 - Identity and authorization]] · [Technical reading](h
 
 ## 2 · B
 
-Objective 2.3 · [[W03D5 - Efficiency and capacity]] · [Technical reading](https://knowledge.broadcom.com/external/article/437250/upgrade-path-from-vsphere-8x-to-vmware.html)
+Objective 2.3 · [[W03D5 - Efficiency and capacity]] · Reading: [vSAN Space Efficiency Features](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/vsan-deployment-administration-and-monitoring/administering-vmware-vsan/increasing-space-efficiency-in-a-vsan-cluster/vsan-space-efficiency-features.html) · [About Reserved Capacity in vSAN Cluster](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/vsan-deployment-administration-and-monitoring/vsan-monitoring-and-troubleshooting/monitor-the-vsan-cluster/about-reserved-capacity-in-vsan-cluster.html)
 
 - **A · Thin provisioning** — Use this to allocate additional backing space only as writes occur.
 - **B · Compression** — Use this to encode repetitive content in fewer bytes.
@@ -22,7 +22,7 @@ Objective 2.3 · [[W03D5 - Efficiency and capacity]] · [Technical reading](http
 
 ## 3 · B, C
 
-Objective 4.1 · [[W08D2 - Tenant and monitoring capstone]] · [Technical reading](https://knowledge.broadcom.com/external/article/435635)
+Objective 4.1 · [[W08D2 - Tenant and monitoring capstone]] · Reading: [Troubleshooting Networking](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/vsphere-supervisor-installation-and-configuration/troubleshooting-vsphere-with-kubernetes/troubleshooting-networking.html) · [Cloud Proxy Troubleshooting](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/fleet-management/collecting-data-with-cloud-proxies-in-vrealize-operations-cloud/cloud-proxy-troubleshooting.html)
 
 - **A · Admission event** — Use this to identify the precise quota that rejected a request.
 - **B · Fresh event search** — Use this to demonstrate renewed ingestion after the repair.
@@ -31,7 +31,7 @@ Objective 4.1 · [[W08D2 - Tenant and monitoring capstone]] · [Technical readin
 
 ## 4 · D
 
-Objective 4.3 · [[W06D3 - Correlate metrics and logs]] · [Technical reading](https://knowledge.broadcom.com/external/article/391338/pdf-reports-from-vcf-operations-shows-in.html)
+Objective 4.3 · [[W06D3 - Correlate metrics and logs]] · Reading: [Viewing Metrics and Properties](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/infrastructure-operations/metric-property-and-alert-definitions.html) · [Troubleshooting Log Analysis and Log Collection](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/infrastructure-operations/log-analysis/troubleshooting-log-analysis.html)
 
 - **A · Object identifier** — Use this to correlate a renamed VM with earlier observations.
 - **B · Property** — Use this to record an object’s configured processor count.
@@ -40,7 +40,7 @@ Objective 4.3 · [[W06D3 - Correlate metrics and logs]] · [Technical reading](h
 
 ## 5 · D
 
-Objective 4.2 · [[W05D2 - Identity and authorization]] · [Technical reading](https://knowledge.broadcom.com/external/article/379446/failure-to-create-new-vapp-on-vcenter-or.html)
+Objective 4.2 · [[W05D2 - Identity and authorization]] · Reading: [Understanding Authorization in vSphere](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vsphere-security/vsphere-permissions-and-user-management-tasks/understanding-authorization-in-vsphere.html)
 
 - **A · Identity source** — Use this to make a supported corporate directory available for authentication.
 - **B · Permission** — Use this to bind a principal and a set of rights to a specific inventory object.
@@ -49,7 +49,7 @@ Objective 4.2 · [[W05D2 - Identity and authorization]] · [Technical reading](h
 
 ## 6 · D
 
-Objective 2.4 · [[W02D1 - Packet path and security]] · [Technical reading](https://knowledge.broadcom.com/external/article/311724)
+Objective 2.4 · [[W02D1 - Packet path and security]] · Reading: [What is Security Policy](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vsphere-networking/networking-policies/security-policy.html) · [VLAN Configuration](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vsphere-networking/isolate-network-traffic-by-using-vlans/vlan-configuration.html)
 
 - **A · Forged Transmits** — Use this to reject outgoing frames whose source differs from the effective MAC.
 - **B · Promiscuous mode** — Use this to allow an approved analyzer to observe other eligible traffic on the port group.
@@ -58,7 +58,7 @@ Objective 2.4 · [[W02D1 - Packet path and security]] · [Technical reading](htt
 
 ## 7 · B
 
-Objective 2.5 · [[W04D1 - Supervisor and VKS]] · [Technical reading](https://blogs.vmware.com/cloud-foundation/2025/06/17/kubernetes-on-vmware-cloud-foundation-9-0-a-single-platform-for-all-workloads/)
+Objective 2.5 · [[W04D1 - Supervisor and VKS]] · Reading: [vSphere Supervisor Concepts](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/vsphere-supervisor-installation-and-configuration/vsphere-supervisor-concepts.html) · [vSphere Kubernetes Service on vSphere](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/vks-on-vsphere.html)
 
 - **A · Container runtime** — Use this to start a container from an image on the selected worker.
 - **B · Container image** — Use this to package application code and dependencies into a versioned artifact.
@@ -67,7 +67,7 @@ Objective 2.5 · [[W04D1 - Supervisor and VKS]] · [Technical reading](https://b
 
 ## 8 · D
 
-Objective 4.3 · [[W07D3 - Cost allocation]] · [Technical reading](https://knowledge.broadcom.com/external/article/416064/how-to-enable-cost-drivers-allocation-mo.html)
+Objective 4.3 · [[W07D3 - Cost allocation]] · Reading: [Overview of Cost Drivers](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/cost-and-capacity-management/business-management/overview-of-cost-drivers.html)
 
 - **A · Consumption rate** — Use this to price the measured resource units actually used.
 - **B · Allocation rate** — Use this to price contracted CPU capacity independent of actual use.
@@ -76,7 +76,7 @@ Objective 4.3 · [[W07D3 - Cost allocation]] · [Technical reading](https://know
 
 ## 9 · C
 
-Objective 2.1 · [[W01D1 - Host and appliance]] · [Technical reading](https://blogs.vmware.com/cloud-foundation/2025/06/17/now-available-vmware-vsphere-foundation-9-0/)
+Objective 2.1 · [[W01D1 - Host and appliance]] · Reading: [Getting Started with vSphere Foundation](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/overview-of-vmware-cloud-foundation-9/getting-started-with-vsphere-foundation.html) · [vSphere Single Host Management - VMware Host Client](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vsphere-single-host-management-vmware-host-client.html)
 
 - **A · Virtual disk** — Use this to retain a guest filesystem across power cycles.
 - **B · Virtual NIC** — Use this to give a guest an Ethernet endpoint.
@@ -85,7 +85,7 @@ Objective 2.1 · [[W01D1 - Host and appliance]] · [Technical reading](https://b
 
 ## 10 · B
 
-Objective 4.4 · [[W08D1 - Automation and migration]] · [Technical reading](https://knowledge.broadcom.com/external/article/345984/aria-automation-orchestrator-8x-workflow.html)
+Objective 4.4 · [[W08D1 - Automation and migration]] · Reading: [vSphere Virtual Machines Migration](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vcenter-and-host-management/migrating-virtual-machines.html) · [Key Workflow Concepts](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/configuration-of-vmware-cloud-foundation-operations-orchestrator/developing-workflows-with-vcf-operations-orchestrator/vcfoo-key-workflow-concepts.html)
 
 - **A · Postcondition** — Use this to verify that the expected machine and tags exist after execution.
 - **B · Request identifier** — Use this to correlate retries with the original provisioning operation.
@@ -94,7 +94,7 @@ Objective 4.4 · [[W08D1 - Automation and migration]] · [Technical reading](htt
 
 ## 11 · B
 
-Objective 2.5 · [[W04D1 - Supervisor and VKS]] · [Technical reading](https://blogs.vmware.com/cloud-foundation/2025/06/17/kubernetes-on-vmware-cloud-foundation-9-0-a-single-platform-for-all-workloads/)
+Objective 2.5 · [[W04D1 - Supervisor and VKS]] · Reading: [vSphere Supervisor Concepts](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/vsphere-supervisor-installation-and-configuration/vsphere-supervisor-concepts.html) · [vSphere Kubernetes Service on vSphere](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/vks-on-vsphere.html)
 
 - **A · Scheduler** — Use this to assign pending pods to eligible nodes.
 - **B · Deployment** — Use this to declare a rolling update of stateless application replicas.
@@ -103,7 +103,7 @@ Objective 2.5 · [[W04D1 - Supervisor and VKS]] · [Technical reading](https://b
 
 ## 12 · A
 
-Objective 2.5 · [[W04D3 - Namespace access]] · [Technical reading](https://knowledge.broadcom.com/external/article/424898/how-to-configure-kubernetes-rbac-for-vks.html)
+Objective 2.5 · [[W04D3 - Namespace access]] · Reading: [Configuring and Managing vSphere Namespaces](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/vsphere-supervisor-installation-and-configuration/configuring-and-managing-vsphere-namespaces.html) · [Set Resource Limits to a vSphere Namespace](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/vsphere-supervisor-installation-and-configuration/configuring-and-managing-vsphere-namespaces/set-resource-limits-to-a-vsphere-namespace.html)
 
 - **A · PersistentVolumeClaim** — Use this to request 20 GiB of durable storage from a workload namespace.
 - **B · PersistentVolume** — Use this to represent the cluster storage resource bound to the request.
@@ -112,7 +112,7 @@ Objective 2.5 · [[W04D3 - Namespace access]] · [Technical reading](https://kno
 
 ## 13 · A
 
-Objective 4.3 · [[W07D2 - Policies and thresholds]] · [Technical reading](https://knowledge.broadcom.com/external/article/463241/vcf-operations-triggers-recurring-esxi-h.html)
+Objective 4.3 · [[W07D2 - Policies and thresholds]] · Reading: [Alert Definitions in VCF Operations](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/infrastructure-operations/configuring-alerts-and-actions/alert-definitions.html) · [Symptom Definitions in VCF Operations](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/infrastructure-operations/configuring-alerts-and-actions/symptom-definitions.html)
 
 - **A · Symptom** — Use this to express a threshold violation maintained across samples.
 - **B · Recommendation** — Use this to suggest an operator response to a detected issue.
@@ -121,7 +121,7 @@ Objective 4.3 · [[W07D2 - Policies and thresholds]] · [Technical reading](http
 
 ## 14 · A
 
-Objective 4.3 · [[W07D5 - Guest visibility and compliance]] · [Technical reading](https://knowledge.broadcom.com/external/article/453997/service-discovery-failing-for-builtin-an.html)
+Objective 4.3 · [[W07D5 - Guest visibility and compliance]] · Reading: [Discovering Services and Applications using the Service Discovery Adapter](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/workload-monitoring-and-observability/about-service-discovery.html) · [How To Configure Compliance Benchmarks](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/security-and-compliance/viewing-and-configuring-compliance/how-to-configure-compliance-benchmarks.html)
 
 - **A · Hardening benchmark** — Use this to define a set of expected security controls.
 - **B · Application metric** — Use this to observe customer transaction response time.
@@ -130,7 +130,7 @@ Objective 4.3 · [[W07D5 - Guest visibility and compliance]] · [Technical readi
 
 ## 15 · C
 
-Objective 2.2 · [[W01D5 - Templates and encryption]] · [Technical reading](https://knowledge.broadcom.com/external/article/386700/error-on-trying-to-addreplicate-an-encry.html)
+Objective 2.2 · [[W01D5 - Templates and encryption]] · Reading: [Virtual Machine Encryption](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vsphere-security/virtual-machine-encryption.html) · [Using Content Libraries](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vsphere-virtual-machine-administration/using-content-libraries.html)
 
 - **A · Opportunistic encrypted vMotion** — Use this to prefer encryption but allow migration when unavailable.
 - **B · Native Key Provider backup** — Use this to recover key material after a management system loss.
@@ -139,7 +139,7 @@ Objective 2.2 · [[W01D5 - Templates and encryption]] · [Technical reading](htt
 
 ## 16 · A
 
-Objective 4.1 · [[W05D1 - VVF deployment]] · [Technical reading](https://knowledge.broadcom.com/external/article/414456/vcf-900-deployment-fails-with-vcf-instal.html)
+Objective 4.1 · [[W05D1 - VVF deployment]] · Reading: [What is the VMware Cloud Foundation Installer?](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/deployment/what-is-the-vcf-installer-.html)
 
 - **A · VCF Operations** — Use this to forecast exhaustion across several managed clusters.
 - **B · VCF Operations for Logs** — Use this to search raw infrastructure events across hosts.
@@ -148,7 +148,7 @@ Objective 4.1 · [[W05D1 - VVF deployment]] · [Technical reading](https://knowl
 
 ## 17 · C, D
 
-Objective 4.3 · [[W06D1 - Analytics architecture]] · [Technical reading](https://knowledge.broadcom.com/external/article/420386)
+Objective 4.3 · [[W06D1 - Analytics architecture]] · Reading: [Collecting Data with Cloud Proxy in VCF Operations](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/fleet-management/collecting-data-with-cloud-proxies-in-vrealize-operations-cloud.html)
 
 - **A · Adapter instance** — Use this to define how an integration connects to one managed source.
 - **B · Cloud proxy** — Use this to collect data near remote endpoints across a site boundary.
@@ -157,7 +157,7 @@ Objective 4.3 · [[W06D1 - Analytics architecture]] · [Technical reading](https
 
 ## 18 · B
 
-Objective 4.2 · [[W05D5 - Host configuration and lifecycle]] · [Technical reading](https://knowledge.broadcom.com/external/article/379388/managing-esx-host-lifecycle-operations-w.html)
+Objective 4.2 · [[W05D5 - Host configuration and lifecycle]] · Reading: [How to Use vSphere Lifecycle Manager Images](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/managing-host-and-cluster-lifecycle/using-images-to-install-and-update-esxi-hosts-and-clusters.html)
 
 - **A · Compliance scan** — Use this to identify installed packages that differ from the chosen target.
 - **B · Remediation** — Use this to bring a host to the approved target state.
@@ -166,7 +166,7 @@ Objective 4.2 · [[W05D5 - Host configuration and lifecycle]] · [Technical read
 
 ## 19 · C, D
 
-Objective 2.3 · [[W02D4 - iSCSI and multipathing]] · [Technical reading](https://knowledge.broadcom.com/external/article/311035/iscsi-connection-flapping-between-offlin.html)
+Objective 2.3 · [[W02D4 - iSCSI and multipathing]] · Reading: [Understanding Multipathing and Failover in the ESX Environment](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vsphere-storage/understanding-multipathing-and-failover-in-the-esxi-environment.html) · [Using ESX with iSCSI SAN](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vsphere-storage/using-esxi-with-iscsi-san.html)
 
 - **A · Path selection policy** — Use this to determine how a multipathing plugin chooses among working routes.
 - **B · Path state** — Use this to identify a route currently unavailable for I/O.
@@ -175,7 +175,7 @@ Objective 2.3 · [[W02D4 - iSCSI and multipathing]] · [Technical reading](https
 
 ## 20 · A
 
-Objective 2.3 · [[W03D1 - Build a vSAN cluster]] · [Technical reading](https://knowledge.broadcom.com/external/article/405876/raid5-objects-not-immediately-converted.html)
+Objective 2.3 · [[W03D1 - Build a vSAN cluster]] · Reading: [Building a vSAN Cluster](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/vsan-deployment-administration-and-monitoring/vsan-planning-and-deployment/what-is-vsan/building-a-virtual-san-cluster.html) · [vSAN Terms and Definitions](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/vsan-deployment-administration-and-monitoring/vsan-planning-and-deployment/what-is-vsan/vsan-concepts/virtual-san-terms-and-definitions.html)
 
 - **A · vSAN VMkernel interface** — Use this to connect cluster peers for storage traffic.
 - **B · OSA cache device** — Use this to identify the device serving the cache role in a traditional disk group.
@@ -184,7 +184,7 @@ Objective 2.3 · [[W03D1 - Build a vSAN cluster]] · [Technical reading](https:/
 
 ## 21 · A
 
-Objective 4.2 · [[W05D4 - Certificate trust]] · [Technical reading](https://knowledge.broadcom.com/external/article/340180/virtual-volumes-and-vmware-certificate-a.html)
+Objective 4.2 · [[W05D4 - Certificate trust]] · Reading: [vSphere Security Certificates](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vsphere-authentication/vsphere-security-certificates.html) · [Managing Certificates in VMware vSphere Foundation](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/fleet-management/certificate-management-9-0/managing-certificates-in-vmware-vsphere-foundation.html)
 
 - **A · VMCA default issuance** — Use this to automate managed host certificates using the built-in issuing authority.
 - **B · Machine SSL replacement** — Use this to change the certificate presented by the vCenter endpoint alone.
@@ -193,7 +193,7 @@ Objective 4.2 · [[W05D4 - Certificate trust]] · [Technical reading](https://kn
 
 ## 22 · C
 
-Objective 2.3 · [[W02D3 - VMFS and datastore growth]] · [Technical reading](https://knowledge.broadcom.com/external/article/400844/the-reported-capacity-of-a-vmfs-datastor.html)
+Objective 2.3 · [[W02D3 - VMFS and datastore growth]] · Reading: [vSphere VMFS Datastore Concepts and Operations](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vsphere-storage/working-with-datastores-in-vsphere-storage-environment/vsphere-vmfs-datastore-concepts-and-operations.html) · [Rescan Operations for ESX Storage](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vsphere-storage/managing-esxi-storage-devices/rescan-operations-for-esxi-storage.html)
 
 - **A · VMFS expansion** — Use this to claim available space after the device already reports its larger size.
 - **B · Device rescan** — Use this to discover a LUN size change previously invisible to ESXi.
@@ -202,7 +202,7 @@ Objective 2.3 · [[W02D3 - VMFS and datastore growth]] · [Technical reading](ht
 
 ## 23 · A
 
-Objective 4.1 · [[W04D4 - Supervisor readiness]] · [Technical reading](https://knowledge.broadcom.com/external/article/444814/supervisor-activation-fails-due-to-ip-ra.html)
+Objective 4.1 · [[W04D4 - Supervisor readiness]] · Reading: [Troubleshooting Networking](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/vsphere-supervisor-installation-and-configuration/troubleshooting-vsphere-with-kubernetes/troubleshooting-networking.html)
 
 - **A · API authorization** — Use this to decide whether an identified caller may create a resource.
 - **B · API authentication** — Use this to establish the identity presented by a caller.
@@ -211,7 +211,7 @@ Objective 4.1 · [[W04D4 - Supervisor readiness]] · [Technical reading](https:/
 
 ## 24 · B, D
 
-Objective 2.4 · [[W02D2 - VMkernel and switching]] · [Technical reading](https://knowledge.broadcom.com/external/article/410376/creating-a-new-vmkernel-adapter-on-a-sta.html)
+Objective 2.4 · [[W02D2 - VMkernel and switching]] · Reading: [VMkernel Networking Layer](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vsphere-networking/setting-up-vmkernel-networking/the-vmkernel-networking-layer.html) · [Configure Load Balancing for NIC Teams](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/vsan-deployment-administration-and-monitoring/vsan-network-design/nic-teaming-failover-and-load-balancing/basic-nic-teaming/configure-load-balancing-for-nic-teams.html)
 
 - **A · Standard switch** — Use this to maintain switch configuration independently per host.
 - **B · LACP** — Use this to negotiate a physical bundle with a supported distributed switch.
@@ -220,7 +220,7 @@ Objective 2.4 · [[W02D2 - VMkernel and switching]] · [Technical reading](https
 
 ## 25 · A
 
-Objective 2.3 · [[W02D3 - VMFS and datastore growth]] · [Technical reading](https://knowledge.broadcom.com/external/article/400844/the-reported-capacity-of-a-vmfs-datastor.html)
+Objective 2.3 · [[W02D3 - VMFS and datastore growth]] · Reading: [vSphere VMFS Datastore Concepts and Operations](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vsphere-storage/working-with-datastores-in-vsphere-storage-environment/vsphere-vmfs-datastore-concepts-and-operations.html) · [Rescan Operations for ESX Storage](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vsphere-storage/managing-esxi-storage-devices/rescan-operations-for-esxi-storage.html)
 
 - **A · VMFS** — Use this to format a new shared block device with a cluster-aware filesystem.
 - **B · NFS** — Use this to mount a remote directory supplied by a NAS.
@@ -229,7 +229,7 @@ Objective 2.3 · [[W02D3 - VMFS and datastore growth]] · [Technical reading](ht
 
 ## 26 · A, D
 
-Objective 2.5 · [[W04D2 - Supervisor network design]] · [Technical reading](https://knowledge.broadcom.com/external/article/444814/supervisor-activation-fails-due-to-ip-ra.html)
+Objective 2.5 · [[W04D2 - Supervisor network design]] · Reading: [Configuring and Managing vSphere Zones](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/vsphere-supervisor-installation-and-configuration/configuring-and-managing-vsphere-zones.html) · [Deploying vSphere Supervisor with Foundation Load Balancer](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/vsphere-supervisor-installation-and-configuration/deploying-vsphere-supervisor-with-foundation-load-balancer.html)
 
 - **A · Virtual IP** — Use this to give clients one stable frontend address.
 - **B · Zone** — Use this to represent a deployment failure boundary for placement.
@@ -238,7 +238,7 @@ Objective 2.5 · [[W04D2 - Supervisor network design]] · [Technical reading](ht
 
 ## 27 · A, D
 
-Objective 4.3 · [[W06D5 - Content packs and dashboards]] · [Technical reading](https://knowledge.broadcom.com/external/article/463824/slowness-while-accessing-logs-dashboard.html)
+Objective 4.3 · [[W06D5 - Content packs and dashboards]] · Reading: [Dashboards in VCF Operations](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/infrastructure-operations/dashboards-and-widgets/using-dashboards.html) · [Configuring and Analyzing Logs](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/infrastructure-operations/log-analysis.html)
 
 - **A · Saved query** — Use this to reuse an investigation’s criteria against fresh messages.
 - **B · Dataset permissions** — Use this to control which underlying messages a viewer may inspect.
@@ -247,7 +247,7 @@ Objective 4.3 · [[W06D5 - Content packs and dashboards]] · [Technical reading]
 
 ## 28 · D
 
-Objective 2.2 · [[W01D5 - Templates and encryption]] · [Technical reading](https://knowledge.broadcom.com/external/article/386700/error-on-trying-to-addreplicate-an-encry.html)
+Objective 2.2 · [[W01D5 - Templates and encryption]] · Reading: [Virtual Machine Encryption](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vsphere-security/virtual-machine-encryption.html) · [Using Content Libraries](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vsphere-virtual-machine-administration/using-content-libraries.html)
 
 - **A · Subscribed library** — Use this to synchronize a catalog maintained by a remote publisher.
 - **B · Template** — Use this to maintain a reusable golden VM for new deployments.
@@ -256,7 +256,7 @@ Objective 2.2 · [[W01D5 - Templates and encryption]] · [Technical reading](htt
 
 ## 29 · B, D
 
-Objective 4.2 · [[W05D3 - Licensing and appliance protection]] · [Technical reading](https://knowledge.broadcom.com/external/article/437250/upgrade-path-from-vsphere-8x-to-vmware.html)
+Objective 4.2 · [[W05D3 - Licensing and appliance protection]] · Reading: [Licensing Overview](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/licensing/licensing-overview.html) · [File-Based Backup and Restore of vCenter](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vcenter-installation-and-setup/file-based-backup-and-restore-of-a-vcenter-server-environment.html)
 
 - **A · Appliance installer restore** — Use this to reconstruct a lost management appliance from a supported backup.
 - **B · VCF Operations licensing** — Use this to manage the subscription license assignment for a VVF 9 environment.
@@ -265,7 +265,7 @@ Objective 4.2 · [[W05D3 - Licensing and appliance protection]] · [Technical re
 
 ## 30 · C
 
-Objective 2.3 · [[W03D3 - Mirrors and parity]] · [Technical reading](https://knowledge.broadcom.com/external/article/423188/vsan-object-health-shows-all-objects-in.html)
+Objective 2.3 · [[W03D3 - Mirrors and parity]] · Reading: [Using RAID 5 or RAID 6 Erasure Coding in vSAN Cluster](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/vsan-deployment-administration-and-monitoring/administering-vmware-vsan/increasing-space-efficiency-in-a-vsan-cluster/using-raid-5-6-erasure-coding-in-vsan-cluster.html)
 
 - **A · RAID 5** — Use this to use single-parity protection with suitable placement.
 - **B · RAID 6** — Use this to retain two-failure protection using double parity.
@@ -274,7 +274,7 @@ Objective 2.3 · [[W03D3 - Mirrors and parity]] · [Technical reading](https://k
 
 ## 31 · D
 
-Objective 2.3 · [[W02D4 - iSCSI and multipathing]] · [Technical reading](https://knowledge.broadcom.com/external/article/311035/iscsi-connection-flapping-between-offlin.html)
+Objective 2.3 · [[W02D4 - iSCSI and multipathing]] · Reading: [Understanding Multipathing and Failover in the ESX Environment](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vsphere-storage/understanding-multipathing-and-failover-in-the-esxi-environment.html) · [Using ESX with iSCSI SAN](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vsphere-storage/using-esxi-with-iscsi-san.html)
 
 - **A · Round Robin** — Use this to rotate I/O through eligible device paths.
 - **B · LUN masking** — Use this to restrict which logical units an initiator can see at the array.
@@ -283,7 +283,7 @@ Objective 2.3 · [[W02D4 - iSCSI and multipathing]] · [Technical reading](https
 
 ## 32 · D
 
-Objective 2.3 · [[W03D5 - Efficiency and capacity]] · [Technical reading](https://knowledge.broadcom.com/external/article/437250/upgrade-path-from-vsphere-8x-to-vmware.html)
+Objective 2.3 · [[W03D5 - Efficiency and capacity]] · Reading: [vSAN Space Efficiency Features](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/vsan-deployment-administration-and-monitoring/administering-vmware-vsan/increasing-space-efficiency-in-a-vsan-cluster/vsan-space-efficiency-features.html) · [About Reserved Capacity in vSAN Cluster](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/vsan-deployment-administration-and-monitoring/vsan-monitoring-and-troubleshooting/monitor-the-vsan-cluster/about-reserved-capacity-in-vsan-cluster.html)
 
 - **A · Reclamation** — Use this to recover capacity from abandoned resources.
 - **B · Scenario planning** — Use this to model the effect of onboarding a new department before it arrives.
@@ -292,7 +292,7 @@ Objective 2.3 · [[W03D5 - Efficiency and capacity]] · [Technical reading](http
 
 ## 33 · C
 
-Objective 2.5 · [[W08D2 - Tenant and monitoring capstone]] · [Technical reading](https://knowledge.broadcom.com/external/article/435635)
+Objective 2.5 · [[W08D2 - Tenant and monitoring capstone]] · Reading: [Troubleshooting Networking](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/vsphere-supervisor-installation-and-configuration/troubleshooting-vsphere-with-kubernetes/troubleshooting-networking.html) · [Cloud Proxy Troubleshooting](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/fleet-management/collecting-data-with-cloud-proxies-in-vrealize-operations-cloud/cloud-proxy-troubleshooting.html)
 
 - **A · Collector status** — Use this to inspect the integration path from source to analytics.
 - **B · Source-side log** — Use this to confirm an application emitted an event before collection.
@@ -301,7 +301,7 @@ Objective 2.5 · [[W08D2 - Tenant and monitoring capstone]] · [Technical readin
 
 ## 34 · B
 
-Objective 4.3 · [[W06D4 - Explore Logs]] · [Technical reading](https://knowledge.broadcom.com/external/article/433041/partition-index-text-match-filter-is-not.html)
+Objective 4.3 · [[W06D4 - Explore Logs]] · Reading: [Viewing Logs, Queries and Fields](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/infrastructure-operations/log-analysis/the-analyze-page.html)
 
 - **A · Source filter** — Use this to restrict an investigation to one origin.
 - **B · Group by** — Use this to organize matching failures into separate client buckets.
@@ -310,7 +310,7 @@ Objective 4.3 · [[W06D4 - Explore Logs]] · [Technical reading](https://knowled
 
 ## 35 · D
 
-Objective 2.4 · [[W02D2 - VMkernel and switching]] · [Technical reading](https://knowledge.broadcom.com/external/article/410376/creating-a-new-vmkernel-adapter-on-a-sta.html)
+Objective 2.4 · [[W02D2 - VMkernel and switching]] · Reading: [VMkernel Networking Layer](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vsphere-networking/setting-up-vmkernel-networking/the-vmkernel-networking-layer.html) · [Configure Load Balancing for NIC Teams](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/vsan-deployment-administration-and-monitoring/vsan-network-design/nic-teaming-failover-and-load-balancing/basic-nic-teaming/configure-load-balancing-for-nic-teams.html)
 
 - **A · Management traffic** — Use this to keep the host reachable for administration.
 - **B · FT logging** — Use this to carry synchronization traffic to a secondary VM.
@@ -319,7 +319,7 @@ Objective 2.4 · [[W02D2 - VMkernel and switching]] · [Technical reading](https
 
 ## 36 · A
 
-Objective 2.3 · [[W02D5 - Policy decisions]] · [Technical reading](https://knowledge.broadcom.com/external/article/405876/raid5-objects-not-immediately-converted.html)
+Objective 2.3 · [[W02D5 - Policy decisions]] · Reading: [Storage Policy Based Management in vSphere](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vsphere-storage/storage-policy-based-management-in-vsphere.html)
 
 - **A · Accessibility** — Use this to determine whether the existing object can still answer reads.
 - **B · Free capacity** — Use this to determine whether a compatible target has room for another disk.
@@ -328,7 +328,7 @@ Objective 2.3 · [[W02D5 - Policy decisions]] · [Technical reading](https://kno
 
 ## 37 · B
 
-Objective 4.2 · [[W05D4 - Certificate trust]] · [Technical reading](https://knowledge.broadcom.com/external/article/340180/virtual-volumes-and-vmware-certificate-a.html)
+Objective 4.2 · [[W05D4 - Certificate trust]] · Reading: [vSphere Security Certificates](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vsphere-authentication/vsphere-security-certificates.html) · [Managing Certificates in VMware vSphere Foundation](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/fleet-management/certificate-management-9-0/managing-certificates-in-vmware-vsphere-foundation.html)
 
 - **A · Trust anchor** — Use this to identify the trusted root where certificate validation terminates.
 - **B · Validity interval** — Use this to determine whether a certificate is premature or expired.
@@ -337,7 +337,7 @@ Objective 4.2 · [[W05D4 - Certificate trust]] · [Technical reading](https://kn
 
 ## 38 · D
 
-Objective 2.1 · [[W01D1 - Host and appliance]] · [Technical reading](https://blogs.vmware.com/cloud-foundation/2025/06/17/now-available-vmware-vsphere-foundation-9-0/)
+Objective 2.1 · [[W01D1 - Host and appliance]] · Reading: [Getting Started with vSphere Foundation](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/overview-of-vmware-cloud-foundation-9/getting-started-with-vsphere-foundation.html) · [vSphere Single Host Management - VMware Host Client](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vsphere-single-host-management-vmware-host-client.html)
 
 - **A · ESXi** — Use this to schedule two independent guest operating systems directly on a rack server.
 - **B · VMware Tools** — Use this to provide a guest communication channel for orderly shutdown.
@@ -346,7 +346,7 @@ Objective 2.1 · [[W01D1 - Host and appliance]] · [Technical reading](https://b
 
 ## 39 · B
 
-Objective 4.1 · [[W05D1 - VVF deployment]] · [Technical reading](https://knowledge.broadcom.com/external/article/414456/vcf-900-deployment-fails-with-vcf-instal.html)
+Objective 4.1 · [[W05D1 - VVF deployment]] · Reading: [What is the VMware Cloud Foundation Installer?](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/deployment/what-is-the-vcf-installer-.html)
 
 - **A · Forward DNS** — Use this to find the appliance address using its full name.
 - **B · Reverse DNS** — Use this to confirm which name an address maps back to.
@@ -355,7 +355,7 @@ Objective 4.1 · [[W05D1 - VVF deployment]] · [Technical reading](https://knowl
 
 ## 40 · D
 
-Objective 4.2 · [[W05D5 - Host configuration and lifecycle]] · [Technical reading](https://knowledge.broadcom.com/external/article/379388/managing-esx-host-lifecycle-operations-w.html)
+Objective 4.2 · [[W05D5 - Host configuration and lifecycle]] · Reading: [How to Use vSphere Lifecycle Manager Images](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/managing-host-and-cluster-lifecycle/using-images-to-install-and-update-esxi-hosts-and-clusters.html)
 
 - **A · Desired image** — Use this to specify the host base build and supported software components.
 - **B · Hardware support manager** — Use this to integrate supported firmware updates with lifecycle operations.
@@ -364,7 +364,7 @@ Objective 4.2 · [[W05D5 - Host configuration and lifecycle]] · [Technical read
 
 ## 41 · C, D
 
-Objective 2.2 · [[W01D4 - Guest operations and recovery]] · [Technical reading](https://knowledge.broadcom.com/external/article?legacyId=1031280)
+Objective 2.2 · [[W01D4 - Guest operations and recovery]] · Reading: [Manage Virtual Machines With Snapshots](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vsphere-virtual-machine-administration/managing-virtual-machines/using-snapshots-to-manage-virtual-machines.html)
 
 - **A · Consolidate disks** — Use this to resolve a remaining delta-chain warning after snapshot removal.
 - **B · Restore backup** — Use this to recover after the entire source datastore is destroyed.
@@ -373,7 +373,7 @@ Objective 2.2 · [[W01D4 - Guest operations and recovery]] · [Technical reading
 
 ## 42 · C
 
-Objective 2.5 · [[W04D3 - Namespace access]] · [Technical reading](https://knowledge.broadcom.com/external/article/424898/how-to-configure-kubernetes-rbac-for-vks.html)
+Objective 2.5 · [[W04D3 - Namespace access]] · Reading: [Configuring and Managing vSphere Namespaces](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/vsphere-supervisor-installation-and-configuration/configuring-and-managing-vsphere-namespaces.html) · [Set Resource Limits to a vSphere Namespace](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/vsphere-supervisor-installation-and-configuration/configuring-and-managing-vsphere-namespaces/set-resource-limits-to-a-vsphere-namespace.html)
 
 - **A · VM class** — Use this to define an approved CPU and memory shape.
 - **B · Image source** — Use this to offer an approved operating-system artifact to that tenant.
@@ -382,7 +382,7 @@ Objective 2.5 · [[W04D3 - Namespace access]] · [Technical reading](https://kno
 
 ## 43 · C
 
-Objective 4.3 · [[W06D2 - Centralized logs]] · [Technical reading](https://knowledge.broadcom.com/external/article/463824/slowness-while-accessing-logs-dashboard.html)
+Objective 4.3 · [[W06D2 - Centralized logs]] · Reading: [Centralized Log Collection Architecture](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/infrastructure-operations/log-analysis/centralized-log-collection-architecture.html) · [Configuring Log Sources](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/infrastructure-operations/log-analysis/getting-started-with-log-analysis/configuring-log-sources.html)
 
 - **A · Syslog forwarding** — Use this to send host messages to a remote destination.
 - **B · Event retention** — Use this to determine how long older indexed messages remain available.
@@ -391,7 +391,7 @@ Objective 4.3 · [[W06D2 - Centralized logs]] · [Technical reading](https://kno
 
 ## 44 · A
 
-Objective 2.2 · [[W01D3 - Choose VM hardware]] · [Technical reading](https://knowledge.broadcom.com/external/article?legacyId=1031280)
+Objective 2.2 · [[W01D3 - Choose VM hardware]] · Reading: [Configuring Virtual Machine Hardware](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vsphere-virtual-machine-administration/configuring-virtual-machine-hardware.html) · [Virtual Disk Thin Provisioning with vSphere Storage](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vsphere-storage/storage-provisioning-and-space-reclamation-in-vsphere/virtual-disk-thin-provisioning-in-vsphere.html)
 
 - **A · VMXNET3** — Use this to reduce guest networking overhead with a virtualization-aware driver.
 - **B · PVSCSI** — Use this to provide an optimized disk controller for a guest with the required driver.
@@ -400,7 +400,7 @@ Objective 2.2 · [[W01D3 - Choose VM hardware]] · [Technical reading](https://k
 
 ## 45 · B, C
 
-Objective 2.2 · [[W01D2 - Placement and resource controls]] · [Technical reading](https://knowledge.broadcom.com/external/article/427723/how-vsphere-ha-respects-affinity-rules-w.html)
+Objective 2.2 · [[W01D2 - Placement and resource controls]] · Reading: [How vSphere HA Works](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vsphere-availability/creating-and-using-vsphere-ha-clusters/how-vsphere-ha-works.html) · [Configure Your Resource Allocation Settings in vSphere](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vsphere-resource-management/configuring-resource-allocation-settings.html)
 
 - **A · Proactive HA** — Use this to act on a hardware provider warning before failure.
 - **B · vSphere HA** — Use this to restart guests after an unexpected server outage.
@@ -409,7 +409,7 @@ Objective 2.2 · [[W01D2 - Placement and resource controls]] · [Technical readi
 
 ## 46 · D
 
-Objective 2.2 · [[W08D1 - Automation and migration]] · [Technical reading](https://knowledge.broadcom.com/external/article/345984/aria-automation-orchestrator-8x-workflow.html)
+Objective 2.2 · [[W08D1 - Automation and migration]] · Reading: [vSphere Virtual Machines Migration](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vcenter-and-host-management/migrating-virtual-machines.html) · [Key Workflow Concepts](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/configuration-of-vmware-cloud-foundation-operations-orchestrator/developing-workflows-with-vcf-operations-orchestrator/vcfoo-key-workflow-concepts.html)
 
 - **A · Compute vMotion** — Use this to move a running guest to a compatible host while retaining shared storage.
 - **B · Combined migration** — Use this to move both execution and local disks to another host and datastore.
@@ -418,7 +418,7 @@ Objective 2.2 · [[W08D1 - Automation and migration]] · [Technical reading](htt
 
 ## 47 · A, C
 
-Objective 2.5 · [[W04D5 - VKS and VM Service]] · [Technical reading](https://blogs.vmware.com/cloud-foundation/2025/06/17/kubernetes-on-vmware-cloud-foundation-9-0-a-single-platform-for-all-workloads/)
+Objective 2.5 · [[W04D5 - VKS and VM Service]] · Reading: [vSphere Kubernetes Service on vSphere](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/vks-on-vsphere.html)
 
 - **A · Node replacement** — Use this to bring up an updated worker before removing an older one.
 - **B · Node pool scaling** — Use this to increase the number of workers of an existing shape.
@@ -427,7 +427,7 @@ Objective 2.5 · [[W04D5 - VKS and VM Service]] · [Technical reading](https://b
 
 ## 48 · A, D
 
-Objective 2.3 · [[W03D4 - Maintenance and resync]] · [Technical reading](https://knowledge.broadcom.com/external/article/420266/resync-is-not-progressing-on-vsan-cluste.html)
+Objective 2.3 · [[W03D4 - Maintenance and resync]] · Reading: [Working with Members of the vSAN Cluster in Maintenance Mode](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/vsan-deployment-administration-and-monitoring/administering-vmware-vsan/expanding-and-managing-a-vsan-cluster/working-with-members-of-vsan-cluster-in-maintenance-mode.html) · [About vSAN Cluster Resynchronization](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/vsan-deployment-administration-and-monitoring/vsan-monitoring-and-troubleshooting/monitor-the-vsan-cluster/about-vsan-cluster-resynchronization.html)
 
 - **A · Ensure accessibility** — Use this to keep objects reachable for a short outage while accepting temporary reduced protection.
 - **B · No data migration** — Use this to select the option that explicitly requests no component evacuation.
@@ -436,7 +436,7 @@ Objective 2.3 · [[W03D4 - Maintenance and resync]] · [Technical reading](https
 
 ## 49 · D
 
-Objective 2.3 · [[W03D2 - Quorum and rack failures]] · [Technical reading](https://knowledge.broadcom.com/external/article/423188/vsan-object-health-shows-all-objects-in.html)
+Objective 2.3 · [[W03D2 - Quorum and rack failures]] · Reading: [Managing Fault Domains in vSAN Clusters](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/vsan-deployment-administration-and-monitoring/administering-vmware-vsan/expanding-and-managing-a-vsan-cluster/managing-fault-domains-in-vsan-clusters.html) · [Designing and Sizing vSAN Fault Domains](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/vsan-deployment-administration-and-monitoring/vsan-planning-and-deployment/designing-and-sizing-a-virtual-san-cluster/designing-and-sizing-virtual-san-fault-domains.html)
 
 - **A · Witness component** — Use this to contribute a vote without storing another complete data copy.
 - **B · Resynchronization** — Use this to bring stale components back up to date after reconnection.
@@ -445,7 +445,7 @@ Objective 2.3 · [[W03D2 - Quorum and rack failures]] · [Technical reading](htt
 
 ## 50 · D
 
-Objective 2.2 · [[W01D1 - Host and appliance]] · [Technical reading](https://blogs.vmware.com/cloud-foundation/2025/06/17/now-available-vmware-vsphere-foundation-9-0/)
+Objective 2.2 · [[W01D1 - Host and appliance]] · Reading: [Getting Started with vSphere Foundation](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/overview-of-vmware-cloud-foundation-9/getting-started-with-vsphere-foundation.html) · [vSphere Single Host Management - VMware Host Client](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vsphere-single-host-management-vmware-host-client.html)
 
 - **A · Host Client** — Use this to inspect the running VM list directly when central management is offline.
 - **B · vSphere Client** — Use this to check the membership of several clusters through one console.
@@ -454,7 +454,7 @@ Objective 2.2 · [[W01D1 - Host and appliance]] · [Technical reading](https://b
 
 ## 51 · D
 
-Objective 2.5 · [[W04D5 - VKS and VM Service]] · [Technical reading](https://blogs.vmware.com/cloud-foundation/2025/06/17/kubernetes-on-vmware-cloud-foundation-9-0-a-single-platform-for-all-workloads/)
+Objective 2.5 · [[W04D5 - VKS and VM Service]] · Reading: [vSphere Kubernetes Service on vSphere](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/vks-on-vsphere.html)
 
 - **A · Supervisor service installation** — Use this to make a registered extension operational on a selected Supervisor.
 - **B · Workload Deployment** — Use this to run three replicas of a containerized API inside an existing cluster.
@@ -463,7 +463,7 @@ Objective 2.5 · [[W04D5 - VKS and VM Service]] · [Technical reading](https://b
 
 ## 52 · C
 
-Objective 2.2 · [[W01D2 - Placement and resource controls]] · [Technical reading](https://knowledge.broadcom.com/external/article/427723/how-vsphere-ha-respects-affinity-rules-w.html)
+Objective 2.2 · [[W01D2 - Placement and resource controls]] · Reading: [How vSphere HA Works](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vsphere-availability/creating-and-using-vsphere-ha-clusters/how-vsphere-ha-works.html) · [Configure Your Resource Allocation Settings in vSphere](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vsphere-resource-management/configuring-resource-allocation-settings.html)
 
 - **A · Shares** — Use this to give a busy sibling twice the relative priority during contention.
 - **B · Limit** — Use this to hold a VM below a contracted ceiling on an idle host.
@@ -472,7 +472,7 @@ Objective 2.2 · [[W01D2 - Placement and resource controls]] · [Technical readi
 
 ## 53 · C
 
-Objective 4.3 · [[W06D1 - Analytics architecture]] · [Technical reading](https://knowledge.broadcom.com/external/article/420386)
+Objective 4.3 · [[W06D1 - Analytics architecture]] · Reading: [Collecting Data with Cloud Proxy in VCF Operations](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/fleet-management/collecting-data-with-cloud-proxies-in-vrealize-operations-cloud.html)
 
 - **A · Collector group** — Use this to identify the set of eligible collection endpoints assigned to a source.
 - **B · Last sample timestamp** — Use this to identify the age of the newest observation.
@@ -481,7 +481,7 @@ Objective 4.3 · [[W06D1 - Analytics architecture]] · [Technical reading](https
 
 ## 54 · C
 
-Objective 4.3 · [[W07D1 - Reports and dashboards]] · [Technical reading](https://knowledge.broadcom.com/external/article/391338/pdf-reports-from-vcf-operations-shows-in.html)
+Objective 4.3 · [[W07D1 - Reports and dashboards]] · Reading: [Configuring Reports and Views](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/infrastructure-operations/reports-and-views.html)
 
 - **A · Report schedule** — Use this to generate a fresh summary every Monday.
 - **B · View** — Use this to define object columns and transformations for a reusable list.
@@ -490,7 +490,7 @@ Objective 4.3 · [[W07D1 - Reports and dashboards]] · [Technical reading](https
 
 ## 55 · D
 
-Objective 2.2 · [[W01D3 - Choose VM hardware]] · [Technical reading](https://knowledge.broadcom.com/external/article?legacyId=1031280)
+Objective 2.2 · [[W01D3 - Choose VM hardware]] · Reading: [Configuring Virtual Machine Hardware](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vsphere-virtual-machine-administration/configuring-virtual-machine-hardware.html) · [Virtual Disk Thin Provisioning with vSphere Storage](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vsphere-storage/storage-provisioning-and-space-reclamation-in-vsphere/virtual-disk-thin-provisioning-in-vsphere.html)
 
 - **A · Lazy-zeroed thick** — Use this to reserve full capacity now and initialize blocks on their first write.
 - **B · Eager-zeroed thick** — Use this to allocate and initialize the whole disk during creation.
@@ -499,7 +499,7 @@ Objective 2.2 · [[W01D3 - Choose VM hardware]] · [Technical reading](https://k
 
 ## 56 · A
 
-Objective 2.4 · [[W02D1 - Packet path and security]] · [Technical reading](https://knowledge.broadcom.com/external/article/311724)
+Objective 2.4 · [[W02D1 - Packet path and security]] · Reading: [What is Security Policy](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vsphere-networking/networking-policies/security-policy.html) · [VLAN Configuration](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vsphere-networking/isolate-network-traffic-by-using-vlans/vlan-configuration.html)
 
 - **A · Port group** — Use this to apply a common network policy to several guest ports.
 - **B · Uplink** — Use this to carry frames from the host to the upstream switch.
@@ -508,7 +508,7 @@ Objective 2.4 · [[W02D1 - Packet path and security]] · [Technical reading](htt
 
 ## 57 · C
 
-Objective 4.3 · [[W07D4 - Storage performance]] · [Technical reading](https://knowledge.broadcom.com/external/article/420266/resync-is-not-progressing-on-vsan-cluste.html)
+Objective 4.3 · [[W07D4 - Storage performance]] · Reading: [Monitoring vSAN Performance](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/vsan-deployment-administration-and-monitoring/vsan-monitoring-and-troubleshooting/monitor-virtual-san-performance.html)
 
 - **A · Control VM comparison** — Use this to test whether a slowdown affects other guests sharing the datastore.
 - **B · Object placement** — Use this to map one virtual disk to its backing components.
@@ -517,7 +517,7 @@ Objective 4.3 · [[W07D4 - Storage performance]] · [Technical reading](https://
 
 ## 58 · A
 
-Objective 4.3 · [[W07D2 - Policies and thresholds]] · [Technical reading](https://knowledge.broadcom.com/external/article/463241/vcf-operations-triggers-recurring-esxi-h.html)
+Objective 4.3 · [[W07D2 - Policies and thresholds]] · Reading: [Alert Definitions in VCF Operations](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/infrastructure-operations/configuring-alerts-and-actions/alert-definitions.html) · [Symptom Definitions in VCF Operations](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/infrastructure-operations/configuring-alerts-and-actions/symptom-definitions.html)
 
 - **A · Static threshold** — Use this to enforce an absolute maximum regardless of history.
 - **B · Dynamic threshold** — Use this to adapt to learned daily changes in normal load.
@@ -526,7 +526,7 @@ Objective 4.3 · [[W07D2 - Policies and thresholds]] · [Technical reading](http
 
 ## 59 · A
 
-Objective 2.2 · [[W01D2 - Placement and resource controls]] · [Technical reading](https://knowledge.broadcom.com/external/article/427723/how-vsphere-ha-respects-affinity-rules-w.html)
+Objective 2.2 · [[W01D2 - Placement and resource controls]] · Reading: [How vSphere HA Works](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vsphere-availability/creating-and-using-vsphere-ha-clusters/how-vsphere-ha-works.html) · [Configure Your Resource Allocation Settings in vSphere](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vsphere-resource-management/configuring-resource-allocation-settings.html)
 
 - **A · VM–host rule** — Use this to constrain a licensed workload to a specific server group.
 - **B · VM anti-affinity** — Use this to separate two replicas across hosts.
@@ -535,7 +535,7 @@ Objective 2.2 · [[W01D2 - Placement and resource controls]] · [Technical readi
 
 ## 60 · A, C
 
-Objective 4.3 · [[W07D4 - Storage performance]] · [Technical reading](https://knowledge.broadcom.com/external/article/420266/resync-is-not-progressing-on-vsan-cluste.html)
+Objective 4.3 · [[W07D4 - Storage performance]] · Reading: [Monitoring vSAN Performance](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/vsan-deployment-administration-and-monitoring/vsan-monitoring-and-troubleshooting/monitor-virtual-san-performance.html)
 
 - **A · Queue depth** — Use this to track the number of outstanding requests.
 - **B · Latency** — Use this to measure how long an individual disk operation takes.

@@ -80,7 +80,7 @@ Follow one arrow at a time. Explain whether it represents data flow, control or 
 
 **vSphere 8 lab.** Use a supported training environment. For unavailable features use the case and label the result simulated.
 
-**Reading** · [Broadcom exam guide](https://docs.broadcom.com/docs/vmware-vsphere-foundation-administrator-exam-guide) · [Vendor reference or worked support case](https://knowledge.broadcom.com/external/article?legacyId=1031280) · [[Blueprint evidence map]]
+**Reading** · [Broadcom exam guide](https://docs.broadcom.com/docs/vmware-vsphere-foundation-administrator-exam-guide) · [Manage Virtual Machines With Snapshots](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vsphere-virtual-machine-administration/managing-virtual-machines/using-snapshots-to-manage-virtual-machines.html) · [[Blueprint evidence map]]
 
 ## Continue
 

@@ -78,7 +78,7 @@ Follow one arrow at a time. Explain whether it represents data flow, control or 
 
 **Mixed lab.** vSphere 8 supports the inventory checks. Use the workbook for missing Supervisor, monitoring or Orchestrator infrastructure.
 
-**Reading** · [Broadcom exam guide](https://docs.broadcom.com/docs/vmware-vsphere-foundation-administrator-exam-guide) · [Vendor reference or worked support case](https://knowledge.broadcom.com/external/article/435635) · [[Blueprint evidence map]]
+**Reading** · [Broadcom exam guide](https://docs.broadcom.com/docs/vmware-vsphere-foundation-administrator-exam-guide) · [Troubleshooting Networking](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/vsphere-supervisor-installation-and-configuration/troubleshooting-vsphere-with-kubernetes/troubleshooting-networking.html) · [Cloud Proxy Troubleshooting](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/fleet-management/collecting-data-with-cloud-proxies-in-vrealize-operations-cloud/cloud-proxy-troubleshooting.html) · [[Blueprint evidence map]]
 
 ## Continue
 

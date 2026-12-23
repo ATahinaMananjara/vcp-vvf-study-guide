@@ -74,7 +74,7 @@ Follow one arrow at a time. Explain whether it represents data flow, control or 
 
 **Supervisor lab.** A compatible Supervisor, services, access and networking are required for live work. The workbook supports an offline run.
 
-**Reading** · [Broadcom exam guide](https://docs.broadcom.com/docs/vmware-vsphere-foundation-administrator-exam-guide) · [Vendor reference or worked support case](https://knowledge.broadcom.com/external/article/424898/how-to-configure-kubernetes-rbac-for-vks.html) · [[Blueprint evidence map]]
+**Reading** · [Broadcom exam guide](https://docs.broadcom.com/docs/vmware-vsphere-foundation-administrator-exam-guide) · [Configuring and Managing vSphere Namespaces](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/vsphere-supervisor-installation-and-configuration/configuring-and-managing-vsphere-namespaces.html) · [Set Resource Limits to a vSphere Namespace](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/vsphere-supervisor-installation-and-configuration/configuring-and-managing-vsphere-namespaces/set-resource-limits-to-a-vsphere-namespace.html) · [[Blueprint evidence map]]
 
 ## Continue
 

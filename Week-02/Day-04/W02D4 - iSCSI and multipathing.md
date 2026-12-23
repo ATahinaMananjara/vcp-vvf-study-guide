@@ -78,7 +78,7 @@ Follow one arrow at a time. Explain whether it represents data flow, control or 
 
 **vSphere 8 lab.** Use a supported training environment. For unavailable features use the case and label the result simulated.
 
-**Reading** · [Broadcom exam guide](https://docs.broadcom.com/docs/vmware-vsphere-foundation-administrator-exam-guide) · [Vendor reference or worked support case](https://knowledge.broadcom.com/external/article/311035/iscsi-connection-flapping-between-offlin.html) · [[Blueprint evidence map]]
+**Reading** · [Broadcom exam guide](https://docs.broadcom.com/docs/vmware-vsphere-foundation-administrator-exam-guide) · [Understanding Multipathing and Failover in the ESX Environment](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vsphere-storage/understanding-multipathing-and-failover-in-the-esxi-environment.html) · [Using ESX with iSCSI SAN](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vsphere-storage/using-esxi-with-iscsi-san.html) · [[Blueprint evidence map]]
 
 ## Continue
 

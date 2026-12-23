@@ -78,7 +78,7 @@ Follow one arrow at a time. Explain whether it represents data flow, control or 
 
 **vSphere 8 lab.** Use a supported training environment. For unavailable features use the case and label the result simulated.
 
-**Reading** · [Broadcom exam guide](https://docs.broadcom.com/docs/vmware-vsphere-foundation-administrator-exam-guide) · [Vendor reference or worked support case](https://knowledge.broadcom.com/external/article/423188/vsan-object-health-shows-all-objects-in.html) · [[Blueprint evidence map]]
+**Reading** · [Broadcom exam guide](https://docs.broadcom.com/docs/vmware-vsphere-foundation-administrator-exam-guide) · [Using RAID 5 or RAID 6 Erasure Coding in vSAN Cluster](https://techdocs.broadcom.com/us/en/vmware-cis/vcf/vcf-9-0-and-later/9-0/vsan-deployment-administration-and-monitoring/administering-vmware-vsan/increasing-space-efficiency-in-a-vsan-cluster/using-raid-5-6-erasure-coding-in-vsan-cluster.html) · [[Blueprint evidence map]]
 
 ## Continue
 
