@@ -1,6 +1,5 @@
 filters:
   and:
-    - 'file.inFolder("Lessons")'
     - 'file.ext == "md"'
     - 'course == "VCP-VVF"'
 properties:

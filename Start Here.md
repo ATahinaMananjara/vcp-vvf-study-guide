@@ -16,6 +16,10 @@ Open the dashboard to see upcoming, flagged and completed lessons. Mark progress
 
 [[How vSphere works|Browse the 37 questions behind the course]]. Start with a physical computer and follow the work through virtual machines, networking, storage, Kubernetes and management. The last three sessions bring these ideas together in timed scenarios.
 
+## Find your day
+
+Open a week below or browse **Week-01 → Day-01**. Start with the topic note, follow **Open today’s practice**, then use **Open canvas** to draw. Save progress on the topic note. [[Drawing notebook|Browse all 40 days]].
+
 ## Start your first hour
 
 Open [[W01D1 - Host and appliance]]. Use your ESXi 8 and vCenter 8 lab. For a missing component, draw its inputs, expected output and one failure. Mark the result as simulated.
