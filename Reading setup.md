@@ -2,6 +2,10 @@
 
 [[Start Here]] · [[Study dashboard]] · [[Drawing notebook]]
 
+## Full setup
+
+Close the vault and run `python setup_obsidian.py` from the repository root with Python 3.9 or newer. The installer downloads the theme and five plugins. Reopen the vault and review the trust prompt. If you prefer to install manually, follow the steps below.
+
 ## Appearance
 
 In Settings → Appearance choose **Light** and install **Blue Topaz** from Themes → Manage. Enable the **course-reading** CSS snippet for more line spacing and easier scanning of tables. Style Settings exposes Blue Topaz options under Settings → Community plugins → Style Settings.

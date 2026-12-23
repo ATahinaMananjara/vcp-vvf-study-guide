@@ -1,5 +1,6 @@
 .obsidian/*
 !.obsidian/appearance.json
+!.obsidian/community-plugins.json
 !.obsidian/snippets/
 .obsidian/snippets/*
 !.obsidian/snippets/course-reading.css

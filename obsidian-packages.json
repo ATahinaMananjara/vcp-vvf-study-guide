@@ -1,0 +1,49 @@
+{
+  "plugins/dataview": {
+    "source": "https://github.com/blacksmithgu/obsidian-dataview/releases/download/0.5.70",
+    "files": {
+      "main.js": "6bb1cf7010afad830e73575fca0e2bfbd3279c562e3d9d24f2d2f45161eb7d00",
+      "manifest.json": "9235db47112da81b85591c79ecb9ae2574e5e72207056e976472f90616286185",
+      "styles.css": "3306dd9032e00f989ba7233a37fd255bc4d3f4340cee661762e952f3f6aa1de9"
+    }
+  },
+  "plugins/obsidian-style-settings": {
+    "source": "https://github.com/community-archive/obsidian-style-settings/releases/download/1.0.9",
+    "files": {
+      "main.js": "1828abaacdab4c5578b705a625c585b30512f8efad4c7cfc5a18e70cc3557468",
+      "manifest.json": "9cffdc20cf2aa1354820e0050b694b0f9b576446e3d5d44a36ae8b0187e5bfb8",
+      "styles.css": "ee7937d2be50653a89ccb30ae5f0572b23507d5b7f1328d005271a363075bfd8"
+    }
+  },
+  "plugins/obsidian-excalidraw-plugin": {
+    "source": "https://github.com/zsviczian/obsidian-excalidraw-plugin/releases/download/2.30.1",
+    "files": {
+      "main.js": "bf0da4acf1f39a07c0edc5bbc809f941027304df55159a48ddc2c4dd5df6144e",
+      "manifest.json": "e645ee0e8db698621a87f27c7b52f7e5b49751ee14406eb3dd307a961074d0ce",
+      "styles.css": "a4c675cce4b6ac3b1c3245f79fdf9b52921e074efeab32bd1f22eaa078539696"
+    }
+  },
+  "plugins/obsidian-quiet-outline": {
+    "source": "https://github.com/guopenghui/obsidian-quiet-outline/releases/download/0.5.22",
+    "files": {
+      "main.js": "5b5822e1e8df5ef89d9c4893baa6acc7b96f3217076e2fdf16e8c008b1d2acde",
+      "manifest.json": "d8c76ddee7494cd3de8e3614496e7e3afa9baf817f552e9f1e95e8d5c2fbd1ef",
+      "styles.css": "2c22f60674527e783f07bee23085b6dc0f6866beb9a61e707ec5adafdfb3f28f"
+    }
+  },
+  "plugins/highlightr-plugin": {
+    "source": "https://github.com/chetachiezikeuzor/Highlightr-Plugin/releases/download/1.2.2",
+    "files": {
+      "main.js": "fd4327f3d69d72fc10936aa12af51ba195248db3a62eab0ce33d6ec9bdb0bb8d",
+      "manifest.json": "2c1b21c61afd8ebeacd365774553e42d317f372a8c45f07b930909e451f787a3",
+      "styles.css": "6fdd3e52f7df3ff4a74297d346fb4832309406d2aa061f7c9dc12591cb89a72f"
+    }
+  },
+  "themes/Blue Topaz": {
+    "source": "https://raw.githubusercontent.com/PKM-er/Blue-Topaz_Obsidian-css/25e98ad6eba1bf5c956898a09ef6fc9a4df48c56",
+    "files": {
+      "manifest.json": "184eabb2140ae72e3b16cd22e1697b6b02d8023f5c72a31610433bba4d3cd7ee",
+      "theme.css": "326f46cddc45b1f040939e4a5f05c6d85dcdb10bf54ea649c459c7606d5ccd8f"
+    }
+  }
+}

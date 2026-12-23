@@ -1,4 +1,5 @@
 {
+  "showRibbon": true,
   "theme": "moonstone",
   "cssTheme": "Blue Topaz",
   "baseFontSize": 17,
