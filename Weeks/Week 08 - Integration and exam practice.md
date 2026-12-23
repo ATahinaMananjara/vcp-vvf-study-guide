@@ -12,7 +12,14 @@ Starting ____ · Five hours · Days 6 and 7 off
 
 ## Progress
 
-![[Course progress.base#Week 8]]
+```dataview
+TABLE WITHOUT ID file.link AS Lesson, choice(done, "✓", "Open") AS Status, choice(revisit, "Retry", "—") AS Review
+FROM "Lessons"
+WHERE course = "VCP-VVF" AND week = 8
+SORT day ASC
+```
+
+[[Course progress.base#Week 8|Edit this week's checkboxes]]
 
 ## Day 5 reflection · Included in the last hour
 

@@ -63,6 +63,9 @@ Certificate rotation can break trust independently on each collection path.
 
 ## 25 min · Lab
 
+> [!example] [[W08D2 - Tenant and monitoring capstone.excalidraw|Open the W08D2 Excalidraw canvas]]
+> Draw provisioning and telemetry as separate paths. Mark one fault on each. Use this drawing for the lab below. [[Drawing notebook|All drawings]]
+
 - [ ] Simulate a missing namespace image and a stale collector after certificate rotation. Write one confirming observation and one recovery check for each fault.
 
 ## 10 min · Check yourself

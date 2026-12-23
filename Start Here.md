@@ -10,6 +10,8 @@
 
 Open the dashboard to see upcoming, flagged and completed lessons. Mark progress once using the lesson properties.
 
+[[Reading setup|Theme and plugins]] · [[Drawing notebook|Lab drawings]]
+
 ## Learn from the beginning
 
 [[How vSphere works|Browse the 37 questions behind the course]]. Start with a physical computer and follow the work through virtual machines, networking, storage, Kubernetes and management. The last three sessions bring these ideas together in timed scenarios.

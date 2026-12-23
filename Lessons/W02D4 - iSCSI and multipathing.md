@@ -63,6 +63,9 @@ An adapter reaches a target through paths. Several paths can reach one device, w
 
 ## 25 min · Lab
 
+> [!example] [[W02D4 - iSCSI and multipathing.excalidraw|Open the W02D4 Excalidraw canvas]]
+> Draw two paths to one device. Circle every component shared by both paths. Use this drawing for the lab below. [[Drawing notebook|All drawings]]
+
 - [ ] Open a storage device’s path view. Record its owning plugin, path policy and active paths. If local only, sketch two network paths to one target and explain what remains when one fails.
 
 - [ ] Match one extent to its device and count working paths. If you have only NFS, diagram two initiators reaching a single LUN.

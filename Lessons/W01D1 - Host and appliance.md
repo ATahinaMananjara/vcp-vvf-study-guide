@@ -79,6 +79,9 @@ If vCenter stops, ESXi still runs the guests. Central management is unavailable.
 
 ## 25 min · Lab
 
+> [!example] [[W01D1 - Host and appliance.excalidraw|Open the W01D1 Excalidraw canvas]]
+> Put two guests above ESXi and the physical host. Use a dashed arrow for management from vCenter. Use this drawing for the lab below. [[Drawing notebook|All drawings]]
+
 Use a browser and an account you already have. Leave the machines running.
 
 1. **Find the host · 5 min.** Open the ESXi Host Client at `https://<host-address>/ui`. Replace the placeholder with the host’s address. Select **Host → Summary**. Record the ESXi version, CPU model and physical memory.

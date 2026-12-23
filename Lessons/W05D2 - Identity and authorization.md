@@ -63,6 +63,9 @@ A role groups privileges. A permission binds a principal to a role at an invento
 
 ## 25 min · Lab
 
+> [!example] [[W05D2 - Identity and authorization.excalidraw|Open the W05D2 Excalidraw canvas]]
+> Draw permission inheritance from the folder down to the training VM. Use this drawing for the lab below. [[Drawing notebook|All drawings]]
+
 - [ ] Create a paper role allowing power on and off but no hardware changes. Trace inherited rights to a VM and check what changes when propagation is disabled.
 
 - [ ] Inspect effective access on a scratch folder. Design a group allowed to power on test VMs only. Specify one allowed and one denied action.

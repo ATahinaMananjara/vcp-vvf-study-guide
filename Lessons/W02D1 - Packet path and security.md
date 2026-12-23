@@ -61,6 +61,9 @@ A VM NIC attaches to a port group. The switch selects an uplink for off-host tra
 
 ## 25 min · Lab
 
+> [!example] [[W02D1 - Packet path and security.excalidraw|Open the W02D1 Excalidraw canvas]]
+> Trace a frame from the VM through the virtual switch to the gateway. Label the VLAN and uplink. Use this drawing for the lab below. [[Drawing notebook|All drawings]]
+
 - [ ] Read the effective security settings of a test port group. Draw an inbound and outbound frame and mark which policy evaluates each.
 
 - [ ] Trace a guest to its gateway. Record port group, VLAN, switch, vmnic and link speed without changing management networking.

@@ -59,6 +59,9 @@ Saved queries supply dashboard widgets. A count trend shows timing while a group
 
 ## 25 min · Lab
 
+> [!example] [[W06D5 - Content packs and dashboards.excalidraw|Open the W06D5 Excalidraw canvas]]
+> Sketch the dashboard and label the source query for each widget. Use this drawing for the lab below. [[Drawing notebook|All drawings]]
+
 - [ ] Design a dashboard pairing a failed-login trend with a host ranking. Mark which fields must exist and how you would check viewer permissions.
 
 - [ ] Build a dashboard from the previous query with a time chart and host table. Specify a viewer group and check whether viewers can see underlying data.

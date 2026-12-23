@@ -63,6 +63,9 @@ A metric varies over time, a property describes an object, and a log records an 
 
 ## 25 min · Lab
 
+> [!example] [[W06D3 - Correlate metrics and logs.excalidraw|Open the W06D3 Excalidraw canvas]]
+> Align a measurement spike and a log event on a common timeline. Use this drawing for the lab below. [[Drawing notebook|All drawings]]
+
 - [ ] Choose a CPU spike and compare its time zone with a log event. Record what the evidence proves and one alternative explanation.
 
 ## 10 min · Check yourself

@@ -65,6 +65,9 @@ HA restarts affected guests after failure. DRS recommends or performs placement 
 
 ## 25 min · Lab
 
+> [!example] [[W01D2 - Placement and resource controls.excalidraw|Open the W01D2 Excalidraw canvas]]
+> Draw the three hosts and mark where the reservations would fit after one fails. Use this drawing for the lab below. [[Drawing notebook|All drawings]]
+
 - [ ] Inspect resource allocation without changing it. Two equally busy VMs share a 6 GHz capped pool with 2 to 1 shares and no reservations. Predict 4 and 2 GHz under contention, then explain why a lone VM still cannot consume 8 GHz.
 
 - [ ] Inspect cluster availability and DRS settings. Model three equal hosts with 24 GB usable each and 54 GB of reserved demand.

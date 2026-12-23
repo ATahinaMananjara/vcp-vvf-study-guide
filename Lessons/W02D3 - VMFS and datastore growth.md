@@ -63,6 +63,9 @@ VMFS formats block storage. NFS mounts a remote file export. vSAN aggregates loc
 
 ## 25 min · Lab
 
+> [!example] [[W02D3 - VMFS and datastore growth.excalidraw|Open the W02D3 Excalidraw canvas]]
+> Nest the guest filesystem, virtual disk, VMFS datastore and underlying LUN. Label each size. Use this drawing for the lab below. [[Drawing notebook|All drawings]]
+
 - [ ] Record current device size and datastore size. Diagram how a 500 GB LUN expanded to 700 GB can still show a 500 GB datastore until VMFS is grown. Use the wizard for inspection only.
 
 - [ ] Inventory mounted filesystems on each available host. Match one datastore to its backing type and compare its UUID across hosts.

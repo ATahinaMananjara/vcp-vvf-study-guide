@@ -63,6 +63,9 @@ A vSAN cluster requires compatible hosts, a working vSAN VMkernel network and el
 
 ## 25 min · Lab
 
+> [!example] [[W03D1 - Build a vSAN cluster.excalidraw|Open the W03D1 Excalidraw canvas]]
+> Compare a three-host cluster with two data hosts and a witness. Mark the storage network. Use this drawing for the lab below. [[Drawing notebook|All drawings]]
+
 - [ ] Draw both topologies and identify where witness traffic travels. On your lab inventory mark which disks are occupied and which devices would need qualification.
 
 **ESXi 8 shell · read only**

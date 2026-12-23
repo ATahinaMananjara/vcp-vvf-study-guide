@@ -59,6 +59,9 @@ Single-cluster and multi-zone designs have different failure boundaries. Managem
 
 ## 25 min · Lab
 
+> [!example] [[W04D2 - Supervisor network design.excalidraw|Open the W04D2 Excalidraw canvas]]
+> Trace the client through the virtual IP and load balancer to the control plane. Use this drawing for the lab below. [[Drawing notebook|All drawings]]
+
 - [ ] Make an address plan for management, workload nodes and frontend endpoints. Trace client to virtual IP to backend and circle each potential failure point.
 
 - [ ] Draw one supported topology using a distributed switch and compatible load balancer. Reserve nonoverlapping ranges for nodes and virtual IPs.

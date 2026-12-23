@@ -57,6 +57,9 @@ Enabling Supervisor creates infrastructure for its control plane. Validate compu
 
 ## 25 min · Lab
 
+> [!example] [[W04D4 - Supervisor readiness.excalidraw|Open the W04D4 Excalidraw canvas]]
+> Draw the control plane and its dependencies. Mark the first failure that would block deployment. Use this drawing for the lab below. [[Drawing notebook|All drawings]]
+
 - [ ] Prepare a checklist with one observable success signal for each dependency. Include a failed storage assignment and the expected symptom.
 
 - [ ] Inspect Workload Management if available. Draft cluster selection, network, endpoint and storage inputs. Identify readiness checks before granting access.

@@ -1,0 +1,11 @@
+.markdown-rendered, .markdown-source-view.mod-cm6 {
+  --file-line-width: 48rem;
+  --line-height-normal: 1.65;
+  --line-width: 48rem;
+  --p-spacing: 1em;
+}
+.markdown-rendered :is(h2,h3) { margin-block-start: 1.55em; }
+.markdown-rendered .callout { border-radius: 10px; }
+.markdown-rendered table td { vertical-align: top; padding: .55em .75em; }
+.markdown-rendered table tr:nth-child(even) { background: var(--background-secondary); }
+.markdown-rendered .dataview.table-view-table { font-size: .95em; }

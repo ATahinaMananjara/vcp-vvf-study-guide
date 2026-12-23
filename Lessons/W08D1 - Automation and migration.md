@@ -69,6 +69,9 @@ Migration depends on compatible compute, accessible storage and equivalent desti
 
 ## 25 min · Lab
 
+> [!example] [[W08D1 - Automation and migration.excalidraw|Open the W08D1 Excalidraw canvas]]
+> Draw validation, approval, clone and tagging. Add the retry branch after a timeout. Use this drawing for the lab below. [[Drawing notebook|All drawings]]
+
 - [ ] Draft a workflow that checks EVC, VM overrides, network mapping and storage before migration. Add a stop condition for insufficient capacity and a safe retry after a partial move.
 
 - [ ] Draw a VM request with quota validation, approval, clone, tagging and result logging. Add a lookup for previous requests before retrying.

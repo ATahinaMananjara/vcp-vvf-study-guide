@@ -63,6 +63,9 @@ Platform controllers support core functions such as storage integration. Optiona
 
 ## 25 min · Lab
 
+> [!example] [[W04D5 - VKS and VM Service.excalidraw|Open the W04D5 Excalidraw canvas]]
+> Draw the worker pool before and during an upgrade. Mark temporary capacity. Use this drawing for the lab below. [[Drawing notebook|All drawings]]
+
 - [ ] Write two sample requests, one for a standalone database VM and one for a Kubernetes worker pool. Name the service, class, image or release, and quota required for each.
 
 - [ ] Sketch a cluster with three workers. Plan a scale-out and a supported upgrade including spare capacity, readiness and workload checks.

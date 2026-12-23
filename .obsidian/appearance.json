@@ -1,0 +1,8 @@
+{
+  "theme": "moonstone",
+  "cssTheme": "Blue Topaz",
+  "baseFontSize": 17,
+  "enabledCssSnippets": [
+    "course-reading"
+  ]
+}

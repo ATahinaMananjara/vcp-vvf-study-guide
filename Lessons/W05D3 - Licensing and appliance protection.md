@@ -59,6 +59,9 @@ VVF 9 uses subscription license files through VCF Operations and the Business Se
 
 ## 25 min · Lab
 
+> [!example] [[W05D3 - Licensing and appliance protection.excalidraw|Open the W05D3 Excalidraw canvas]]
+> Compare connected registration with disconnected license file exchange. Use this drawing for the lab below. [[Drawing notebook|All drawings]]
+
 - [ ] Inspect the Backup page and record the last successful job if available. Draft a recovery sequence using the appliance installer and an external backup. Record no secrets.
 
 - [ ] Inspect the assigned product and expiration in vCenter 8 without recording keys. Diagram connected registration and disconnected file exchange using [Broadcom guidance](https://knowledge.broadcom.com/external/article/437250/upgrade-path-from-vsphere-8x-to-vmware.html).

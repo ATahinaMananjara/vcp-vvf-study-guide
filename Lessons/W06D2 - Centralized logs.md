@@ -61,6 +61,9 @@ A Logs cluster has a primary and workers. An integrated load balancer can expose
 
 ## 25 min · Lab
 
+> [!example] [[W06D2 - Centralized logs.excalidraw|Open the W06D2 Excalidraw canvas]]
+> Show separate syslog paths from vCenter and the ESXi hosts to the receiver. Use this drawing for the lab below. [[Drawing notebook|All drawings]]
+
 - [ ] Read the host syslog destination. Compare with the vCenter forwarding settings in VAMI. If no collector exists, draw the two independent paths.
 
 - [ ] Compare a standalone node with a three-node design. Trace ESXi syslog to ingestion and search. Check the configured host destination.

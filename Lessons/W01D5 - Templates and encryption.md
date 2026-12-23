@@ -67,6 +67,9 @@ A local library owns content. Publishing lets subscribed libraries synchronize. 
 
 ## 25 min · Lab
 
+> [!example] [[W01D5 - Templates and encryption.excalidraw|Open the W01D5 Excalidraw canvas]]
+> Connect the publisher, subscriber and branch VM. Mark which files must arrive before a network outage. Use this drawing for the lab below. [[Drawing notebook|All drawings]]
+
 - [ ] In a template deployment wizard locate storage and network mapping, then cancel. Compare an uncached template during a publisher outage with an encrypted VM whose keys are unavailable. Record the separate recovery dependency for each.
 
 - [ ] Diagram template distribution to a second site. Inspect key provider status and list the backup and restore dependencies before proposing an encrypted clone.

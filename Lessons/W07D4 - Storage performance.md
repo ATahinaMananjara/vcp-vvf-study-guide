@@ -63,6 +63,9 @@ VCF Storage Operations connects capacity and performance to storage objects. Cor
 
 ## 25 min · Lab
 
+> [!example] [[W07D4 - Storage performance.excalidraw|Open the W07D4 Excalidraw canvas]]
+> Plot the same IOPS with two different request sizes. Label throughput and latency separately. Use this drawing for the lab below. [[Drawing notebook|All drawings]]
+
 - [ ] Sketch two equal-IOPS workloads with different request sizes. Identify which has higher throughput and which additional measurement would expose delay.
 
 - [ ] Trace a VM to its vSAN datastore and cluster. Align latency, IOPS, free space and resync activity across a common interval.

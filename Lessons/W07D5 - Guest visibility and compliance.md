@@ -65,6 +65,9 @@ A compliance assessment evaluates objects against controls. A finding needs scop
 
 ## 25 min · Lab
 
+> [!example] [[W07D5 - Guest visibility and compliance.excalidraw|Open the W07D5 Excalidraw canvas]]
+> Trace a request from the web VM to its database. Mark which metrics come from inside each guest. Use this drawing for the lab below. [[Drawing notebook|All drawings]]
+
 - [ ] Trace a web server to its database and record the age of guest metrics. Decide whether to resize if guest data stopped yesterday. Record one security control and evidence owner.
 
 - [ ] Map a web VM to a database. Plan discovery prerequisites, select an application metric and compare it to guest CPU over time.

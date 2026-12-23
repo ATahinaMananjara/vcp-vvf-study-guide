@@ -61,6 +61,9 @@ A certificate binds identity to a public key. Clients check the issuer chain, va
 
 ## 25 min · Lab
 
+> [!example] [[W05D4 - Certificate trust.excalidraw|Open the W05D4 Excalidraw canvas]]
+> Trace each certificate chain to its root and label the issuer of the host certificate. Use this drawing for the lab below. [[Drawing notebook|All drawings]]
+
 - [ ] Draw both chains. Identify which issuer signs a host certificate in each design. Inspect the browser certificate and list collectors that may need trust updated.
 
 - [ ] Inspect the vCenter machine SSL certificate. Record expiry and matching DNS name. Plan replacement, trust distribution and adapter reconnection checks.

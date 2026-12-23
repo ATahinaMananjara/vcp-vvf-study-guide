@@ -59,6 +59,9 @@ Replicas protect data. Votes establish quorum. A witness can break a tie without
 
 ## 25 min · Lab
 
+> [!example] [[W03D2 - Quorum and rack failures.excalidraw|Open the W03D2 Excalidraw canvas]]
+> Draw three votes. Cross out the witness, then draw a partition between the data nodes. Use this drawing for the lab below. [[Drawing notebook|All drawings]]
+
 - [ ] Draw two data votes and a witness vote. First remove the witness, then isolate a data node. Write when a majority disappears.
 
 - [ ] Draw a simple two-replica mirror with a witness across three fault domains. Cross out each domain in turn and count remaining votes assuming one each.

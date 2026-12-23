@@ -61,6 +61,9 @@ Ensure accessibility may temporarily reduce redundancy. Full evacuation moves co
 
 ## 25 min · Lab
 
+> [!example] [[W03D4 - Maintenance and resync.excalidraw|Open the W03D4 Excalidraw canvas]]
+> Mark where each component will move before you retire a host. Use this drawing for the lab below. [[Drawing notebook|All drawings]]
+
 - [ ] Write a go or stop decision for a second host entering maintenance while the first is still resynchronizing. Identify the health evidence needed to proceed.
 
 - [ ] Make a maintenance precheck sheet with health, resync backlog, spare space and fault domains. Select a mode for permanent retirement.

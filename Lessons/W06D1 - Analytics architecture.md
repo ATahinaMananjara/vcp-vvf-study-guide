@@ -59,6 +59,9 @@ Operations analytics nodes process data. A primary replica supports HA. Cloud pr
 
 ## 25 min · Lab
 
+> [!example] [[W06D1 - Analytics architecture.excalidraw|Open the W06D1 Excalidraw canvas]]
+> Draw a proxy in each site and highlight what stops reporting if one goes offline. Use this drawing for the lab below. [[Drawing notebook|All drawings]]
+
 - [ ] Draw two sites and one proxy per site. Mark which data stops arriving when one proxy goes offline and how you would confirm the scope.
 
 - [ ] Sketch a small deployment and a redundant deployment. Add a remote vCenter account, collector assignment, credentials and trust checks.

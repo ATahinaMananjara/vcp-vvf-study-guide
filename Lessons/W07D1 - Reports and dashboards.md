@@ -63,6 +63,9 @@ A dashboard can pass the selected object from a provider widget to a receiving c
 
 ## 25 min · Lab
 
+> [!example] [[W07D1 - Reports and dashboards.excalidraw|Open the W07D1 Excalidraw canvas]]
+> Connect the selector to its receiving widgets. Label the data source for the report. Use this drawing for the lab below. [[Drawing notebook|All drawings]]
+
 - [ ] Design a weekly peak CPU report and one interactive chart from the same VM set. Change the selected cluster and describe which output should refresh.
 
 - [ ] Design a VM list with seven-day peak CPU and mean memory use. Add a cluster filter, preview, and draft a weekly report schedule.

@@ -8,10 +8,16 @@ Prepare for **VMware vSphere Foundation 9.0 Administrator (2V0-16.25)** with an 
 
 1. Choose **Code → Download ZIP** on GitHub and extract the archive, or clone this repository.
 2. Install [Obsidian](https://obsidian.md/download). Choose **Open folder as vault** and select the folder containing this README.
-3. Enable **Settings → Core plugins → Bases** for the dashboard. The weekly plans work without Bases. No community plugins are needed.
+3. Enable **Settings → Core plugins → Bases** for editable progress. For live progress summaries and drawing labs, install **Dataview** and **Excalidraw** from Community plugins. See [Reading setup](Reading%20setup.md).
 4. Open **Start Here**, then **Study dashboard**. Select the first unfinished lesson. Mark **done** in its properties when you finish. Mark **revisit** to queue a topic for another attempt.
 
 Use a personal working copy. Progress, lab notes and answers are saved in Markdown files. Keep your working copy private if you record details about your environment.
+
+## Drawing and reading
+
+The [drawing notebook](Drawing%20notebook.md) links to 29 blank Excalidraw canvases. Open a lab’s canvas, draw from memory and use a second color to correct your diagram. The dashboard uses Dataview to summarize progress from the same checkboxes that Bases edits. Dataview JavaScript is unnecessary.
+
+The vault requests light mode, Blue Topaz and a local reading snippet. Install **Blue Topaz** from Settings → Appearance → Themes and select it if needed. Optional plugins include **Style Settings** for theme controls, **Quiet Outline** for long notes and **Highlightr** for annotation. The repository contains no community plugin executables. Without community plugins, use the weekly links, the native Bases tracker and paper sketches.
 
 ## What you need
 

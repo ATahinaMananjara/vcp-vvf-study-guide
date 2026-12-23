@@ -6,22 +6,41 @@
 
 [[How vSphere works|Find a concept by question]]
 
+## Progress by week
+
+Update **done** and **revisit** in lesson Properties or the [[Course progress.base|editable tracker]]. Each completed session represents one planned hour. Clear **revisit** once you can explain the decision without notes.
+
+```dataview
+TABLE WITHOUT ID "Week " + key AS Week,
+  length(filter(rows, (r) => r.done)) + " / " + length(rows) AS Finished,
+  round(100 * length(filter(rows, (r) => r.done)) / length(rows)) + "%" AS Progress,
+  length(filter(rows, (r) => r.revisit)) AS Retry
+FROM "Lessons"
+WHERE course = "VCP-VVF"
+GROUP BY week
+SORT key ASC
+```
+
 ## Next five sessions
 
-Open the first unfinished lesson. Tick **Complete** after recording your evidence. Tick **Revisit** before completing a lesson if you want to retry it. These two properties also appear in each lesson and weekly plan.
-
-![[Course progress.base#Up next]]
+```dataview
+TABLE WITHOUT ID file.link AS Lesson, choice(revisit, "Retry", "Study") AS Focus
+FROM "Lessons"
+WHERE course = "VCP-VVF" AND !done
+SORT session ASC
+LIMIT 5
+```
 
 ## Review queue
 
-Use the first five minutes of your next study hour to retry one flagged decision. Clear **Revisit** when you can explain it unaided.
+```dataview
+LIST FROM "Lessons"
+WHERE course = "VCP-VVF" AND revisit
+SORT session ASC
+```
 
-![[Course progress.base#Review queue]]
+## Edit progress
 
-## Completed sessions
+![[Course progress.base#Up next]]
 
-Each row represents one hour of the 40-hour course.
-
-![[Course progress.base#Completed]]
-
-If the tables are hidden, enable Bases in Settings → Core plugins. The weekly links in [[Start Here]] work independently.
+[[Drawing notebook]] · [[Reading setup]] · [[Course progress.base|All sessions and completed work]]

@@ -63,6 +63,9 @@ The VCF Installer supports VVF deployment. A deployment specification ties host 
 
 ## 25 min · Lab
 
+> [!example] [[W05D1 - VVF deployment.excalidraw|Open the W05D1 Excalidraw canvas]]
+> Connect the hosts, vCenter, Operations and Logs. Label each arrow with the traffic it carries. Use this drawing for the lab below. [[Drawing notebook|All drawings]]
+
 - [ ] Draw the appliances and managed hosts. Mark the direction of management, telemetry and log traffic. Compare the proposed deployment with your current lab.
 
 ## 10 min · Check yourself

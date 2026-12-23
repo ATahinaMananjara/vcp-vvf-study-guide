@@ -63,6 +63,9 @@ Mirroring duplicates data. Erasure coding uses parity to save capacity at the co
 
 ## 25 min · Lab
 
+> [!example] [[W03D3 - Mirrors and parity.excalidraw|Open the W03D3 Excalidraw canvas]]
+> Draw a mirror and a parity layout. Mark independent failure domains. Use this drawing for the lab below. [[Drawing notebook|All drawings]]
+
 - [ ] Compare six independent hosts with six hosts grouped into three racks. Choose which can place a conventional six-domain RAID 6 object and explain why.
 
 - [ ] Draft a policy for one tolerated failure. Compare a mirror with supported parity layouts for the chosen architecture. Check placement eligibility.

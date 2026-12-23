@@ -59,6 +59,9 @@ Supervisor exposes Kubernetes APIs integrated with vSphere. A VKS workload clust
 
 ## 25 min · Lab
 
+> [!example] [[W04D1 - Supervisor and VKS.excalidraw|Open the W04D1 Excalidraw canvas]]
+> Draw the Supervisor API and the workload API separately. Trace one request to each. Use this drawing for the lab below. [[Drawing notebook|All drawings]]
+
 - [ ] Sketch who owns each API. Trace a request for an entire cluster separately from a request to run one pod.
 
 - [ ] Draw administrator, Supervisor API, namespace, workload API, node and pod. Mark where each request terminates.

@@ -59,6 +59,9 @@ Namespace permissions authorize users. Resource limits constrain aggregate usage
 
 ## 25 min · Lab
 
+> [!example] [[W04D3 - Namespace access.excalidraw|Open the W04D3 Excalidraw canvas]]
+> Connect a namespace to its users, quota, VM classes and storage policies. Use this drawing for the lab below. [[Drawing notebook|All drawings]]
+
 - [ ] Compare two requests from the same user where only one image appears. Inspect the namespace content library or image association before changing permissions.
 
 - [ ] Design a development namespace with a group, quota, allowed class and policy. Map a persistent volume claim to a storage class.
