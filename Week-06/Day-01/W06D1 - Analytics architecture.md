@@ -1,6 +1,7 @@
 ---
 course: VCP-VVF
 session: 26
+hours: 3
 week: 6
 day: 1
 done: false
@@ -10,12 +11,14 @@ revisit: false
 
 # Analytics architecture
 
-Week 6 · Day 1 · 20 min lesson + 40 min practice · Objectives 4.3
+Week 6 · Day 1 · 3 hours · Objectives 4.3
 
 > [!info] Lab setup
 > VCF Operations / Logs or Orchestrator required for live practice. Use the scenario worksheet below if absent.
 
-## 5 min · Start with a problem
+## 10 min · Recall and predict
+
+From memory, revisit [[W05D5 - Host configuration and lifecycle]], [[W05D3 - Licensing and appliance protection]], [[W04D4 - Supervisor readiness]]. Name the constraint that changed each answer. Then attempt the question below.
 
 > [!goal] Exam target
 > Use the scope of missing data to distinguish collector and analytics failures.
@@ -24,7 +27,7 @@ Week 6 · Day 1 · 20 min lesson + 40 min practice · Objectives 4.3
 
 - [ ] Make a prediction in your own words. If you need a refresher, revisit [[W05D1 - VVF deployment|VVF deployment]].
 
-## 15 min · Learn
+## 30 min · Learn
 
 ### What the terms mean
 
@@ -56,6 +59,22 @@ Operations analytics nodes process data. A primary replica supports HA. Cloud pr
 - A cloud proxy can collect near remote endpoints, while analytics nodes store and analyze observations.
 
 - Distinguish loss of collection at one site from an analytics outage affecting all sites.
+
+## 20 min · Reference diagram
+
+A collector retrieves data using an account and adapter. An analytics cluster stores and processes it. Primary, replica and data roles answer different availability and scale questions. A remote proxy places collection near the managed systems.
+
+```mermaid
+flowchart TD
+    N0["vCenter adapter"] --> N1["Collector"] --> N2["Analytics cluster"] --> N3["Dashboard"]
+    N4["Remote site"] --> N5["Cloud proxy"] --> N2["Analytics cluster"]
+```
+
+Follow one arrow at a time. Explain whether it represents data flow, control or a dependency. Hide the reference and reproduce it on [[W06D1 - Analytics architecture.excalidraw|your drawing]]. Mark the first affected component if one connection fails.
+
+**VVF 9 focus.** Use the named 9.x product for live administration. With base vSphere 8 use the worked dataset and record the result as simulated.
+
+**Reading** · [Broadcom exam guide](https://docs.broadcom.com/docs/vmware-vsphere-foundation-administrator-exam-guide) · [Vendor reference or worked support case](https://knowledge.broadcom.com/external/article/420386) · [[Blueprint evidence map]]
 
 ## Continue
 

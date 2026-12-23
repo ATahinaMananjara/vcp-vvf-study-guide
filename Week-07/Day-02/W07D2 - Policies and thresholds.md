@@ -1,6 +1,7 @@
 ---
 course: VCP-VVF
 session: 32
+hours: 3
 week: 7
 day: 2
 done: false
@@ -10,12 +11,14 @@ revisit: false
 
 # Policies and thresholds
 
-Week 7 · Day 2 · 20 min lesson + 40 min practice · Objectives 4.3
+Week 7 · Day 2 · 3 hours · Objectives 4.3
 
 > [!info] Lab setup
 > VCF Operations / Logs or Orchestrator required for live practice. Use the scenario worksheet below if absent.
 
-## 5 min · Start with a problem
+## 10 min · Recall and predict
+
+From memory, revisit [[W07D1 - Reports and dashboards]], [[W06D4 - Explore Logs]], [[W05D5 - Host configuration and lifecycle]]. Name the constraint that changed each answer. Then attempt the question below.
 
 > [!goal] Exam target
 > Distinguish symptom detection, alert creation and notification delivery.
@@ -24,7 +27,7 @@ Week 7 · Day 2 · 20 min lesson + 40 min practice · Objectives 4.3
 
 - [ ] Make a prediction in your own words. If you need a refresher, revisit [[W06D3 - Correlate metrics and logs|Correlate metrics and logs]].
 
-## 15 min · Learn
+## 30 min · Learn
 
 ### What the terms mean
 
@@ -58,6 +61,22 @@ A symptom expresses a condition. An alert combines symptoms and recommendations.
 - Dynamic thresholds learn normal variation, useful when a predictable nightly batch triggers fixed-limit noise.
 
 - Keep hard limits for absolute constraints.
+
+## 20 min · Reference diagram
+
+Define the metric, operator, threshold and persistence. A policy determines effective settings for a group. Notification rules route generated alerts. Distinguish a sample count from elapsed time and define a separate recovery condition.
+
+```mermaid
+flowchart TD
+    N0["Metric"] --> N1["Symptom"] --> N2["Alert definition"] --> N3["Recommendation"]
+    N2["Alert definition"] --> N4["Notification rule"] --> N5["Destination"]
+```
+
+Follow one arrow at a time. Explain whether it represents data flow, control or a dependency. Hide the reference and reproduce it on [[W07D2 - Policies and thresholds.excalidraw|your drawing]]. Mark the first affected component if one connection fails.
+
+**VVF 9 focus.** Use the named 9.x product for live administration. With base vSphere 8 use the worked dataset and record the result as simulated.
+
+**Reading** · [Broadcom exam guide](https://docs.broadcom.com/docs/vmware-vsphere-foundation-administrator-exam-guide) · [Vendor reference or worked support case](https://knowledge.broadcom.com/external/article/463241/vcf-operations-triggers-recurring-esxi-h.html) · [[Blueprint evidence map]]
 
 ## Continue
 

@@ -1,6 +1,7 @@
 ---
 course: VCP-VVF
 session: 31
+hours: 3
 week: 7
 day: 1
 done: false
@@ -10,12 +11,14 @@ revisit: false
 
 # Reports and dashboards
 
-Week 7 · Day 1 · 20 min lesson + 40 min practice · Objectives 4.3
+Week 7 · Day 1 · 3 hours · Objectives 4.3
 
 > [!info] Lab setup
 > VCF Operations / Logs or Orchestrator required for live practice. Use the scenario worksheet below if absent.
 
-## 5 min · Start with a problem
+## 10 min · Recall and predict
+
+From memory, revisit [[W06D5 - Content packs and dashboards]], [[W06D3 - Correlate metrics and logs]], [[W05D4 - Certificate trust]]. Name the constraint that changed each answer. Then attempt the question below.
 
 > [!goal] Exam target
 > Choose a scheduled report or interactive dashboard for the intended audience.
@@ -24,7 +27,7 @@ Week 7 · Day 1 · 20 min lesson + 40 min practice · Objectives 4.3
 
 - [ ] Make a prediction in your own words. If you need a refresher, revisit [[W06D3 - Correlate metrics and logs|Correlate metrics and logs]].
 
-## 15 min · Learn
+## 30 min · Learn
 
 ### What the terms mean
 
@@ -60,6 +63,22 @@ A dashboard can pass the selected object from a provider widget to a receiving c
 - A view supplies the object type, transformation and columns.
 
 - A dashboard interaction passes a selected object to another widget.
+
+## 20 min · Reference diagram
+
+A list view defines rows, columns, units and aggregation. A template packages views for export. A dashboard uses widgets for exploration. A widget can use fixed input or receive selection from another widget. A scheduled report retains its configured scope.
+
+```mermaid
+flowchart TD
+    N0["Object type"] --> N1["View"] --> N2["Report template"] --> N3["Schedule"]
+    N4["Selector"] --> N5["Receiving widget"] --> N6["Trend"]
+```
+
+Follow one arrow at a time. Explain whether it represents data flow, control or a dependency. Hide the reference and reproduce it on [[W07D1 - Reports and dashboards.excalidraw|your drawing]]. Mark the first affected component if one connection fails.
+
+**VVF 9 focus.** Use the named 9.x product for live administration. With base vSphere 8 use the worked dataset and record the result as simulated.
+
+**Reading** · [Broadcom exam guide](https://docs.broadcom.com/docs/vmware-vsphere-foundation-administrator-exam-guide) · [Vendor reference or worked support case](https://knowledge.broadcom.com/external/article/391338/pdf-reports-from-vcf-operations-shows-in.html) · [[Blueprint evidence map]]
 
 ## Continue
 

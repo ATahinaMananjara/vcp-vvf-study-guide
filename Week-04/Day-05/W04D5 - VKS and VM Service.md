@@ -1,6 +1,7 @@
 ---
 course: VCP-VVF
 session: 20
+hours: 3
 week: 4
 day: 5
 done: false
@@ -10,12 +11,14 @@ revisit: false
 
 # VKS and VM Service
 
-Week 4 · Day 5 · 20 min lesson + 40 min practice · Objectives 2.5, 4.4
+Week 4 · Day 5 · 3 hours · Objectives 2.5 4.4
 
 > [!info] Lab setup
 > Feature lab • Requires the relevant vSAN or Supervisor infrastructure for live configuration. Use a diagram if absent.
 
-## 5 min · Start with a problem
+## 10 min · Recall and predict
+
+From memory, revisit [[W04D4 - Supervisor readiness]], [[W04D2 - Supervisor network design]], [[W03D3 - Mirrors and parity]]. Name the constraint that changed each answer. Then attempt the question below.
 
 > [!goal] Exam target
 > Choose VM Service or VKS based on what the tenant wants to create.
@@ -24,7 +27,7 @@ Week 4 · Day 5 · 20 min lesson + 40 min practice · Objectives 2.5, 4.4
 
 - [ ] Make a prediction in your own words. If you need a refresher, revisit [[W04D3 - Namespace access|Namespace access]].
 
-## 15 min · Learn
+## 30 min · Learn
 
 ### What the terms mean
 
@@ -60,6 +63,22 @@ Platform controllers support core functions such as storage integration. Optiona
 - Use VKS for Kubernetes cluster lifecycle.
 
 - A service registered in a catalog still needs installation and healthy status on the selected Supervisor.
+
+## 20 min · Reference diagram
+
+A core capability supports normal platform operation. An optional service requires a compatible version, installation and readiness on the target Supervisor. A service package version, a Kubernetes release and a node image are separate compatibility decisions.
+
+```mermaid
+flowchart TD
+    N0["Supervisor"] --> N1["VKS"] --> N2["Cluster"] --> N3["Worker pool"]
+    N0["Supervisor"] --> N4["VM Service"] --> N5["VM"]
+```
+
+Follow one arrow at a time. Explain whether it represents data flow, control or a dependency. Hide the reference and reproduce it on [[W04D5 - VKS and VM Service.excalidraw|your drawing]]. Mark the first affected component if one connection fails.
+
+**Supervisor lab.** A compatible Supervisor, services, access and networking are required for live work. The workbook supports an offline run.
+
+**Reading** · [Broadcom exam guide](https://docs.broadcom.com/docs/vmware-vsphere-foundation-administrator-exam-guide) · [Vendor reference or worked support case](https://blogs.vmware.com/cloud-foundation/2025/06/17/kubernetes-on-vmware-cloud-foundation-9-0-a-single-platform-for-all-workloads/) · [[Blueprint evidence map]]
 
 ## Continue
 

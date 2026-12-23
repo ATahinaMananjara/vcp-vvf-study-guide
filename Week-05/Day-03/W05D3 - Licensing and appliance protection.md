@@ -1,6 +1,7 @@
 ---
 course: VCP-VVF
 session: 23
+hours: 3
 week: 5
 day: 3
 done: false
@@ -10,12 +11,14 @@ revisit: false
 
 # Licensing and appliance protection
 
-Week 5 · Day 3 · 20 min lesson + 40 min practice · Objectives 4.2
+Week 5 · Day 3 · 3 hours · Objectives 4.2
 
 > [!info] Lab setup
 > Use VAMI on vCenter 8. Compare with VVF 9 licensing on paper.
 
-## 5 min · Start with a problem
+## 10 min · Recall and predict
+
+From memory, revisit [[W05D2 - Identity and authorization]], [[W04D5 - VKS and VM Service]], [[W04D1 - Supervisor and VKS]]. Name the constraint that changed each answer. Then attempt the question below.
 
 > [!goal] Exam target
 > Distinguish VVF 9 license management from appliance backup and restoration.
@@ -24,7 +27,7 @@ Week 5 · Day 3 · 20 min lesson + 40 min practice · Objectives 4.2
 
 - [ ] Make a prediction in your own words. If you need a refresher, revisit [[W01D2 - Placement and resource controls|Placement and resource controls]].
 
-## 15 min · Learn
+## 30 min · Learn
 
 ### What the terms mean
 
@@ -56,6 +59,22 @@ VVF 9 uses subscription license files through VCF Operations and the Business Se
 - Use the appliance management interface (VAMI) at https://<vcenter-fqdn>:5480 for networking, time, services, updates and scheduled file-based backups to external storage.
 
 - Keep the restore target reachable without vCenter.
+
+## 20 min · Reference diagram
+
+A valid entitlement permits product use. Appliance recovery restores system state. VVF 9 uses subscription license files and Operations registration. vSphere 8 key assignment remains useful for comparison but cannot reproduce that process.
+
+```mermaid
+flowchart TD
+    N0["Entitlement"] --> N1["Business Services Console"] --> N2["VCF Operations"] --> N3["License assignment"]
+    N4["VAMI"] --> N5["External backup"] --> N6["Restore installer"]
+```
+
+Follow one arrow at a time. Explain whether it represents data flow, control or a dependency. Hide the reference and reproduce it on [[W05D3 - Licensing and appliance protection.excalidraw|your drawing]]. Mark the first affected component if one connection fails.
+
+**Version boundary.** Practice the transferable steps on vSphere 8. Check the linked reading and the VVF 9 workflow before assuming a menu, license or lifecycle path is identical.
+
+**Reading** · [Broadcom exam guide](https://docs.broadcom.com/docs/vmware-vsphere-foundation-administrator-exam-guide) · [Vendor reference or worked support case](https://knowledge.broadcom.com/external/article/437250/upgrade-path-from-vsphere-8x-to-vmware.html) · [[Blueprint evidence map]]
 
 ## Continue
 

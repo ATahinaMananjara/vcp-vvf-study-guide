@@ -1,6 +1,7 @@
 ---
 course: VCP-VVF
 session: 13
+hours: 3
 week: 3
 day: 3
 done: false
@@ -10,12 +11,14 @@ revisit: false
 
 # Mirrors and parity
 
-Week 3 · Day 3 · 20 min lesson + 40 min practice · Objectives 2.3
+Week 3 · Day 3 · 3 hours · Objectives 2.3
 
 > [!info] Lab setup
 > Feature lab • Requires the relevant vSAN or Supervisor infrastructure for live configuration. Use a diagram if absent.
 
-## 5 min · Start with a problem
+## 10 min · Recall and predict
+
+From memory, revisit [[W03D2 - Quorum and rack failures]], [[W02D5 - Policy decisions]], [[W02D1 - Packet path and security]]. Name the constraint that changed each answer. Then attempt the question below.
 
 > [!goal] Exam target
 > Choose a protection layout using failure tolerance and independent placement domains.
@@ -24,7 +27,7 @@ Week 3 · Day 3 · 20 min lesson + 40 min practice · Objectives 2.3
 
 - [ ] Make a prediction in your own words. If you need a refresher, revisit [[W03D2 - Quorum and rack failures|Quorum and rack failures]].
 
-## 15 min · Learn
+## 30 min · Learn
 
 ### What the terms mean
 
@@ -60,6 +63,22 @@ Mirroring duplicates data. Erasure coding uses parity to save capacity at the co
 - RAID 5 FTT 1 trades lower capacity overhead for parity work compared with a mirror.
 
 - Check ESA versus OSA placement requirements separately.
+
+## 20 min · Reference diagram
+
+A conventional RAID 6 stripe with four data chunks and two parity chunks consumes roughly 1.5 times the logical data before other overhead. A two-copy mirror consumes roughly twice the logical data. Layout and protection level must be compared together.
+
+```mermaid
+flowchart TD
+    N0["Protection goal"] --> N1["FTT"] --> N2["RAID layout"] --> N3["Fault domains"]
+    N2["RAID layout"] --> N4["Capacity overhead"]
+```
+
+Follow one arrow at a time. Explain whether it represents data flow, control or a dependency. Hide the reference and reproduce it on [[W03D3 - Mirrors and parity.excalidraw|your drawing]]. Mark the first affected component if one connection fails.
+
+**vSphere 8 lab.** Use a supported training environment. For unavailable features use the case and label the result simulated.
+
+**Reading** · [Broadcom exam guide](https://docs.broadcom.com/docs/vmware-vsphere-foundation-administrator-exam-guide) · [Vendor reference or worked support case](https://knowledge.broadcom.com/external/article/423188/vsan-object-health-shows-all-objects-in.html) · [[Blueprint evidence map]]
 
 ## Continue
 

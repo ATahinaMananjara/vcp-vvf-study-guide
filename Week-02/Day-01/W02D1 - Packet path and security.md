@@ -1,6 +1,7 @@
 ---
 course: VCP-VVF
 session: 6
+hours: 3
 week: 2
 day: 1
 done: false
@@ -10,12 +11,14 @@ revisit: false
 
 # Packet path and security
 
-Week 2 · Day 1 · 20 min lesson + 40 min practice · Objectives 2.4
+Week 2 · Day 1 · 3 hours · Objectives 2.4
 
 > [!info] Lab setup
 > vSphere 8 • Use your lab inventory or model missing resources.
 
-## 5 min · Start with a problem
+## 10 min · Recall and predict
+
+From memory, revisit [[W01D5 - Templates and encryption]], [[W01D3 - Choose VM hardware]]. Name the constraint that changed each answer. Then attempt the question below.
 
 > [!goal] Exam target
 > Trace a failed packet and identify the first network boundary it cannot cross.
@@ -24,7 +27,7 @@ Week 2 · Day 1 · 20 min lesson + 40 min practice · Objectives 2.4
 
 - [ ] Make a prediction in your own words. If you need a refresher, revisit [[W01D1 - Host and appliance|Host and appliance]].
 
-## 15 min · Learn
+## 30 min · Learn
 
 ### What the terms mean
 
@@ -58,6 +61,22 @@ A VM NIC attaches to a port group. The switch selects an uplink for off-host tra
 - Reject Forged Transmits checks the source MAC on outbound frames.
 
 - Promiscuous mode controls visibility of other traffic.
+
+## 20 min · Reference diagram
+
+An Ethernet frame carries source and destination MAC addresses. The virtual switch handles local delivery before considering a physical uplink. A VLAN separates broadcast domains. A default gateway routes between IP subnets.
+
+```mermaid
+flowchart TD
+    N0["Guest NIC"] --> N1["Port group"] --> N2["Standard switch"] --> N3["Uplink"] --> N4["Physical switch"]
+    N2["Standard switch"] --> N5["Local peer"]
+```
+
+Follow one arrow at a time. Explain whether it represents data flow, control or a dependency. Hide the reference and reproduce it on [[W02D1 - Packet path and security.excalidraw|your drawing]]. Mark the first affected component if one connection fails.
+
+**vSphere 8 lab.** Use a supported training environment. For unavailable features use the case and label the result simulated.
+
+**Reading** · [Broadcom exam guide](https://docs.broadcom.com/docs/vmware-vsphere-foundation-administrator-exam-guide) · [Vendor reference or worked support case](https://knowledge.broadcom.com/external/article/311724) · [[Blueprint evidence map]]
 
 ## Continue
 

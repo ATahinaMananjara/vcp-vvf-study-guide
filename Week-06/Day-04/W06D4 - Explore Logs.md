@@ -1,6 +1,7 @@
 ---
 course: VCP-VVF
 session: 29
+hours: 3
 week: 6
 day: 4
 done: false
@@ -10,12 +11,14 @@ revisit: false
 
 # Explore Logs
 
-Week 6 · Day 4 · 20 min lesson + 40 min practice · Objectives 4.3
+Week 6 · Day 4 · 3 hours · Objectives 4.3
 
 > [!info] Lab setup
 > VCF Operations / Logs or Orchestrator required for live practice. Use the scenario worksheet below if absent.
 
-## 5 min · Start with a problem
+## 10 min · Recall and predict
+
+From memory, revisit [[W06D3 - Correlate metrics and logs]], [[W06D1 - Analytics architecture]], [[W05D2 - Identity and authorization]]. Name the constraint that changed each answer. Then attempt the question below.
 
 > [!goal] Exam target
 > Narrow a log query without losing the affected hosts.
@@ -24,7 +27,7 @@ Week 6 · Day 4 · 20 min lesson + 40 min practice · Objectives 4.3
 
 - [ ] Make a prediction in your own words. If you need a refresher, revisit [[W06D3 - Correlate metrics and logs|Correlate metrics and logs]].
 
-## 15 min · Learn
+## 30 min · Learn
 
 ### What the terms mean
 
@@ -56,6 +59,22 @@ Narrow a query by time and source before filtering message text. Grouping by hos
 - Group by source before narrowing to a single host.
 
 - Inspect an original event to confirm the parsed field and avoid counting retries as distinct users.
+
+## 20 min · Reference diagram
+
+Search first for a known event to confirm access. A filter narrows records. Aggregation counts them by selected dimensions. Count distinct users separately from event volume. Time window boundaries can change which retries are included.
+
+```mermaid
+flowchart TD
+    N0["Time range"] --> N1["Source filter"] --> N2["Parsed field"] --> N3["Group count"]
+    N4["Raw event"] --> N5["Parser"] --> N2["Parsed field"]
+```
+
+Follow one arrow at a time. Explain whether it represents data flow, control or a dependency. Hide the reference and reproduce it on [[W06D4 - Explore Logs.excalidraw|your drawing]]. Mark the first affected component if one connection fails.
+
+**VVF 9 focus.** Use the named 9.x product for live administration. With base vSphere 8 use the worked dataset and record the result as simulated.
+
+**Reading** · [Broadcom exam guide](https://docs.broadcom.com/docs/vmware-vsphere-foundation-administrator-exam-guide) · [Vendor reference or worked support case](https://knowledge.broadcom.com/external/article/433041/partition-index-text-match-filter-is-not.html) · [[Blueprint evidence map]]
 
 ## Continue
 

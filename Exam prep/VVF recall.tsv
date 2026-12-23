@@ -1,0 +1,240 @@
+Which concept lets you schedule two independent guest operating systems directly on a rack server?	ESXi — W01D1 - Host and appliance	VVF::2.1
+Which concept lets you start a Linux guest from a Windows desktop application?	Workstation — W01D1 - Host and appliance	VVF::2.1
+Which concept lets you coordinate inventory and operations across six hosts?	vCenter — W01D1 - Host and appliance	VVF::2.1
+Which concept lets you provide a guest communication channel for orderly shutdown?	VMware Tools — W01D1 - Host and appliance	VVF::2.1
+Which concept lets you present a schedulable processor to a guest?	Virtual CPU — W01D1 - Host and appliance	VVF::2.1
+Which concept lets you retain a guest filesystem across power cycles?	Virtual disk — W01D1 - Host and appliance	VVF::2.1
+Which concept lets you give a guest an Ethernet endpoint?	Virtual NIC — W01D1 - Host and appliance	VVF::2.1
+Which concept lets you carry virtual switch traffic to a physical network?	Physical uplink — W01D1 - Host and appliance	VVF::2.1
+Which concept lets you inspect the running VM list directly when central management is offline?	Host Client — W01D1 - Host and appliance	VVF::2.2
+Which concept lets you check the membership of several clusters through one console?	vSphere Client — W01D1 - Host and appliance	VVF::2.2
+Which concept lets you schedule an external file backup of the management appliance?	VAMI — W01D1 - Host and appliance	VVF::2.2
+Which concept lets you review host management addressing at the physical console?	Direct Console User Interface — W01D1 - Host and appliance	VVF::2.2
+Which concept lets you move running guests to relieve a CPU imbalance?	DRS — W01D2 - Placement and resource controls	VVF::2.2
+Which concept lets you restart guests after an unexpected server outage?	vSphere HA — W01D2 - Placement and resource controls	VVF::2.2
+Which concept lets you maintain a synchronized secondary for a supported critical VM?	Fault Tolerance — W01D2 - Placement and resource controls	VVF::2.2
+Which concept lets you act on a hardware provider warning before failure?	Proactive HA — W01D2 - Placement and resource controls	VVF::2.2
+Which concept lets you guarantee a minimum CPU entitlement before accepting a power-on?	Reservation — W01D2 - Placement and resource controls	VVF::2.2
+Which concept lets you hold a VM below a contracted ceiling on an idle host?	Limit — W01D2 - Placement and resource controls	VVF::2.2
+Which concept lets you give a busy sibling twice the relative priority during contention?	Shares — W01D2 - Placement and resource controls	VVF::2.2
+Which concept lets you retain restart headroom before admitting more workloads?	Admission control — W01D2 - Placement and resource controls	VVF::2.2
+Which concept lets you separate two replicas across hosts?	VM anti-affinity — W01D2 - Placement and resource controls	VVF::2.2
+Which concept lets you favor co-location of two tightly coupled VMs?	VM affinity — W01D2 - Placement and resource controls	VVF::2.2
+Which concept lets you constrain a licensed workload to a specific server group?	VM–host rule — W01D2 - Placement and resource controls	VVF::2.2
+Which concept lets you exclude one guest from automatic load-balancing moves?	VM automation override — W01D2 - Placement and resource controls	VVF::2.2
+Which concept lets you provide an optimized disk controller for a guest with the required driver?	PVSCSI — W01D3 - Choose VM hardware	VVF::2.2
+Which concept lets you reduce guest networking overhead with a virtualization-aware driver?	VMXNET3 — W01D3 - Choose VM hardware	VVF::2.2
+Which concept lets you increase memory while a supported guest remains online?	Hot add — W01D3 - Choose VM hardware	VVF::2.2
+Which concept lets you determine which virtual devices an older destination can present?	VM compatibility level — W01D3 - Choose VM hardware	VVF::2.2
+Which concept lets you defer allocation of unwritten disk space?	Thin — W01D3 - Choose VM hardware	VVF::2.2
+Which concept lets you reserve full capacity now and initialize blocks on their first write?	Lazy-zeroed thick — W01D3 - Choose VM hardware	VVF::2.2
+Which concept lets you allocate and initialize the whole disk during creation?	Eager-zeroed thick — W01D3 - Choose VM hardware	VVF::2.2
+Which concept lets you capture changed blocks after a restore point?	Snapshot delta — W01D3 - Choose VM hardware	VVF::2.2
+Which concept lets you discard changes from a failed update using an existing restore point?	Revert — W01D4 - Guest operations and recovery	VVF::2.2
+Which concept lets you retain the successful patch while retiring its restore point?	Delete snapshot — W01D4 - Guest operations and recovery	VVF::2.2
+Which concept lets you recover after the entire source datastore is destroyed?	Restore backup — W01D4 - Guest operations and recovery	VVF::2.2
+Which concept lets you resolve a remaining delta-chain warning after snapshot removal?	Consolidate disks — W01D4 - Guest operations and recovery	VVF::2.2
+Which concept lets you maintain a reusable golden VM for new deployments?	Template — W01D5 - Templates and encryption	VVF::2.2
+Which concept lets you obtain a separate runnable copy that does not rely on parent disks?	Full clone — W01D5 - Templates and encryption	VVF::2.2
+Which concept lets you save space by retaining a dependency on base disks?	Linked clone — W01D5 - Templates and encryption	VVF::2.2
+Which concept lets you synchronize a catalog maintained by a remote publisher?	Subscribed library — W01D5 - Templates and encryption	VVF::2.2
+Which concept lets you prevent migration over an unencrypted channel?	Required encrypted vMotion — W01D5 - Templates and encryption	VVF::2.2
+Which concept lets you prefer encryption but allow migration when unavailable?	Opportunistic encrypted vMotion — W01D5 - Templates and encryption	VVF::2.2
+Which concept lets you protect a VM’s stored files using keys?	VM encryption — W01D5 - Templates and encryption	VVF::2.2
+Which concept lets you recover key material after a management system loss?	Native Key Provider backup — W01D5 - Templates and encryption	VVF::2.2
+Which concept lets you reject outgoing frames whose source differs from the effective MAC?	Forged Transmits — W02D1 - Packet path and security	VVF::2.4
+Which concept lets you block inbound delivery after an unauthorized effective address change?	MAC Address Changes — W02D1 - Packet path and security	VVF::2.4
+Which concept lets you allow an approved analyzer to observe other eligible traffic on the port group?	Promiscuous mode — W02D1 - Packet path and security	VVF::2.4
+Which concept lets you separate two broadcast domains using tags?	VLAN assignment — W02D1 - Packet path and security	VVF::2.4
+Which concept lets you apply a common network policy to several guest ports?	Port group — W02D1 - Packet path and security	VVF::2.4
+Which concept lets you carry frames from the host to the upstream switch?	Uplink — W02D1 - Packet path and security	VVF::2.4
+Which concept lets you route a guest packet beyond its IP subnet?	Default gateway — W02D1 - Packet path and security	VVF::2.4
+Which concept lets you supply the host’s own IP endpoint for a network service?	VMkernel adapter — W02D1 - Packet path and security	VVF::2.4
+Which concept lets you maintain switch configuration independently per host?	Standard switch — W02D2 - VMkernel and switching	VVF::2.4
+Which concept lets you manage common port policy across a cluster through vCenter?	Distributed switch — W02D2 - VMkernel and switching	VVF::2.4
+Which concept lets you negotiate a physical bundle with a supported distributed switch?	LACP — W02D2 - VMkernel and switching	VVF::2.4
+Which concept lets you choose an uplink by virtual port without a negotiated channel?	Originating virtual port — W02D2 - VMkernel and switching	VVF::2.4
+Which concept lets you transfer active guest execution between compatible hosts?	vMotion — W02D2 - VMkernel and switching	VVF::2.4
+Which concept lets you carry synchronization traffic to a secondary VM?	FT logging — W02D2 - VMkernel and switching	VVF::2.4
+Which concept lets you exchange distributed storage components between hosts?	vSAN traffic — W02D2 - VMkernel and switching	VVF::2.4
+Which concept lets you keep the host reachable for administration?	Management traffic — W02D2 - VMkernel and switching	VVF::2.4
+Which concept lets you mount a remote directory supplied by a NAS?	NFS — W02D3 - VMFS and datastore growth	VVF::2.3
+Which concept lets you format a new shared block device with a cluster-aware filesystem?	VMFS — W02D3 - VMFS and datastore growth	VVF::2.3
+Which concept lets you represent the blocks of one ordinary VM disk?	VMDK — W02D3 - VMFS and datastore growth	VVF::2.3
+Which concept lets you pool local devices across ESXi hosts into shared storage?	vSAN — W02D3 - VMFS and datastore growth	VVF::2.3
+Which concept lets you discover a LUN size change previously invisible to ESXi?	Device rescan — W02D3 - VMFS and datastore growth	VVF::2.3
+Which concept lets you claim available space after the device already reports its larger size?	VMFS expansion — W02D3 - VMFS and datastore growth	VVF::2.3
+Which concept lets you increase a guest disk’s advertised size using free datastore capacity?	Virtual disk expansion — W02D3 - VMFS and datastore growth	VVF::2.3
+Which concept lets you consume adjacent unallocated sectors already visible inside the VM?	Guest partition growth — W02D3 - VMFS and datastore growth	VVF::2.3
+Which concept lets you originate SCSI requests on the ESXi side?	Initiator — W02D4 - iSCSI and multipathing	VVF::2.3
+Which concept lets you supply the array address and port for a storage session?	Target portal — W02D4 - iSCSI and multipathing	VVF::2.3
+Which concept lets you restrict which logical units an initiator can see at the array?	LUN masking — W02D4 - iSCSI and multipathing	VVF::2.3
+Which concept lets you rotate I/O through eligible device paths?	Round Robin — W02D4 - iSCSI and multipathing	VVF::2.3
+Which concept lets you decide whether two discovered paths reach one logical disk?	Device identifier — W02D4 - iSCSI and multipathing	VVF::2.3
+Which concept lets you identify a route currently unavailable for I/O?	Path state — W02D4 - iSCSI and multipathing	VVF::2.3
+Which concept lets you determine how a multipathing plugin chooses among working routes?	Path selection policy — W02D4 - iSCSI and multipathing	VVF::2.3
+Which concept lets you find a switch whose failure would interrupt every path?	Fabric topology — W02D4 - iSCSI and multipathing	VVF::2.3
+Which concept lets you screen datastores against requirements before placement?	Compatibility — W02D5 - Policy decisions	VVF::2.3
+Which concept lets you check whether an existing object still satisfies assigned requirements?	Compliance — W02D5 - Policy decisions	VVF::2.3
+Which concept lets you determine whether a compatible target has room for another disk?	Free capacity — W02D5 - Policy decisions	VVF::2.3
+Which concept lets you determine whether the existing object can still answer reads?	Accessibility — W02D5 - Policy decisions	VVF::2.3
+Which concept lets you identify the device serving the cache role in a traditional disk group?	OSA cache device — W03D1 - Build a vSAN cluster	VVF::2.3
+Which concept lets you organize supported single-tier devices on one host without OSA disk groups?	ESA storage pool — W03D1 - Build a vSAN cluster	VVF::2.3
+Which concept lets you supply an independent voting component for a two-data-node design?	Witness appliance — W03D1 - Build a vSAN cluster	VVF::2.3
+Which concept lets you connect cluster peers for storage traffic?	vSAN VMkernel interface — W03D1 - Build a vSAN cluster	VVF::2.3
+Which concept lets you represent hosts sharing a rack power supply?	Fault domain — W03D2 - Quorum and rack failures	VVF::2.3
+Which concept lets you contribute a vote without storing another complete data copy?	Witness component — W03D2 - Quorum and rack failures	VVF::2.3
+Which concept lets you determine which partition holds the majority needed to proceed?	Quorum — W03D2 - Quorum and rack failures	VVF::2.3
+Which concept lets you bring stale components back up to date after reconnection?	Resynchronization — W03D2 - Quorum and rack failures	VVF::2.3
+Which concept lets you store two complete copies for single-failure protection?	RAID 1 mirror — W03D3 - Mirrors and parity	VVF::2.3
+Which concept lets you use single-parity protection with suitable placement?	RAID 5 — W03D3 - Mirrors and parity	VVF::2.3
+Which concept lets you retain two-failure protection using double parity?	RAID 6 — W03D3 - Mirrors and parity	VVF::2.3
+Which concept lets you accept loss of the sole component for disposable scratch data?	FTT 0 — W03D3 - Mirrors and parity	VVF::2.3
+Which concept lets you retire a server after moving its storage components away?	Full data migration — W03D4 - Maintenance and resync	VVF::2.3
+Which concept lets you keep objects reachable for a short outage while accepting temporary reduced protection?	Ensure accessibility — W03D4 - Maintenance and resync	VVF::2.3
+Which concept lets you select the option that explicitly requests no component evacuation?	No data migration — W03D4 - Maintenance and resync	VVF::2.3
+Which concept lets you estimate object impact and required capacity before maintenance?	Data migration precheck — W03D4 - Maintenance and resync	VVF::2.3
+Which concept lets you encode repetitive content in fewer bytes?	Compression — W03D5 - Efficiency and capacity	VVF::2.3
+Which concept lets you avoid storing identical blocks repeatedly where supported?	Deduplication — W03D5 - Efficiency and capacity	VVF::2.3
+Which concept lets you allocate additional backing space only as writes occur?	Thin provisioning — W03D5 - Efficiency and capacity	VVF::2.3
+Which concept lets you retain space for transient storage work?	Operational reserve — W03D5 - Efficiency and capacity	VVF::2.3
+Which concept lets you estimate when a growing cluster will exhaust its headroom?	Forecasting — W03D5 - Efficiency and capacity	VVF::2.3
+Which concept lets you adjust oversized VMs based on measured demand?	Rightsizing — W03D5 - Efficiency and capacity	VVF::2.3
+Which concept lets you recover capacity from abandoned resources?	Reclamation — W03D5 - Efficiency and capacity	VVF::2.3
+Which concept lets you model the effect of onboarding a new department before it arrives?	Scenario planning — W03D5 - Efficiency and capacity	VVF::2.3
+Which concept lets you package application code and dependencies into a versioned artifact?	Container image — W04D1 - Supervisor and VKS	VVF::2.5
+Which concept lets you store and distribute versioned images?	Registry — W04D1 - Supervisor and VKS	VVF::2.5
+Which concept lets you start a container from an image on the selected worker?	Container runtime — W04D1 - Supervisor and VKS	VVF::2.5
+Which concept lets you place cooperating containers together in one scheduled unit?	Pod — W04D1 - Supervisor and VKS	VVF::2.5
+Which concept lets you declare a rolling update of stateless application replicas?	Deployment — W04D1 - Supervisor and VKS	VVF::2.5
+Which concept lets you maintain a count of matching pods for a Deployment?	ReplicaSet — W04D1 - Supervisor and VKS	VVF::2.5
+Which concept lets you provide a stable access point to changing pod addresses?	Service — W04D1 - Supervisor and VKS	VVF::2.5
+Which concept lets you assign pending pods to eligible nodes?	Scheduler — W04D1 - Supervisor and VKS	VVF::2.5
+Which concept lets you give clients one stable frontend address?	Virtual IP — W04D2 - Supervisor network design	VVF::2.5
+Which concept lets you decide whether a backend should receive a new request?	Health probe — W04D2 - Supervisor network design	VVF::2.5
+Which concept lets you reserve a range for automated endpoint allocation?	Address pool — W04D2 - Supervisor network design	VVF::2.5
+Which concept lets you represent a deployment failure boundary for placement?	Zone — W04D2 - Supervisor network design	VVF::2.5
+Which concept lets you allow a group to edit objects only in its assigned tenant area?	Namespace role — W04D3 - Namespace access	VVF::2.5
+Which concept lets you bound the combined consumption of the tenant?	Resource quota — W04D3 - Namespace access	VVF::2.5
+Which concept lets you define an approved CPU and memory shape?	VM class — W04D3 - Namespace access	VVF::2.5
+Which concept lets you offer an approved operating-system artifact to that tenant?	Image source — W04D3 - Namespace access	VVF::2.5
+Which concept lets you request 20 GiB of durable storage from a workload namespace?	PersistentVolumeClaim — W04D3 - Namespace access	VVF::2.5
+Which concept lets you select provisioning behavior for a Kubernetes storage request?	StorageClass — W04D3 - Namespace access	VVF::2.5
+Which concept lets you represent the cluster storage resource bound to the request?	PersistentVolume — W04D3 - Namespace access	VVF::2.5
+Which concept lets you express infrastructure requirements for the backing disk?	vSphere storage policy — W04D3 - Namespace access	VVF::2.5
+Which concept lets you translate the API name to the expected frontend address?	DNS resolution — W04D4 - Supervisor readiness	VVF::4.1
+Which concept lets you deliver packets between the client and a nonlocal endpoint subnet?	Routing — W04D4 - Supervisor readiness	VVF::4.1
+Which concept lets you establish the identity presented by a caller?	API authentication — W04D4 - Supervisor readiness	VVF::4.1
+Which concept lets you decide whether an identified caller may create a resource?	API authorization — W04D4 - Supervisor readiness	VVF::4.1
+Which concept lets you provision a single declarative virtual appliance through Supervisor?	VM Service — W04D5 - VKS and VM Service	VVF::2.5
+Which concept lets you manage a tenant Kubernetes cluster and worker lifecycle?	VKS — W04D5 - VKS and VM Service	VVF::2.5
+Which concept lets you make a registered extension operational on a selected Supervisor?	Supervisor service installation — W04D5 - VKS and VM Service	VVF::2.5
+Which concept lets you run three replicas of a containerized API inside an existing cluster?	Workload Deployment — W04D5 - VKS and VM Service	VVF::2.5
+Which concept lets you increase the number of workers of an existing shape?	Node pool scaling — W04D5 - VKS and VM Service	VVF::2.5
+Which concept lets you bring up an updated worker before removing an older one?	Node replacement — W04D5 - VKS and VM Service	VVF::2.5
+Which concept lets you constrain how many replicas may become unavailable during voluntary eviction?	Pod disruption budget — W04D5 - VKS and VM Service	VVF::2.5
+Which concept lets you verify an intended Kubernetes version is supported before starting?	Release compatibility check — W04D5 - VKS and VM Service	VVF::2.5
+Which concept lets you validate infrastructure inputs for a new VVF 9 environment?	VCF Installer — W05D1 - VVF deployment	VVF::4.1
+Which concept lets you administer inventory and coordinated host operations?	vCenter — W05D1 - VVF deployment	VVF::4.1
+Which concept lets you forecast exhaustion across several managed clusters?	VCF Operations — W05D1 - VVF deployment	VVF::4.1
+Which concept lets you search raw infrastructure events across hosts?	VCF Operations for Logs — W05D1 - VVF deployment	VVF::4.1
+Which concept lets you find the appliance address using its full name?	Forward DNS — W05D1 - VVF deployment	VVF::4.1
+Which concept lets you confirm which name an address maps back to?	Reverse DNS — W05D1 - VVF deployment	VVF::4.1
+Which concept lets you align clocks across hosts and appliances?	NTP — W05D1 - VVF deployment	VVF::4.1
+Which concept lets you reach a management service outside the local subnet?	Default gateway — W05D1 - VVF deployment	VVF::4.1
+Which concept lets you make a supported corporate directory available for authentication?	Identity source — W05D2 - Identity and authorization	VVF::4.2
+Which concept lets you issue signed evidence of a successful sign-in?	Security Token Service — W05D2 - Identity and authorization	VVF::4.2
+Which concept lets you bundle the permitted inventory operations into a reusable definition?	Role — W05D2 - Identity and authorization	VVF::4.2
+Which concept lets you bind a principal and a set of rights to a specific inventory object?	Permission — W05D2 - Identity and authorization	VVF::4.2
+Which concept lets you extend an existing assignment down an inventory branch?	Propagation — W05D2 - Identity and authorization	VVF::4.2
+Which concept lets you explain rights inherited from a second directory group?	Group membership review — W05D2 - Identity and authorization	VVF::4.2
+Which concept lets you choose the narrowest rights and scope that allow a task?	Least privilege — W05D2 - Identity and authorization	VVF::4.2
+Which concept lets you demonstrate that a training operator cannot alter a production VM?	Negative access check — W05D2 - Identity and authorization	VVF::4.2
+Which concept lets you manage the subscription license assignment for a VVF 9 environment?	VCF Operations licensing — W05D3 - Licensing and appliance protection	VVF::4.2
+Which concept lets you access the organization’s subscription entitlement for the license workflow?	Business Services Console — W05D3 - Licensing and appliance protection	VVF::4.2
+Which concept lets you schedule an independent copy of appliance configuration and data?	VAMI backup — W05D3 - Licensing and appliance protection	VVF::4.2
+Which concept lets you reconstruct a lost management appliance from a supported backup?	Appliance installer restore — W05D3 - Licensing and appliance protection	VVF::4.2
+Which concept lets you check whether the certificate covers the configured endpoint name?	Subject alternative name — W05D4 - Certificate trust	VVF::4.2
+Which concept lets you identify the trusted root where certificate validation terminates?	Trust anchor — W05D4 - Certificate trust	VVF::4.2
+Which concept lets you determine whether a certificate is premature or expired?	Validity interval — W05D4 - Certificate trust	VVF::4.2
+Which concept lets you explain why one integration expects the previous certificate after renewal?	Certificate pin — W05D4 - Certificate trust	VVF::4.2
+Which concept lets you automate managed host certificates using the built-in issuing authority?	VMCA default issuance — W05D4 - Certificate trust	VVF::4.2
+Which concept lets you retain automated issuance under a parent enterprise authority?	Subordinate VMCA — W05D4 - Certificate trust	VVF::4.2
+Which concept lets you change the certificate presented by the vCenter endpoint alone?	Machine SSL replacement — W05D4 - Certificate trust	VVF::4.2
+Which concept lets you allow a client to validate an approved new issuer?	Trust store update — W05D4 - Certificate trust	VVF::4.2
+Which concept lets you specify the host base build and supported software components?	Desired image — W05D5 - Host configuration and lifecycle	VVF::4.2
+Which concept lets you standardize cluster host settings such as time sources?	Configuration profile — W05D5 - Host configuration and lifecycle	VVF::4.2
+Which concept lets you integrate supported firmware updates with lifecycle operations?	Hardware support manager — W05D5 - Host configuration and lifecycle	VVF::4.2
+Which concept lets you provision a stateless host through network boot?	Auto Deploy — W05D5 - Host configuration and lifecycle	VVF::4.2
+Which concept lets you check that an intended product combination is supported?	Interoperability review — W05D5 - Host configuration and lifecycle	VVF::4.2
+Which concept lets you identify installed packages that differ from the chosen target?	Compliance scan — W05D5 - Host configuration and lifecycle	VVF::4.2
+Which concept lets you identify evacuation or readiness blockers before host changes?	Remediation precheck — W05D5 - Host configuration and lifecycle	VVF::4.2
+Which concept lets you bring a host to the approved target state?	Remediation — W05D5 - Host configuration and lifecycle	VVF::4.2
+Which concept lets you collect data near remote endpoints across a site boundary?	Cloud proxy — W06D1 - Analytics architecture	VVF::4.3
+Which concept lets you expand processing and storage capacity of the analytics cluster?	Analytics data node — W06D1 - Analytics architecture	VVF::4.3
+Which concept lets you provide availability for the primary role in an HA configuration?	Primary replica — W06D1 - Analytics architecture	VVF::4.3
+Which concept lets you define how an integration connects to one managed source?	Adapter instance — W06D1 - Analytics architecture	VVF::4.3
+Which concept lets you determine how often samples should arrive?	Collection interval — W06D1 - Analytics architecture	VVF::4.3
+Which concept lets you identify the age of the newest observation?	Last sample timestamp — W06D1 - Analytics architecture	VVF::4.3
+Which concept lets you identify the set of eligible collection endpoints assigned to a source?	Collector group — W06D1 - Analytics architecture	VVF::4.3
+Which concept lets you check whether the integration can authenticate to its endpoint?	Credential validation — W06D1 - Analytics architecture	VVF::4.3
+Which concept lets you send host messages to a remote destination?	Syslog forwarding — W06D2 - Centralized logs	VVF::4.3
+Which concept lets you distribute incoming log connections across healthy receivers?	Ingestion load balancer — W06D2 - Centralized logs	VVF::4.3
+Which concept lets you determine how long older indexed messages remain available?	Event retention — W06D2 - Centralized logs	VVF::4.3
+Which concept lets you turn a value embedded in message text into a searchable attribute?	Field extraction — W06D2 - Centralized logs	VVF::4.3
+Which concept lets you represent CPU utilization sampled every five minutes?	Metric — W06D3 - Correlate metrics and logs	VVF::4.3
+Which concept lets you record an object’s configured processor count?	Property — W06D3 - Correlate metrics and logs	VVF::4.3
+Which concept lets you capture the exact text emitted by a failed application request?	Log entry — W06D3 - Correlate metrics and logs	VVF::4.3
+Which concept lets you correlate a renamed VM with earlier observations?	Object identifier — W06D3 - Correlate metrics and logs	VVF::4.3
+Which concept lets you exclude events outside an incident interval?	Time filter — W06D4 - Explore Logs	VVF::4.3
+Which concept lets you restrict an investigation to one origin?	Source filter — W06D4 - Explore Logs	VVF::4.3
+Which concept lets you organize matching failures into separate client buckets?	Group by — W06D4 - Explore Logs	VVF::4.3
+Which concept lets you measure the number of unique accounts involved despite retries?	Distinct count — W06D4 - Explore Logs	VVF::4.3
+Which concept lets you install reusable product-specific parsing and visualizations?	Content pack — W06D5 - Content packs and dashboards	VVF::4.3
+Which concept lets you reuse an investigation’s criteria against fresh messages?	Saved query — W06D5 - Content packs and dashboards	VVF::4.3
+Which concept lets you display a time trend from a saved log search?	Log dashboard widget — W06D5 - Content packs and dashboards	VVF::4.3
+Which concept lets you control which underlying messages a viewer may inspect?	Dataset permissions — W06D5 - Content packs and dashboards	VVF::4.3
+Which concept lets you define object columns and transformations for a reusable list?	View — W07D1 - Reports and dashboards	VVF::4.3
+Which concept lets you combine several views in a printable output?	Report template — W07D1 - Reports and dashboards	VVF::4.3
+Which concept lets you generate a fresh summary every Monday?	Report schedule — W07D1 - Reports and dashboards	VVF::4.3
+Which concept lets you pass the current selection into a dependent chart?	Widget interaction — W07D1 - Reports and dashboards	VVF::4.3
+Which concept lets you express a threshold violation maintained across samples?	Symptom — W07D2 - Policies and thresholds	VVF::4.3
+Which concept lets you combine observed conditions into a classified problem?	Alert definition — W07D2 - Policies and thresholds	VVF::4.3
+Which concept lets you suggest an operator response to a detected issue?	Recommendation — W07D2 - Policies and thresholds	VVF::4.3
+Which concept lets you route matching alerts to an outbound destination?	Notification rule — W07D2 - Policies and thresholds	VVF::4.3
+Which concept lets you enforce an absolute maximum regardless of history?	Static threshold — W07D2 - Policies and thresholds	VVF::4.3
+Which concept lets you adapt to learned daily changes in normal load?	Dynamic threshold — W07D2 - Policies and thresholds	VVF::4.3
+Which concept lets you apply a monitoring configuration to one business group?	Policy assignment — W07D2 - Policies and thresholds	VVF::4.3
+Which concept lets you ignore an isolated sample by waiting for repeated violations?	Persistence setting — W07D2 - Policies and thresholds	VVF::4.3
+Which concept lets you represent an underlying infrastructure expense?	Cost driver — W07D3 - Cost allocation	VVF::4.3
+Which concept lets you price contracted CPU capacity independent of actual use?	Allocation rate — W07D3 - Cost allocation	VVF::4.3
+Which concept lets you price the measured resource units actually used?	Consumption rate — W07D3 - Cost allocation	VVF::4.3
+Which concept lets you attribute a VM’s charge to its department?	Ownership tag — W07D3 - Cost allocation	VVF::4.3
+Which concept lets you measure how long an individual disk operation takes?	Latency — W07D4 - Storage performance	VVF::4.3
+Which concept lets you count completed storage requests each second?	IOPS — W07D4 - Storage performance	VVF::4.3
+Which concept lets you measure transferred data volume per second?	Throughput — W07D4 - Storage performance	VVF::4.3
+Which concept lets you track the number of outstanding requests?	Queue depth — W07D4 - Storage performance	VVF::4.3
+Which concept lets you map one virtual disk to its backing components?	Object placement — W07D4 - Storage performance	VVF::4.3
+Which concept lets you estimate the volume still to be rebuilt?	Resync backlog — W07D4 - Storage performance	VVF::4.3
+Which concept lets you check when an application began issuing larger reads?	Guest workload history — W07D4 - Storage performance	VVF::4.3
+Which concept lets you test whether a slowdown affects other guests sharing the datastore?	Control VM comparison — W07D4 - Storage performance	VVF::4.3
+Which concept lets you identify running services and their relationships?	Service discovery — W07D5 - Guest visibility and compliance	VVF::4.3
+Which concept lets you observe customer transaction response time?	Application metric — W07D5 - Guest visibility and compliance	VVF::4.3
+Which concept lets you define a set of expected security controls?	Hardening benchmark — W07D5 - Guest visibility and compliance	VVF::4.3
+Which concept lets you collect new control evidence after the host configuration changes?	Compliance reassessment — W07D5 - Guest visibility and compliance	VVF::4.3
+Which concept lets you move a running guest to a compatible host while retaining shared storage?	Compute vMotion — W08D1 - Automation and migration	VVF::2.2
+Which concept lets you relocate virtual disks while keeping execution on the same host?	Storage vMotion — W08D1 - Automation and migration	VVF::2.2
+Which concept lets you move both execution and local disks to another host and datastore?	Combined migration — W08D1 - Automation and migration	VVF::2.2
+Which concept lets you offer compatible CPU features across supported generations of one vendor?	EVC — W08D1 - Automation and migration	VVF::2.2
+Which concept lets you supply a deployment target at invocation?	Workflow input — W08D1 - Automation and migration	VVF::4.4
+Which concept lets you choose a branch based on validation outcome?	Decision element — W08D1 - Automation and migration	VVF::4.4
+Which concept lets you correlate retries with the original provisioning operation?	Request identifier — W08D1 - Automation and migration	VVF::4.4
+Which concept lets you verify that the expected machine and tags exist after execution?	Postcondition — W08D1 - Automation and migration	VVF::4.4
+Which concept lets you compare visible VM images across two tenants?	Namespace inventory — W08D2 - Tenant and monitoring capstone	VVF::4.1
+Which concept lets you identify the precise quota that rejected a request?	Admission event — W08D2 - Tenant and monitoring capstone	VVF::4.1
+Which concept lets you diagnose missing telemetry after endpoint certificate rotation?	Collector trust check — W08D2 - Tenant and monitoring capstone	VVF::4.1
+Which concept lets you demonstrate renewed ingestion after the repair?	Fresh event search — W08D2 - Tenant and monitoring capstone	VVF::4.1
+Which concept lets you confirm an application emitted an event before collection?	Source-side log — W08D2 - Tenant and monitoring capstone	VVF::2.5
+Which concept lets you inspect the integration path from source to analytics?	Collector status — W08D2 - Tenant and monitoring capstone	VVF::2.5
+Which concept lets you establish that a requested worker shape is available to the tenant?	VM class binding — W08D2 - Tenant and monitoring capstone	VVF::2.5
+Which concept lets you determine which datastore meets a requested policy?	Storage compatibility — W08D2 - Tenant and monitoring capstone	VVF::2.5

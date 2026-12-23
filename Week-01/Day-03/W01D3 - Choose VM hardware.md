@@ -1,6 +1,7 @@
 ---
 course: VCP-VVF
 session: 3
+hours: 3
 week: 1
 day: 3
 done: false
@@ -10,12 +11,14 @@ revisit: false
 
 # Choose VM hardware
 
-Week 1 · Day 3 · 20 min lesson + 40 min practice · Objectives 2.2
+Week 1 · Day 3 · 3 hours · Objectives 2.2
 
 > [!info] Lab setup
 > vSphere 8 • Use your lab inventory or model missing resources.
 
-## 5 min · Start with a problem
+## 10 min · Recall and predict
+
+From memory, revisit [[W01D2 - Placement and resource controls]]. Name the constraint that changed each answer. Then attempt the question below.
 
 > [!goal] Exam target
 > Choose virtual hardware that both the guest and the destination host support.
@@ -24,7 +27,7 @@ Week 1 · Day 3 · 20 min lesson + 40 min practice · Objectives 2.2
 
 - [ ] Make a prediction in your own words. If you need a refresher, revisit [[W01D1 - Host and appliance|Host and appliance]].
 
-## 15 min · Learn
+## 30 min · Learn
 
 ### What the terms mean
 
@@ -60,6 +63,22 @@ Guest type influences defaults. Compatibility determines which hosts can run the
 - Thick lazy zeroed reserves the full disk immediately and zeros blocks on first write.
 
 - Thin disks can stall writes or pause a VM when the datastore fills.
+
+## 20 min · Reference diagram
+
+A VM configuration records virtual hardware and references to files. Sockets and cores describe the topology visible to the guest. CPU count is separate from guaranteed scheduling time. A driver must be available during installation if the boot disk relies on it.
+
+```mermaid
+flowchart TD
+    N0["Guest driver"] --> N1["Virtual controller"] --> N2["VMDK"] --> N3["Datastore"]
+    N4["ESXi version"] --> N5["VM compatibility"]
+```
+
+Follow one arrow at a time. Explain whether it represents data flow, control or a dependency. Hide the reference and reproduce it on [[W01D3 - Choose VM hardware.excalidraw|your drawing]]. Mark the first affected component if one connection fails.
+
+**vSphere 8 lab.** Use a supported training environment. For unavailable features use the case and label the result simulated.
+
+**Reading** · [Broadcom exam guide](https://docs.broadcom.com/docs/vmware-vsphere-foundation-administrator-exam-guide) · [Vendor reference or worked support case](https://knowledge.broadcom.com/external/article?legacyId=1031280) · [[Blueprint evidence map]]
 
 ## Continue
 

@@ -2,7 +2,7 @@
 
 # Week 02 - Networking and storage
 
-Starting ____ · Five hours · Days 6 and 7 off
+Starting ____ · 15 hours · Five 3-hour sessions · Days 6 and 7 off
 
 - **Day 1** [[W02D1 - Packet path and security]] · [[W02D1 - Practice|Practice]] · [[W02D1 - Packet path and security.excalidraw|Draw]]
 - **Day 2** [[W02D2 - VMkernel and switching]] · [[W02D2 - Practice|Practice]] · [[W02D2 - VMkernel and switching.excalidraw|Draw]]
@@ -21,7 +21,7 @@ SORT day ASC
 
 [[Course progress.base#Week 2|Edit this week's checkboxes]]
 
-## Day 5 reflection · Included in the last hour
+## Day 5 reflection · Included in the final review block
 
 - [ ] Close your notes. A host sees the LUN but no mounted datastore. What would you do next? Explain your reasoning.
 

@@ -1,6 +1,7 @@
 ---
 course: VCP-VVF
 session: 38
+hours: 4
 week: 8
 day: 3
 done: false
@@ -10,17 +11,11 @@ revisit: false
 
 # Review 1 to 20
 
-Week 8 · Day 3 · 60 min total · Mixed review
+Week 8 · Day 3 · 4 hours · Mixed review
 
 
-## Review strategy
+## Exam session A
 
-Use the practice note for the entire hour. Set a 45-minute timer for the 20 prompts. Write one decision and its reason before checking the key. Flag guesses so a correct guess still gets reviewed.
+Use [[W08D3 - Practice|today’s practice note]] for the actual exam. Reserve 135 uninterrupted minutes for the form, then a break, error review and a changed case. Leave the solution key closed until submission.
 
-Reserve the last 15 minutes for three fresh scenarios and corrections. After scoring, use today’s canvas to redraw one missed concept if that helps.
-
-## Continue
-
-**[[W08D3 - Practice|Open today’s practice →]]** · [[W08D3 - Review 1 to 20.excalidraw|Canvas]]
-
-After practice, return here to mark **done** or **revisit** in Properties.
+Record your raw score, flagged correct responses and weakest objective in [[Exam readiness]]. Return here to mark progress.

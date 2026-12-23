@@ -1,6 +1,7 @@
 ---
 course: VCP-VVF
 session: 27
+hours: 3
 week: 6
 day: 2
 done: false
@@ -10,12 +11,14 @@ revisit: false
 
 # Centralized logs
 
-Week 6 · Day 2 · 20 min lesson + 40 min practice · Objectives 4.3
+Week 6 · Day 2 · 3 hours · Objectives 4.3
 
 > [!info] Lab setup
 > ESXi 8 and VAMI for forwarding. A Logs appliance is needed for ingestion checks.
 
-## 5 min · Start with a problem
+## 10 min · Recall and predict
+
+From memory, revisit [[W06D1 - Analytics architecture]], [[W05D4 - Certificate trust]], [[W04D5 - VKS and VM Service]]. Name the constraint that changed each answer. Then attempt the question below.
 
 > [!goal] Exam target
 > Identify which source needs forwarding and where the logs should arrive.
@@ -24,7 +27,7 @@ Week 6 · Day 2 · 20 min lesson + 40 min practice · Objectives 4.3
 
 - [ ] Make a prediction in your own words. If you need a refresher, revisit [[W06D1 - Analytics architecture|Analytics architecture]].
 
-## 15 min · Learn
+## 30 min · Learn
 
 ### What the terms mean
 
@@ -58,6 +61,22 @@ A Logs cluster has a primary and workers. An integrated load balancer can expose
 - Verify receipt using a recent event from each source.
 
 - A working network connection alone does not prove ingestion.
+
+## 20 min · Reference diagram
+
+A log source produces an event, a forwarder transports it, an ingestion endpoint receives it and a cluster stores and indexes it. A primary and workers can share processing. A shared address can distribute incoming traffic. Retention constrains later searches.
+
+```mermaid
+flowchart TD
+    N0["Host syslog"] --> N1["Ingestion address"] --> N2["Log nodes"] --> N3["Search"]
+    N4["VAMI forwarding"] --> N1["Ingestion address"]
+```
+
+Follow one arrow at a time. Explain whether it represents data flow, control or a dependency. Hide the reference and reproduce it on [[W06D2 - Centralized logs.excalidraw|your drawing]]. Mark the first affected component if one connection fails.
+
+**VVF 9 focus.** Use the named 9.x product for live administration. With base vSphere 8 use the worked dataset and record the result as simulated.
+
+**Reading** · [Broadcom exam guide](https://docs.broadcom.com/docs/vmware-vsphere-foundation-administrator-exam-guide) · [Vendor reference or worked support case](https://knowledge.broadcom.com/external/article/463824/slowness-while-accessing-logs-dashboard.html) · [[Blueprint evidence map]]
 
 ## Continue
 

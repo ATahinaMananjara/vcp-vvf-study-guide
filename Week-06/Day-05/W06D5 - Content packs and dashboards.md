@@ -1,6 +1,7 @@
 ---
 course: VCP-VVF
 session: 30
+hours: 3
 week: 6
 day: 5
 done: false
@@ -10,12 +11,14 @@ revisit: false
 
 # Content packs and dashboards
 
-Week 6 · Day 5 · 20 min lesson + 40 min practice · Objectives 4.3
+Week 6 · Day 5 · 3 hours · Objectives 4.3
 
 > [!info] Lab setup
 > VCF Operations / Logs or Orchestrator required for live practice. Use the scenario worksheet below if absent.
 
-## 5 min · Start with a problem
+## 10 min · Recall and predict
+
+From memory, revisit [[W06D4 - Explore Logs]], [[W06D2 - Centralized logs]], [[W05D3 - Licensing and appliance protection]]. Name the constraint that changed each answer. Then attempt the question below.
 
 > [!goal] Exam target
 > Distinguish missing ingestion, missing field extraction and insufficient viewer access.
@@ -24,7 +27,7 @@ Week 6 · Day 5 · 20 min lesson + 40 min practice · Objectives 4.3
 
 - [ ] Make a prediction in your own words. If you need a refresher, revisit [[W06D4 - Explore Logs|Explore Logs]].
 
-## 15 min · Learn
+## 30 min · Learn
 
 ### What the terms mean
 
@@ -56,6 +59,22 @@ Saved queries supply dashboard widgets. A count trend shows timing while a group
 - It helps interpret incoming events.
 
 - Forwarding must still be configured separately.
+
+## 20 min · Reference diagram
+
+A useful log dashboard lets a viewer move from a change in volume to the events behind it. A content pack may supply parsing, queries and displays. An empty widget can mean missing input, a changed schema or insufficient visibility.
+
+```mermaid
+flowchart TD
+    N0["Raw message"] --> N1["Content pack"] --> N2["Extracted fields"] --> N3["Widget"]
+    N4["Viewer permissions"] --> N5["Visible results"]
+```
+
+Follow one arrow at a time. Explain whether it represents data flow, control or a dependency. Hide the reference and reproduce it on [[W06D5 - Content packs and dashboards.excalidraw|your drawing]]. Mark the first affected component if one connection fails.
+
+**VVF 9 focus.** Use the named 9.x product for live administration. With base vSphere 8 use the worked dataset and record the result as simulated.
+
+**Reading** · [Broadcom exam guide](https://docs.broadcom.com/docs/vmware-vsphere-foundation-administrator-exam-guide) · [Vendor reference or worked support case](https://knowledge.broadcom.com/external/article/463824/slowness-while-accessing-logs-dashboard.html) · [[Blueprint evidence map]]
 
 ## Continue
 

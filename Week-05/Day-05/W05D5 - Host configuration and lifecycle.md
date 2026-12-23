@@ -1,6 +1,7 @@
 ---
 course: VCP-VVF
 session: 25
+hours: 3
 week: 5
 day: 5
 done: false
@@ -10,12 +11,14 @@ revisit: false
 
 # Host configuration and lifecycle
 
-Week 5 · Day 5 · 20 min lesson + 40 min practice · Objectives 4.2
+Week 5 · Day 5 · 3 hours · Objectives 4.2
 
 > [!info] Lab setup
 > vSphere 8 • Use your lab inventory or model missing resources.
 
-## 5 min · Start with a problem
+## 10 min · Recall and predict
+
+From memory, revisit [[W05D4 - Certificate trust]], [[W05D2 - Identity and authorization]], [[W04D3 - Namespace access]]. Name the constraint that changed each answer. Then attempt the question below.
 
 > [!goal] Exam target
 > Choose image remediation, configuration correction or host customization.
@@ -24,7 +27,7 @@ Week 5 · Day 5 · 20 min lesson + 40 min practice · Objectives 4.2
 
 - [ ] Make a prediction in your own words. If you need a refresher, revisit [[W01D3 - Choose VM hardware|Choose VM hardware]].
 
-## 15 min · Learn
+## 30 min · Learn
 
 ### What the terms mean
 
@@ -64,6 +67,22 @@ A desired image describes ESX version, vendor add-on and components. Compliance 
 - Host Profiles are deprecated in vSphere 9.
 
 - Study cluster-level vSphere Configuration Profiles for the newer approach.
+
+## 20 min · Reference diagram
+
+A vLCM desired image combines an ESX base release, applicable vendor add-on, components and optional supported firmware integration. Compatibility checks compare the target with hardware and adjacent products. Configuration profiles address settings separately.
+
+```mermaid
+flowchart TD
+    N0["Image"] --> N1["Compliance scan"] --> N2["Precheck"] --> N3["Staged remediation"]
+    N4["Evacuation"] --> N5["Host return"] --> N6["Health check"]
+```
+
+Follow one arrow at a time. Explain whether it represents data flow, control or a dependency. Hide the reference and reproduce it on [[W05D5 - Host configuration and lifecycle.excalidraw|your drawing]]. Mark the first affected component if one connection fails.
+
+**Version boundary.** Practice the transferable steps on vSphere 8. Check the linked reading and the VVF 9 workflow before assuming a menu, license or lifecycle path is identical.
+
+**Reading** · [Broadcom exam guide](https://docs.broadcom.com/docs/vmware-vsphere-foundation-administrator-exam-guide) · [Vendor reference or worked support case](https://knowledge.broadcom.com/external/article/379388/managing-esx-host-lifecycle-operations-w.html) · [[Blueprint evidence map]]
 
 ## Continue
 

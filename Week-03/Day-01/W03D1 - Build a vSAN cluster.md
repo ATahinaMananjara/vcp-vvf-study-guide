@@ -1,6 +1,7 @@
 ---
 course: VCP-VVF
 session: 11
+hours: 3
 week: 3
 day: 1
 done: false
@@ -10,12 +11,14 @@ revisit: false
 
 # Build a vSAN cluster
 
-Week 3 · Day 1 · 20 min lesson + 40 min practice · Objectives 2.3
+Week 3 · Day 1 · 3 hours · Objectives 2.3
 
 > [!info] Lab setup
 > Feature lab • Requires the relevant vSAN or Supervisor infrastructure for live configuration. Use a diagram if absent.
 
-## 5 min · Start with a problem
+## 10 min · Recall and predict
+
+From memory, revisit [[W02D5 - Policy decisions]], [[W02D3 - VMFS and datastore growth]], [[W01D4 - Guest operations and recovery]]. Name the constraint that changed each answer. Then attempt the question below.
 
 > [!goal] Exam target
 > Select ESA or OSA using hardware eligibility, network readiness and device layout.
@@ -24,7 +27,7 @@ Week 3 · Day 1 · 20 min lesson + 40 min practice · Objectives 2.3
 
 - [ ] Make a prediction in your own words. If you need a refresher, revisit [[W02D3 - VMFS and datastore growth|VMFS and datastore growth]].
 
-## 15 min · Learn
+## 30 min · Learn
 
 ### What the terms mean
 
@@ -60,6 +63,22 @@ A vSAN cluster requires compatible hosts, a working vSAN VMkernel network and el
 - A two-data-node design with an external witness is a distinct topology. vSAN data-at-rest encryption can use a supported external KMIP key management server or a vSphere Native Key Provider.
 
 - Confirm key recovery before enabling encryption.
+
+## 20 min · Reference diagram
+
+Hardware eligibility is a combination of platform, release, controller and device support. OSA disk groups tie capacity to a cache device. ESA uses a storage pool and a different data path. Two-node deployments add an external witness for quorum.
+
+```mermaid
+flowchart TD
+    N0["Storage VMkernel"] --> N1["vSAN network"] --> N2["Peer hosts"]
+    N3["Eligible devices"] --> N4["Storage pool"] --> N5["Shared datastore"]
+```
+
+Follow one arrow at a time. Explain whether it represents data flow, control or a dependency. Hide the reference and reproduce it on [[W03D1 - Build a vSAN cluster.excalidraw|your drawing]]. Mark the first affected component if one connection fails.
+
+**vSphere 8 lab.** Use a supported training environment. For unavailable features use the case and label the result simulated.
+
+**Reading** · [Broadcom exam guide](https://docs.broadcom.com/docs/vmware-vsphere-foundation-administrator-exam-guide) · [Vendor reference or worked support case](https://knowledge.broadcom.com/external/article/405876/raid5-objects-not-immediately-converted.html) · [[Blueprint evidence map]]
 
 ## Continue
 

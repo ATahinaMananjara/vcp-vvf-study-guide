@@ -1,4 +1,6 @@
 # Objective tracker
+
+[[Blueprint evidence map|Track each individual exam requirement]] · [[Exam readiness]]
 [[Start Here]] • Record a baseline, dated artifact, help used and fresh retest result. Distinguish explained, simulated and independently performed work.
 
 ## 2.1 Virtualization

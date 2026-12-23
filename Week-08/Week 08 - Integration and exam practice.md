@@ -2,7 +2,7 @@
 
 # Week 08 - Integration and exam practice
 
-Starting ____ · Five hours · Days 6 and 7 off
+Starting ____ · 18 hours · Two 3-hour labs and three 4-hour exams · Days 6 and 7 off
 
 - **Day 1** [[W08D1 - Automation and migration]] · [[W08D1 - Practice|Practice]] · [[W08D1 - Automation and migration.excalidraw|Draw]]
 - **Day 2** [[W08D2 - Tenant and monitoring capstone]] · [[W08D2 - Practice|Practice]] · [[W08D2 - Tenant and monitoring capstone.excalidraw|Draw]]
@@ -21,7 +21,7 @@ SORT day ASC
 
 [[Course progress.base#Week 8|Edit this week's checkboxes]]
 
-## Day 5 reflection · Included in the last hour
+## Day 5 reflection · Included in the final review block
 
 - [ ] Close your notes. A workflow times out after provisioning. What would you do next? Explain your reasoning.
 

@@ -1,6 +1,7 @@
 ---
 course: VCP-VVF
 session: 8
+hours: 3
 week: 2
 day: 3
 done: false
@@ -10,12 +11,14 @@ revisit: false
 
 # VMFS and datastore growth
 
-Week 2 · Day 3 · 20 min lesson + 40 min practice · Objectives 2.3
+Week 2 · Day 3 · 3 hours · Objectives 2.3
 
 > [!info] Lab setup
 > vSphere 8 • Use your lab inventory or model missing resources.
 
-## 5 min · Start with a problem
+## 10 min · Recall and predict
+
+From memory, revisit [[W02D2 - VMkernel and switching]], [[W01D5 - Templates and encryption]], [[W01D1 - Host and appliance]]. Name the constraint that changed each answer. Then attempt the question below.
 
 > [!goal] Exam target
 > Identify which storage layer still needs expansion after the underlying device grows.
@@ -24,7 +27,7 @@ Week 2 · Day 3 · 20 min lesson + 40 min practice · Objectives 2.3
 
 - [ ] Make a prediction in your own words. If you need a refresher, revisit [[W01D3 - Choose VM hardware|Choose VM hardware]].
 
-## 15 min · Learn
+## 30 min · Learn
 
 ### What the terms mean
 
@@ -60,6 +63,22 @@ VMFS formats block storage. NFS mounts a remote file export. vSAN aggregates loc
 - Verify shared visibility first.
 
 - Formatting an existing volume destroys its contents.
+
+## 20 min · Reference diagram
+
+A storage array presents a block device. ESXi can place VMFS on that device. A VM disk occupies space on a datastore, and partitions inside the guest divide its virtual disk. Extending one layer does not automatically extend all the others.
+
+```mermaid
+flowchart TD
+    N0["Guest filesystem"] --> N1["Virtual disk"] --> N2["VMFS"] --> N3["LUN"]
+    N4["NFS datastore"] --> N5["File export"]
+```
+
+Follow one arrow at a time. Explain whether it represents data flow, control or a dependency. Hide the reference and reproduce it on [[W02D3 - VMFS and datastore growth.excalidraw|your drawing]]. Mark the first affected component if one connection fails.
+
+**vSphere 8 lab.** Use a supported training environment. For unavailable features use the case and label the result simulated.
+
+**Reading** · [Broadcom exam guide](https://docs.broadcom.com/docs/vmware-vsphere-foundation-administrator-exam-guide) · [Vendor reference or worked support case](https://knowledge.broadcom.com/external/article/400844/the-reported-capacity-of-a-vmfs-datastor.html) · [[Blueprint evidence map]]
 
 ## Continue
 

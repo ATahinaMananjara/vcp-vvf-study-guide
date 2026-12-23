@@ -1,6 +1,7 @@
 ---
 course: VCP-VVF
 session: 7
+hours: 3
 week: 2
 day: 2
 done: false
@@ -10,12 +11,14 @@ revisit: false
 
 # VMkernel and switching
 
-Week 2 · Day 2 · 20 min lesson + 40 min practice · Objectives 2.4
+Week 2 · Day 2 · 3 hours · Objectives 2.4
 
 > [!info] Lab setup
 > vSphere 8 • Use your lab inventory or model missing resources.
 
-## 5 min · Start with a problem
+## 10 min · Recall and predict
+
+From memory, revisit [[W02D1 - Packet path and security]], [[W01D4 - Guest operations and recovery]]. Name the constraint that changed each answer. Then attempt the question below.
 
 > [!goal] Exam target
 > Select the right VMkernel service and preserve connectivity during a switch migration.
@@ -24,7 +27,7 @@ Week 2 · Day 2 · 20 min lesson + 40 min practice · Objectives 2.4
 
 - [ ] Make a prediction in your own words. If you need a refresher, revisit [[W02D1 - Packet path and security|Packet path and security]].
 
-## 15 min · Learn
+## 30 min · Learn
 
 ### What the terms mean
 
@@ -64,6 +67,22 @@ Standard switches are configured per host. A distributed switch centralizes conf
 - Preserve VMkernel services, addresses, VLANs, MTU and reachable uplinks during migration.
 
 - Enable Fault Tolerance logging on the intended VMkernel adapter for FT traffic.
+
+## 20 min · Reference diagram
+
+A physical NIC carries traffic for a host. A VMkernel adapter supplies a host network endpoint. A distributed switch coordinates port policy at vCenter while forwarding remains on hosts. Standby uplinks and active uplinks must both reach the intended VLAN.
+
+```mermaid
+flowchart TD
+    N0["vMotion service"] --> N1["vmk adapter"] --> N2["Distributed port group"] --> N3["Uplink"]
+    N4["Management service"] --> N5["Management vmk"]
+```
+
+Follow one arrow at a time. Explain whether it represents data flow, control or a dependency. Hide the reference and reproduce it on [[W02D2 - VMkernel and switching.excalidraw|your drawing]]. Mark the first affected component if one connection fails.
+
+**vSphere 8 lab.** Use a supported training environment. For unavailable features use the case and label the result simulated.
+
+**Reading** · [Broadcom exam guide](https://docs.broadcom.com/docs/vmware-vsphere-foundation-administrator-exam-guide) · [Vendor reference or worked support case](https://knowledge.broadcom.com/external/article/410376/creating-a-new-vmkernel-adapter-on-a-sta.html) · [[Blueprint evidence map]]
 
 ## Continue
 

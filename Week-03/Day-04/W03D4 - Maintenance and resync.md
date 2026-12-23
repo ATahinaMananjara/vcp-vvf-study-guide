@@ -1,6 +1,7 @@
 ---
 course: VCP-VVF
 session: 14
+hours: 3
 week: 3
 day: 4
 done: false
@@ -10,12 +11,14 @@ revisit: false
 
 # Maintenance and resync
 
-Week 3 · Day 4 · 20 min lesson + 40 min practice · Objectives 2.3
+Week 3 · Day 4 · 3 hours · Objectives 2.3
 
 > [!info] Lab setup
 > Feature lab • Requires the relevant vSAN or Supervisor infrastructure for live configuration. Use a diagram if absent.
 
-## 5 min · Start with a problem
+## 10 min · Recall and predict
+
+From memory, revisit [[W03D3 - Mirrors and parity]], [[W03D1 - Build a vSAN cluster]], [[W02D2 - VMkernel and switching]]. Name the constraint that changed each answer. Then attempt the question below.
 
 > [!goal] Exam target
 > Select the evacuation mode that meets the stated protection requirement.
@@ -24,7 +27,7 @@ Week 3 · Day 4 · 20 min lesson + 40 min practice · Objectives 2.3
 
 - [ ] Make a prediction in your own words. If you need a refresher, revisit [[W03D3 - Mirrors and parity|Mirrors and parity]].
 
-## 15 min · Learn
+## 30 min · Learn
 
 ### What the terms mean
 
@@ -58,6 +61,22 @@ Ensure accessibility may temporarily reduce redundancy. Full evacuation moves co
 - Resynchronization updates stale components or rebuilds missing ones to restore object health and policy compliance.
 
 - Check remaining bytes and object health before another outage.
+
+## 20 min · Reference diagram
+
+A VM can execute on another host while its disk components remain on the host being serviced. A data migration precheck estimates the impact on object accessibility, policy and capacity. Actual data movement depends on the chosen mode.
+
+```mermaid
+flowchart TD
+    N0["Maintenance request"] --> N1["Data precheck"] --> N2["Evacuation"] --> N3["Resync"] --> N4["Compliance"]
+    N5["Precheck failure"] --> N6["Postpone"]
+```
+
+Follow one arrow at a time. Explain whether it represents data flow, control or a dependency. Hide the reference and reproduce it on [[W03D4 - Maintenance and resync.excalidraw|your drawing]]. Mark the first affected component if one connection fails.
+
+**vSphere 8 lab.** Use a supported training environment. For unavailable features use the case and label the result simulated.
+
+**Reading** · [Broadcom exam guide](https://docs.broadcom.com/docs/vmware-vsphere-foundation-administrator-exam-guide) · [Vendor reference or worked support case](https://knowledge.broadcom.com/external/article/420266/resync-is-not-progressing-on-vsan-cluste.html) · [[Blueprint evidence map]]
 
 ## Continue
 

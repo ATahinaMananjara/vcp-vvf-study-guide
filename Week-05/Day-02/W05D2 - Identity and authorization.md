@@ -1,6 +1,7 @@
 ---
 course: VCP-VVF
 session: 22
+hours: 3
 week: 5
 day: 2
 done: false
@@ -10,12 +11,14 @@ revisit: false
 
 # Identity and authorization
 
-Week 5 · Day 2 · 20 min lesson + 40 min practice · Objectives 4.2
+Week 5 · Day 2 · 3 hours · Objectives 4.2
 
 > [!info] Lab setup
 > vSphere 8 • Use your lab inventory or model missing resources.
 
-## 5 min · Start with a problem
+## 10 min · Recall and predict
+
+From memory, revisit [[W05D1 - VVF deployment]], [[W04D4 - Supervisor readiness]], [[W03D5 - Efficiency and capacity]]. Name the constraint that changed each answer. Then attempt the question below.
 
 > [!goal] Exam target
 > Choose the narrowest role assignment that allows the required action.
@@ -24,7 +27,7 @@ Week 5 · Day 2 · 20 min lesson + 40 min practice · Objectives 4.2
 
 - [ ] Make a prediction in your own words. If you need a refresher, revisit [[W01D1 - Host and appliance|Host and appliance]].
 
-## 15 min · Learn
+## 30 min · Learn
 
 ### What the terms mean
 
@@ -60,6 +63,22 @@ A role groups privileges. A permission binds a principal to a role at an invento
 - A role grants privileges through a permission assigned to a principal on an object.
 
 - Propagate to children extends its scope.
+
+## 20 min · Reference diagram
+
+Identity providers establish who authenticated. Role assignment specifies allowed operations on a particular object. A group can receive additional access through other assignments. A positive test alone cannot prove a boundary.
+
+```mermaid
+flowchart TD
+    N0["Identity source"] --> N1["SSO"] --> N2["Principal"]
+    N3["Role"] --> N4["Permission"] --> N5["Inventory scope"]
+```
+
+Follow one arrow at a time. Explain whether it represents data flow, control or a dependency. Hide the reference and reproduce it on [[W05D2 - Identity and authorization.excalidraw|your drawing]]. Mark the first affected component if one connection fails.
+
+**Version boundary.** Practice the transferable steps on vSphere 8. Check the linked reading and the VVF 9 workflow before assuming a menu, license or lifecycle path is identical.
+
+**Reading** · [Broadcom exam guide](https://docs.broadcom.com/docs/vmware-vsphere-foundation-administrator-exam-guide) · [Vendor reference or worked support case](https://knowledge.broadcom.com/external/article/379446/failure-to-create-new-vapp-on-vcenter-or.html) · [[Blueprint evidence map]]
 
 ## Continue
 

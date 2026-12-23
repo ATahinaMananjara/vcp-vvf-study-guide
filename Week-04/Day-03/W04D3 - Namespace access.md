@@ -1,6 +1,7 @@
 ---
 course: VCP-VVF
 session: 18
+hours: 3
 week: 4
 day: 3
 done: false
@@ -10,12 +11,14 @@ revisit: false
 
 # Namespace access
 
-Week 4 · Day 3 · 20 min lesson + 40 min practice · Objectives 2.5
+Week 4 · Day 3 · 3 hours · Objectives 2.5
 
 > [!info] Lab setup
 > Feature lab • Requires the relevant vSAN or Supervisor infrastructure for live configuration. Use a diagram if absent.
 
-## 5 min · Start with a problem
+## 10 min · Recall and predict
+
+From memory, revisit [[W04D2 - Supervisor network design]], [[W03D5 - Efficiency and capacity]], [[W03D1 - Build a vSAN cluster]]. Name the constraint that changed each answer. Then attempt the question below.
 
 > [!goal] Exam target
 > Identify whether permissions, class, image, quota or storage blocks a request.
@@ -24,7 +27,7 @@ Week 4 · Day 3 · 20 min lesson + 40 min practice · Objectives 2.5
 
 - [ ] Make a prediction in your own words. If you need a refresher, revisit [[W04D1 - Supervisor and VKS|Supervisor and VKS]].
 
-## 15 min · Learn
+## 30 min · Learn
 
 ### What the terms mean
 
@@ -56,6 +59,22 @@ Namespace permissions authorize users. Resource limits constrain aggregate usage
 - A VM request needs an approved image available through the appropriate content source, an allowed VM class, an eligible storage policy and enough quota.
 
 - Permission to sign in alone does not grant those resources.
+
+## 20 min · Reference diagram
+
+A Supervisor namespace governs infrastructure consumption. A Kubernetes namespace inside a workload cluster governs objects in that API. A persistent volume claim asks for storage. A StorageClass specifies provisioning behavior. A persistent volume represents the storage bound to the claim.
+
+```mermaid
+flowchart TD
+    N0["Directory group"] --> N1["Namespace role"] --> N2["Allowed request"]
+    N3["Quota"] --> N4["Class and policy"] --> N5["Provisioned object"]
+```
+
+Follow one arrow at a time. Explain whether it represents data flow, control or a dependency. Hide the reference and reproduce it on [[W04D3 - Namespace access.excalidraw|your drawing]]. Mark the first affected component if one connection fails.
+
+**Supervisor lab.** A compatible Supervisor, services, access and networking are required for live work. The workbook supports an offline run.
+
+**Reading** · [Broadcom exam guide](https://docs.broadcom.com/docs/vmware-vsphere-foundation-administrator-exam-guide) · [Vendor reference or worked support case](https://knowledge.broadcom.com/external/article/424898/how-to-configure-kubernetes-rbac-for-vks.html) · [[Blueprint evidence map]]
 
 ## Continue
 

@@ -1,6 +1,7 @@
 ---
 course: VCP-VVF
 session: 21
+hours: 3
 week: 5
 day: 1
 done: false
@@ -10,12 +11,14 @@ revisit: false
 
 # VVF deployment
 
-Week 5 · Day 1 · 20 min lesson + 40 min practice · Objectives 4.1
+Week 5 · Day 1 · 3 hours · Objectives 4.1
 
 > [!info] Lab setup
 > vSphere 8 • Use your lab inventory or model missing resources.
 
-## 5 min · Start with a problem
+## 10 min · Recall and predict
+
+From memory, revisit [[W04D5 - VKS and VM Service]], [[W04D3 - Namespace access]], [[W03D4 - Maintenance and resync]]. Name the constraint that changed each answer. Then attempt the question below.
 
 > [!goal] Exam target
 > Identify which VVF component fulfills a requirement and which deployment input it needs.
@@ -24,7 +27,7 @@ Week 5 · Day 1 · 20 min lesson + 40 min practice · Objectives 4.1
 
 - [ ] Make a prediction in your own words. If you need a refresher, revisit [[W01D2 - Placement and resource controls|Placement and resource controls]].
 
-## 15 min · Learn
+## 30 min · Learn
 
 ### What the terms mean
 
@@ -60,6 +63,22 @@ The VCF Installer supports VVF deployment. A deployment specification ties host 
 - Use VCF Operations for Logs to investigate event text.
 
 - Map these alongside vSphere and vSAN before choosing a deployment workflow.
+
+## 20 min · Reference diagram
+
+A greenfield deployment creates a new environment. An existing estate needs a supported upgrade or convergence path. Selecting the correct product changes which components and inputs apply. Do not transfer every requirement of a full VCF design into a VVF plan.
+
+```mermaid
+flowchart TD
+    N0["VCF Installer"] --> N1["VVF deployment"] --> N2["vCenter"] --> N3["ESX cluster"]
+    N4["VCF Operations"] --> N5["Inventory collection"]
+```
+
+Follow one arrow at a time. Explain whether it represents data flow, control or a dependency. Hide the reference and reproduce it on [[W05D1 - VVF deployment.excalidraw|your drawing]]. Mark the first affected component if one connection fails.
+
+**Version boundary.** Practice the transferable steps on vSphere 8. Check the linked reading and the VVF 9 workflow before assuming a menu, license or lifecycle path is identical.
+
+**Reading** · [Broadcom exam guide](https://docs.broadcom.com/docs/vmware-vsphere-foundation-administrator-exam-guide) · [Vendor reference or worked support case](https://knowledge.broadcom.com/external/article/414456/vcf-900-deployment-fails-with-vcf-instal.html) · [[Blueprint evidence map]]
 
 ## Continue
 

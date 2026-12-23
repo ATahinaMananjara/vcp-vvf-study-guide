@@ -1,6 +1,7 @@
 ---
 course: VCP-VVF
 session: 28
+hours: 3
 week: 6
 day: 3
 done: false
@@ -10,12 +11,14 @@ revisit: false
 
 # Correlate metrics and logs
 
-Week 6 · Day 3 · 20 min lesson + 40 min practice · Objectives 4.3
+Week 6 · Day 3 · 3 hours · Objectives 4.3
 
 > [!info] Lab setup
 > VCF Operations / Logs or Orchestrator required for live practice. Use the scenario worksheet below if absent.
 
-## 5 min · Start with a problem
+## 10 min · Recall and predict
+
+From memory, revisit [[W06D2 - Centralized logs]], [[W05D5 - Host configuration and lifecycle]], [[W05D1 - VVF deployment]]. Name the constraint that changed each answer. Then attempt the question below.
 
 > [!goal] Exam target
 > Choose the evidence that establishes event order across systems.
@@ -24,7 +27,7 @@ Week 6 · Day 3 · 20 min lesson + 40 min practice · Objectives 4.3
 
 - [ ] Make a prediction in your own words. If you need a refresher, revisit [[W06D2 - Centralized logs|Centralized logs]].
 
-## 15 min · Learn
+## 30 min · Learn
 
 ### What the terms mean
 
@@ -60,6 +63,22 @@ A metric varies over time, a property describes an object, and a log records an 
 - In Operations identify the affected object and spike window, then search integrated Logs by source and time.
 
 - Application messages require collection from the guest or application.
+
+## 20 min · Reference diagram
+
+A performance metric is a sample. A property identifies the object or its configuration. An event records a transition. Aggregation intervals and time zones affect the apparent order. A shared timestamp supports investigation without proving causality.
+
+```mermaid
+flowchart TD
+    N0["VM property"] --> N1["Object identity"] --> N2["Time window"]
+    N3["Metrics"] --> N2["Time window"] --> N4["Log events"]
+```
+
+Follow one arrow at a time. Explain whether it represents data flow, control or a dependency. Hide the reference and reproduce it on [[W06D3 - Correlate metrics and logs.excalidraw|your drawing]]. Mark the first affected component if one connection fails.
+
+**VVF 9 focus.** Use the named 9.x product for live administration. With base vSphere 8 use the worked dataset and record the result as simulated.
+
+**Reading** · [Broadcom exam guide](https://docs.broadcom.com/docs/vmware-vsphere-foundation-administrator-exam-guide) · [Vendor reference or worked support case](https://knowledge.broadcom.com/external/article/391338/pdf-reports-from-vcf-operations-shows-in.html) · [[Blueprint evidence map]]
 
 ## Continue
 

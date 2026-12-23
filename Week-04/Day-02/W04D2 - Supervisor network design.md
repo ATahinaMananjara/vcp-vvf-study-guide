@@ -1,6 +1,7 @@
 ---
 course: VCP-VVF
 session: 17
+hours: 3
 week: 4
 day: 2
 done: false
@@ -10,12 +11,14 @@ revisit: false
 
 # Supervisor network design
 
-Week 4 · Day 2 · 20 min lesson + 40 min practice · Objectives 2.5
+Week 4 · Day 2 · 3 hours · Objectives 2.5
 
 > [!info] Lab setup
 > Feature lab • Requires the relevant vSAN or Supervisor infrastructure for live configuration. Use a diagram if absent.
 
-## 5 min · Start with a problem
+## 10 min · Recall and predict
+
+From memory, revisit [[W04D1 - Supervisor and VKS]], [[W03D4 - Maintenance and resync]], [[W02D5 - Policy decisions]]. Name the constraint that changed each answer. Then attempt the question below.
 
 > [!goal] Exam target
 > Locate a failure between the client, load balancer and control plane.
@@ -24,7 +27,7 @@ Week 4 · Day 2 · 20 min lesson + 40 min practice · Objectives 2.5
 
 - [ ] Make a prediction in your own words. If you need a refresher, revisit [[W02D1 - Packet path and security|Packet path and security]].
 
-## 15 min · Learn
+## 30 min · Learn
 
 ### What the terms mean
 
@@ -56,6 +59,22 @@ Single-cluster and multi-zone designs have different failure boundaries. Managem
 - Nodes can be healthy even if clients cannot reach that address.
 
 - Separate routing, address pool exhaustion and load balancer health in your investigation.
+
+## 20 min · Reference diagram
+
+A frontend address represents a service. A backend pool lists eligible endpoints. A network provider supplies connectivity. A single-zone deployment concentrates a failure boundary. Multiple supported zones can distribute workloads, but shared upstream dependencies still matter.
+
+```mermaid
+flowchart TD
+    N0["Client"] --> N1["API VIP"] --> N2["Load balancer"] --> N3["Control plane"]
+    N4["Worker"] --> N5["Service"] --> N6["Ready pod"]
+```
+
+Follow one arrow at a time. Explain whether it represents data flow, control or a dependency. Hide the reference and reproduce it on [[W04D2 - Supervisor network design.excalidraw|your drawing]]. Mark the first affected component if one connection fails.
+
+**Supervisor lab.** A compatible Supervisor, services, access and networking are required for live work. The workbook supports an offline run.
+
+**Reading** · [Broadcom exam guide](https://docs.broadcom.com/docs/vmware-vsphere-foundation-administrator-exam-guide) · [Vendor reference or worked support case](https://knowledge.broadcom.com/external/article/444814/supervisor-activation-fails-due-to-ip-ra.html) · [[Blueprint evidence map]]
 
 ## Continue
 

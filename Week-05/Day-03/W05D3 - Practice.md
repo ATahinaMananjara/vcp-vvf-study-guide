@@ -2,9 +2,34 @@
 
 # Practice · Licensing and appliance protection
 
-Week 5 · Day 3 · 40 minutes
+Week 5 · Day 3 · 120 minutes of practice
 
-## 25 min · Lab
+## 60 min · Build independent licensing and recovery plans
+
+**Setup · 10 min.** Use [[VVF 9 field workbook]] and the sample below. Record product build, scope, baseline and whether you can run the task live. Use isolated training objects. Preserve management connectivity. If a tool is absent, complete the same decision using the case data.
+
+**Guided run · 35 min**
+
+1. Record the product, assignment and expiry in vCenter 8 without copying a key. Use the VVF workbook to order registration, entitlement selection, assignment and status verification for connected and disconnected environments.
+2. In VAMI on port 5480 inspect Backup → Schedule and activity. Identify external destination, retention, encryption recovery requirements and most recent successful job. Leave production schedules unchanged.
+3. Write the restore sequence using a matching supported appliance installer, reachable backup, deployment target and network plan. Include post-restore checks for services, inventory and backup scheduling.
+
+**Verify · 15 min.** Use this independent example. Write your prediction and name the observation that would disprove it.
+
+> [!example] Case data
+> A host is healthy. vCenter storage is lost. A recent external backup exists but the only copy of its decryption password was kept inside the failed VM.
+
+> [!success]- Expected result and reasoning
+> The recovery dependency is unavailable. Escalate through the authorized secret recovery process. An entitlement or a new product key cannot decrypt a backup.
+
+## 30 min · Independent challenge
+
+Spend 10 minutes per case on [[Incident workshop#Ticket 33|Ticket 33]], [[Incident workshop#Ticket 34|Ticket 34]]. Use the balance for the task below.
+
+List the independent access paths needed before the outage. Use placeholders for secrets.
+
+Choose a supporting check below if time permits. Save one artifact and the before/after observation. If you made temporary changes restore your sandbox after collecting evidence.
+
 
 > [!example] [[W05D3 - Licensing and appliance protection.excalidraw|Open the W05D3 Excalidraw canvas]]
 > Compare connected registration with disconnected license file exchange. Use this drawing for the lab below. [[Drawing notebook|All drawings]]
@@ -13,7 +38,9 @@ Week 5 · Day 3 · 40 minutes
 
 - [ ] Inspect the assigned product and expiration in vCenter 8 without recording keys. Diagram connected registration and disconnected file exchange using [Broadcom guidance](https://knowledge.broadcom.com/external/article/437250/upgrade-path-from-vsphere-8x-to-vmware.html).
 
-## 10 min · Check yourself
+## 20 min · Check yourself
+
+Revisit [[Retrieval deck#Card 39|card 39]]. For each, explain why a nearby alternative would fail.
 
 - [ ] Spend up to seven minutes on [[Practice bank#Q67|Q67]], [[Practice bank#Q68|Q68]], [[Practice bank#Q69|Q69]]. Explain each answer before revealing it.
 
@@ -25,11 +52,13 @@ Can you paste a vSphere 8 key into the 9 workflow?
 > No. Use the entitlement and license file workflow for version 9.
 
 
-## 5 min · Evidence
+## 10 min · Evidence
 
 - [ ] Record your result. Mark anything you could only simulate.
 
 Date ____ · Live / simulated ____ · Artifact ____ · Correction ____
+
+- [ ] Update [[Blueprint evidence map]] with the observed result, remaining gap and retest day.
 
 ## Finish
 

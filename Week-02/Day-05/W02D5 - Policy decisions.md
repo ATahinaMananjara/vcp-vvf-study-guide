@@ -1,6 +1,7 @@
 ---
 course: VCP-VVF
 session: 10
+hours: 3
 week: 2
 day: 5
 done: false
@@ -10,12 +11,14 @@ revisit: false
 
 # Policy decisions
 
-Week 2 · Day 5 · 20 min lesson + 40 min practice · Objectives 2.3
+Week 2 · Day 5 · 3 hours · Objectives 2.3
 
 > [!info] Lab setup
 > vSphere 8 • Use your lab inventory or model missing resources.
 
-## 5 min · Start with a problem
+## 10 min · Recall and predict
+
+From memory, revisit [[W02D4 - iSCSI and multipathing]], [[W02D2 - VMkernel and switching]], [[W01D3 - Choose VM hardware]]. Name the constraint that changed each answer. Then attempt the question below.
 
 > [!goal] Exam target
 > Explain why accessible storage can still violate a VM policy.
@@ -24,7 +27,7 @@ Week 2 · Day 5 · 20 min lesson + 40 min practice · Objectives 2.3
 
 - [ ] Make a prediction in your own words. If you need a refresher, revisit [[W02D3 - VMFS and datastore growth|VMFS and datastore growth]].
 
-## 15 min · Learn
+## 30 min · Learn
 
 ### What the terms mean
 
@@ -56,6 +59,22 @@ A VM storage policy expresses requirements. Compatibility checks whether a datas
 - A noncompliant object may remain accessible.
 
 - A new persistent volume claim may stay pending or fail if no eligible datastore has capacity.
+
+## 20 min · Reference diagram
+
+A policy defines required capabilities or placement rules. Eligibility is distinct from available space. A subsequent compliance check evaluates what exists now. A policy change may require component reconfiguration and additional temporary storage.
+
+```mermaid
+flowchart TD
+    N0["VM disk"] --> N1["Assigned policy"] --> N2["Compatible datastore"]
+    N3["Policy check"] --> N4["Object compliance"]
+```
+
+Follow one arrow at a time. Explain whether it represents data flow, control or a dependency. Hide the reference and reproduce it on [[W02D5 - Policy decisions.excalidraw|your drawing]]. Mark the first affected component if one connection fails.
+
+**vSphere 8 lab.** Use a supported training environment. For unavailable features use the case and label the result simulated.
+
+**Reading** · [Broadcom exam guide](https://docs.broadcom.com/docs/vmware-vsphere-foundation-administrator-exam-guide) · [Vendor reference or worked support case](https://knowledge.broadcom.com/external/article/405876/raid5-objects-not-immediately-converted.html) · [[Blueprint evidence map]]
 
 ## Continue
 

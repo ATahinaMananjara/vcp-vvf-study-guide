@@ -1,6 +1,7 @@
 ---
 course: VCP-VVF
 session: 5
+hours: 3
 week: 1
 day: 5
 done: false
@@ -10,12 +11,14 @@ revisit: false
 
 # Templates and encryption
 
-Week 1 · Day 5 · 20 min lesson + 40 min practice · Objectives 2.2
+Week 1 · Day 5 · 3 hours · Objectives 2.2
 
 > [!info] Lab setup
 > vSphere 8 • Use your lab inventory or model missing resources.
 
-## 5 min · Start with a problem
+## 10 min · Recall and predict
+
+From memory, revisit [[W01D4 - Guest operations and recovery]], [[W01D2 - Placement and resource controls]]. Name the constraint that changed each answer. Then attempt the question below.
 
 > [!goal] Exam target
 > Distinguish template distribution, encryption at rest and encryption during migration.
@@ -24,7 +27,7 @@ Week 1 · Day 5 · 20 min lesson + 40 min practice · Objectives 2.2
 
 - [ ] Make a prediction in your own words. If you need a refresher, revisit [[W01D4 - Guest operations and recovery|Guest operations and recovery]].
 
-## 15 min · Learn
+## 30 min · Learn
 
 ### What the terms mean
 
@@ -64,6 +67,22 @@ A local library owns content. Publishing lets subscribed libraries synchronize. 
 - For mandatory in-transit protection choose Required under encrypted vMotion.
 
 - Opportunistic permits fallback.
+
+## 20 min · Reference diagram
+
+A subscribed library can fetch item metadata before the actual files. Deployment may depend on publisher connectivity. Encryption introduces a separate dependency on keys, including after a disaster. VM disk encryption and encrypted migration protect different stages.
+
+```mermaid
+flowchart TD
+    N0["Published library"] --> N1["Subscriber"] --> N2["Deployment"] --> N3["VM"]
+    N4["Key provider"] --> N3["VM"]
+```
+
+Follow one arrow at a time. Explain whether it represents data flow, control or a dependency. Hide the reference and reproduce it on [[W01D5 - Templates and encryption.excalidraw|your drawing]]. Mark the first affected component if one connection fails.
+
+**vSphere 8 lab.** Use a supported training environment. For unavailable features use the case and label the result simulated.
+
+**Reading** · [Broadcom exam guide](https://docs.broadcom.com/docs/vmware-vsphere-foundation-administrator-exam-guide) · [Vendor reference or worked support case](https://knowledge.broadcom.com/external/article/386700/error-on-trying-to-addreplicate-an-encry.html) · [[Blueprint evidence map]]
 
 ## Continue
 

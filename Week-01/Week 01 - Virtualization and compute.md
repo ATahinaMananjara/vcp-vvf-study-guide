@@ -2,7 +2,7 @@
 
 # Week 01 - Virtualization and compute
 
-Starting ____ · Five hours · Days 6 and 7 off
+Starting ____ · 15 hours · Five 3-hour sessions · Days 6 and 7 off
 
 - **Day 1** [[W01D1 - Host and appliance]] · [[W01D1 - Practice|Practice]] · [[W01D1 - Host and appliance.excalidraw|Draw]]
 - **Day 2** [[W01D2 - Placement and resource controls]] · [[W01D2 - Practice|Practice]] · [[W01D2 - Placement and resource controls.excalidraw|Draw]]
@@ -21,7 +21,7 @@ SORT day ASC
 
 [[Course progress.base#Week 1|Edit this week's checkboxes]]
 
-## Day 5 reflection · Included in the last hour
+## Day 5 reflection · Included in the final review block
 
 - [ ] Close your notes. A host has ample memory but high ready time. What would you do next? Explain your reasoning.
 

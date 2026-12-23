@@ -1,6 +1,7 @@
 ---
 course: VCP-VVF
 session: 34
+hours: 3
 week: 7
 day: 4
 done: false
@@ -10,12 +11,14 @@ revisit: false
 
 # Storage performance
 
-Week 7 · Day 4 · 20 min lesson + 40 min practice · Objectives 4.3
+Week 7 · Day 4 · 3 hours · Objectives 4.3
 
 > [!info] Lab setup
 > VCF Operations / Logs or Orchestrator required for live practice. Use the scenario worksheet below if absent.
 
-## 5 min · Start with a problem
+## 10 min · Recall and predict
+
+From memory, revisit [[W07D3 - Cost allocation]], [[W07D1 - Reports and dashboards]], [[W06D2 - Centralized logs]]. Name the constraint that changed each answer. Then attempt the question below.
 
 > [!goal] Exam target
 > Match the workload complaint to latency, operation rate or throughput.
@@ -24,7 +27,7 @@ Week 7 · Day 4 · 20 min lesson + 40 min practice · Objectives 4.3
 
 - [ ] Make a prediction in your own words. If you need a refresher, revisit [[W02D4 - iSCSI and multipathing|iSCSI and multipathing]].
 
-## 15 min · Learn
+## 30 min · Learn
 
 ### What the terms mean
 
@@ -60,6 +63,22 @@ VCF Storage Operations connects capacity and performance to storage objects. Cor
 - Large requests can raise throughput even when operation count is flat.
 
 - Correlate with vSAN congestion and rebuild activity.
+
+## 20 min · Reference diagram
+
+Guest latency includes delays along the path. Frontend activity reflects client requests. Backend work can include parity, replication and resynchronization. A data point from the wrong object can produce an apparently convincing but incorrect explanation.
+
+```mermaid
+flowchart TD
+    N0["Guest I/O"] --> N1["Virtual disk"] --> N2["vSAN object"] --> N3["Disk group or pool"]
+    N4["Resync"] --> N5["Backend demand"] --> N6["Latency"]
+```
+
+Follow one arrow at a time. Explain whether it represents data flow, control or a dependency. Hide the reference and reproduce it on [[W07D4 - Storage performance.excalidraw|your drawing]]. Mark the first affected component if one connection fails.
+
+**VVF 9 focus.** Use the named 9.x product for live administration. With base vSphere 8 use the worked dataset and record the result as simulated.
+
+**Reading** · [Broadcom exam guide](https://docs.broadcom.com/docs/vmware-vsphere-foundation-administrator-exam-guide) · [Vendor reference or worked support case](https://knowledge.broadcom.com/external/article/420266/resync-is-not-progressing-on-vsan-cluste.html) · [[Blueprint evidence map]]
 
 ## Continue
 

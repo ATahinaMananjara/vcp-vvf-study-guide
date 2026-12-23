@@ -1,6 +1,7 @@
 ---
 course: VCP-VVF
 session: 12
+hours: 3
 week: 3
 day: 2
 done: false
@@ -10,12 +11,14 @@ revisit: false
 
 # Quorum and rack failures
 
-Week 3 · Day 2 · 20 min lesson + 40 min practice · Objectives 2.3
+Week 3 · Day 2 · 3 hours · Objectives 2.3
 
 > [!info] Lab setup
 > Feature lab • Requires the relevant vSAN or Supervisor infrastructure for live configuration. Use a diagram if absent.
 
-## 5 min · Start with a problem
+## 10 min · Recall and predict
+
+From memory, revisit [[W03D1 - Build a vSAN cluster]], [[W02D4 - iSCSI and multipathing]], [[W01D5 - Templates and encryption]]. Name the constraint that changed each answer. Then attempt the question below.
 
 > [!goal] Exam target
 > Predict accessibility after a failure by counting available votes.
@@ -24,7 +27,7 @@ Week 3 · Day 2 · 20 min lesson + 40 min practice · Objectives 2.3
 
 - [ ] Make a prediction in your own words. If you need a refresher, revisit [[W03D1 - Build a vSAN cluster|Build a vSAN cluster]].
 
-## 15 min · Learn
+## 30 min · Learn
 
 ### What the terms mean
 
@@ -56,6 +59,26 @@ Replicas protect data. Votes establish quorum. A witness can break a tie without
 - In a healthy two-node mirror, loss of the witness alone normally leaves both connected data nodes serving I/O.
 
 - A subsequent partition can remove quorum.
+
+## 20 min · Reference diagram
+
+Availability requires enough data to reconstruct the object and sufficient votes. A witness carries voting metadata. It cannot serve as a replacement data replica. The equal-vote example here is deliberately simplified.
+
+```mermaid
+flowchart TD
+    N0["Data replica A"] --> N1["Vote majority"]
+    N2["Data replica B"] --> N1
+    N3["Witness metadata"] --> N1
+    N1 --> N4{"Two votes and complete data?"}
+    N4 -->|Yes| N5["Object accessible"]
+    N4 -->|No| N6["Object unavailable"]
+```
+
+Follow one arrow at a time. Explain whether it represents data flow, control or a dependency. Hide the reference and reproduce it on [[W03D2 - Quorum and rack failures.excalidraw|your drawing]]. Mark the first affected component if one connection fails.
+
+**vSphere 8 lab.** Use a supported training environment. For unavailable features use the case and label the result simulated.
+
+**Reading** · [Broadcom exam guide](https://docs.broadcom.com/docs/vmware-vsphere-foundation-administrator-exam-guide) · [Vendor reference or worked support case](https://knowledge.broadcom.com/external/article/423188/vsan-object-health-shows-all-objects-in.html) · [[Blueprint evidence map]]
 
 ## Continue
 

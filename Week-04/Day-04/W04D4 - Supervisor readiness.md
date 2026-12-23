@@ -1,6 +1,7 @@
 ---
 course: VCP-VVF
 session: 19
+hours: 3
 week: 4
 day: 4
 done: false
@@ -10,12 +11,14 @@ revisit: false
 
 # Supervisor readiness
 
-Week 4 · Day 4 · 20 min lesson + 40 min practice · Objectives 4.1
+Week 4 · Day 4 · 3 hours · Objectives 4.1 2.5
 
 > [!info] Lab setup
 > Feature lab • Requires the relevant vSAN or Supervisor infrastructure for live configuration. Use a diagram if absent.
 
-## 5 min · Start with a problem
+## 10 min · Recall and predict
+
+From memory, revisit [[W04D3 - Namespace access]], [[W04D1 - Supervisor and VKS]], [[W03D2 - Quorum and rack failures]]. Name the constraint that changed each answer. Then attempt the question below.
 
 > [!goal] Exam target
 > Choose the next prerequisite to verify before enabling Supervisor.
@@ -24,7 +27,7 @@ Week 4 · Day 4 · 20 min lesson + 40 min practice · Objectives 4.1
 
 - [ ] Make a prediction in your own words. If you need a refresher, revisit [[W04D2 - Supervisor network design|Supervisor network design]].
 
-## 15 min · Learn
+## 30 min · Learn
 
 ### What the terms mean
 
@@ -54,6 +57,22 @@ Enabling Supervisor creates infrastructure for its control plane. Validate compu
 - Separate infrastructure readiness from tenant readiness.
 
 - A reachable control plane still needs a healthy network provider, usable storage and namespace assignments before a developer can provision resources.
+
+## 20 min · Reference diagram
+
+Supervisor enablement provisions control-plane infrastructure and connects it to the compute cluster. Appliance readiness, service readiness and tenant access must be demonstrated independently. Exact wizard names depend on release and provider.
+
+```mermaid
+flowchart TD
+    N0["Cluster readiness"] --> N1["Network and storage"] --> N2["Supervisor"] --> N3["API"]
+    N4["Namespace"] --> N5["Consumer test"]
+```
+
+Follow one arrow at a time. Explain whether it represents data flow, control or a dependency. Hide the reference and reproduce it on [[W04D4 - Supervisor readiness.excalidraw|your drawing]]. Mark the first affected component if one connection fails.
+
+**Supervisor lab.** A compatible Supervisor, services, access and networking are required for live work. The workbook supports an offline run.
+
+**Reading** · [Broadcom exam guide](https://docs.broadcom.com/docs/vmware-vsphere-foundation-administrator-exam-guide) · [Vendor reference or worked support case](https://knowledge.broadcom.com/external/article/444814/supervisor-activation-fails-due-to-ip-ra.html) · [[Blueprint evidence map]]
 
 ## Continue
 

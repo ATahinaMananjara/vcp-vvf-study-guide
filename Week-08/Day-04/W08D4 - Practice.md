@@ -2,11 +2,27 @@
 
 # Practice · Review 21 to 40
 
-Week 8 · Day 4 · 60 minutes
+Week 8 · Day 4 · 4 hours
 
-## 45 min · Closed notes
+## 135 min · Form B
 
-- [ ] Answer each prompt and mark guesses. Allow 2 minutes 15 seconds per item.
+Open [Exam room](../../Exam%20prep/Exam%20room.html) in a browser and choose **B**, or use [[Form B]] with a timer. The alternatives below are optional remediation. Never add these prompts to the 60 scored questions.
+
+## 15 min · Break
+
+## 45 min · Review
+
+Open [[Key B]] or the browser results. Classify incorrect and guessed choices as terminology, prerequisite, version, procedure or interpretation. Record the lowest objective and first missed decision in [[Exam readiness]].
+
+## 30 min · Repeat a lab
+
+Change one input in the lab linked from your weakest result. Predict the outcome and supply the confirming observation. Use today’s drawing to explain the decision.
+
+## 15 min · Exit review
+
+Choose three relevant prompts below and explain the changed answers. Save the remaining prompts for a later retest.
+
+## Optional recall bank
 
 21. Why might a permitted developer still fail to create a node? (Tenant boundaries)
 
@@ -48,13 +64,7 @@ Week 8 · Day 4 · 60 minutes
 
 40. A team pays $2 per allocated vCPU per day for four vCPUs over five days. Provider cost is $30. Compute the charge and margin. Does low utilization affect either under these assumptions?
 
-## 15 min · Correct and retest
-
-Spend 6 minutes on [[Final B]] and 9 minutes reviewing both sets with [[Exam readiness]].
-
-- [ ] Compare with [[Review answers]]. Record the reason for one miss, then answer again with one changed assumption. Update [[Objective tracker]].
-
-Score ____ / 20 · Uncertain ____ · Retry ____
+Check [[Review answers]]. Additional six-minute case set: [[Final B]].
 
 ## Finish
 

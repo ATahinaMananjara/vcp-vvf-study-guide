@@ -2,7 +2,7 @@
 
 # Week 04 - Supervisor and Kubernetes
 
-Starting ____ · Five hours · Days 6 and 7 off
+Starting ____ · 15 hours · Five 3-hour sessions · Days 6 and 7 off
 
 - **Day 1** [[W04D1 - Supervisor and VKS]] · [[W04D1 - Practice|Practice]] · [[W04D1 - Supervisor and VKS.excalidraw|Draw]]
 - **Day 2** [[W04D2 - Supervisor network design]] · [[W04D2 - Practice|Practice]] · [[W04D2 - Supervisor network design.excalidraw|Draw]]
@@ -21,7 +21,7 @@ SORT day ASC
 
 [[Course progress.base#Week 4|Edit this week's checkboxes]]
 
-## Day 5 reflection · Included in the last hour
+## Day 5 reflection · Included in the final review block
 
 - [ ] Close your notes. A tenant can create nodes but cannot bind a volume. What would you do next? Explain your reasoning.
 

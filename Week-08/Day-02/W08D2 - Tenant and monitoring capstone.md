@@ -1,6 +1,7 @@
 ---
 course: VCP-VVF
 session: 37
+hours: 3
 week: 8
 day: 2
 done: false
@@ -10,12 +11,14 @@ revisit: false
 
 # Tenant and monitoring capstone
 
-Week 8 · Day 2 · 20 min lesson + 40 min practice · Objectives 2.5, 4.1, 4.2, 4.3, 4.4
+Week 8 · Day 2 · 3 hours · Objectives 2.5 4.1 4.2 4.3 4.4
 
 > [!info] Lab setup
 > Supervisor and Operations scenario. Simulate missing components.
 
-## 5 min · Start with a problem
+## 10 min · Recall and predict
+
+From memory, revisit [[W08D1 - Automation and migration]], [[W07D4 - Storage performance]], [[W06D5 - Content packs and dashboards]]. Name the constraint that changed each answer. Then attempt the question below.
 
 > [!goal] Exam target
 > Separate a provisioning failure from a gap in monitoring evidence.
@@ -24,7 +27,7 @@ Week 8 · Day 2 · 20 min lesson + 40 min practice · Objectives 2.5, 4.1, 4.2, 
 
 - [ ] Make a prediction in your own words. If you need a refresher, revisit [[W04D3 - Namespace access|Namespace access]].
 
-## 15 min · Learn
+## 30 min · Learn
 
 ### What the terms mean
 
@@ -60,6 +63,22 @@ Certificate rotation can break trust independently on each collection path.
 - Check the tenant’s image, class, quota and storage first.
 
 - Then verify the collector trust chain and timestamp of the last event before relying on an empty log search.
+
+## 20 min · Reference diagram
+
+A deployment failure and a monitoring gap may coincide. Keep separate hypotheses until the evidence connects them. A useful incident report includes time, observed scope, decision, expected recovery signal and a check that unrelated access remains restricted.
+
+```mermaid
+flowchart TD
+    N0["Tenant"] --> N1["Namespace"] --> N2["Image and class"] --> N3["Workload"]
+    N4["Source"] --> N5["Collector trust"] --> N6["Search"]
+```
+
+Follow one arrow at a time. Explain whether it represents data flow, control or a dependency. Hide the reference and reproduce it on [[W08D2 - Tenant and monitoring capstone.excalidraw|your drawing]]. Mark the first affected component if one connection fails.
+
+**Mixed lab.** vSphere 8 supports the inventory checks. Use the workbook for missing Supervisor, monitoring or Orchestrator infrastructure.
+
+**Reading** · [Broadcom exam guide](https://docs.broadcom.com/docs/vmware-vsphere-foundation-administrator-exam-guide) · [Vendor reference or worked support case](https://knowledge.broadcom.com/external/article/435635) · [[Blueprint evidence map]]
 
 ## Continue
 

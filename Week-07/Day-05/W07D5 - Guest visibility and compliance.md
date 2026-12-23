@@ -1,6 +1,7 @@
 ---
 course: VCP-VVF
 session: 35
+hours: 3
 week: 7
 day: 5
 done: false
@@ -10,12 +11,14 @@ revisit: false
 
 # Guest visibility and compliance
 
-Week 7 · Day 5 · 20 min lesson + 40 min practice · Objectives 4.3
+Week 7 · Day 5 · 3 hours · Objectives 4.3
 
 > [!info] Lab setup
 > VCF Operations / Logs or Orchestrator required for live practice. Use the scenario worksheet below if absent.
 
-## 5 min · Start with a problem
+## 10 min · Recall and predict
+
+From memory, revisit [[W07D4 - Storage performance]], [[W07D2 - Policies and thresholds]], [[W06D3 - Correlate metrics and logs]]. Name the constraint that changed each answer. Then attempt the question below.
 
 > [!goal] Exam target
 > Determine whether application and compliance evidence is sufficiently current.
@@ -24,7 +27,7 @@ Week 7 · Day 5 · 20 min lesson + 40 min practice · Objectives 4.3
 
 - [ ] Make a prediction in your own words. If you need a refresher, revisit [[W06D1 - Analytics architecture|Analytics architecture]].
 
-## 15 min · Learn
+## 30 min · Learn
 
 ### What the terms mean
 
@@ -62,6 +65,22 @@ A compliance assessment evaluates objects against controls. A finding needs scop
 - Missing telemetry is an unknown measurement.
 
 - A compliance finding also needs reliable current evidence.
+
+## 20 min · Reference diagram
+
+A discovered process confirms presence at observation time. An application metric measures behavior. A benchmark defines controls. A control result needs an applicable product build, collection freshness, evidence and a recorded exception process.
+
+```mermaid
+flowchart TD
+    N0["Guest"] --> N1["Discovery"] --> N2["Service relationship"] --> N3["Application metric"]
+    N4["Benchmark"] --> N5["Control"] --> N6["Finding"] --> N7["Reassessment"]
+```
+
+Follow one arrow at a time. Explain whether it represents data flow, control or a dependency. Hide the reference and reproduce it on [[W07D5 - Guest visibility and compliance.excalidraw|your drawing]]. Mark the first affected component if one connection fails.
+
+**VVF 9 focus.** Use the named 9.x product for live administration. With base vSphere 8 use the worked dataset and record the result as simulated.
+
+**Reading** · [Broadcom exam guide](https://docs.broadcom.com/docs/vmware-vsphere-foundation-administrator-exam-guide) · [Vendor reference or worked support case](https://knowledge.broadcom.com/external/article/453997/service-discovery-failing-for-builtin-an.html) · [[Blueprint evidence map]]
 
 ## Continue
 

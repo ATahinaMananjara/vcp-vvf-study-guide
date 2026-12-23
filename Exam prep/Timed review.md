@@ -1,11 +1,11 @@
 # Timed review
 
-[[Start Here]] · [[Review answers]]
+[[Exam readiness]] · [Launch offline exam room](Exam%20room.html)
 
-Three 60-minute sessions. Each includes 45 minutes for 20 short answers and 15 minutes for corrections. These original prompts revisit lesson scenarios. The separate 100-question scenario bank is indexed in [[Practice test coverage]].
+| Week 8 | Form | After submission |
+|---|---|---|
+| Day 3 | [[Form A]] | [[Key A]] |
+| Day 4 | [[Form B]] | [[Key B]] |
+| Day 5 | [[Form C]] | [[Key C]] |
 
-[[W08D3 - Review 1 to 20]]
-
-[[W08D4 - Review 21 to 40]]
-
-[[W08D5 - Review 41 to 60]]
+Each form contains 60 original practice items. Set aside 135 minutes plus 105 minutes for the break and review. Prefer the standalone browser file for automatic scoring. In Obsidian use the form link for manual practice. The 60 older short-answer prompts are optional correction material inside the three practice notes. [[Review answers]] is their key only.

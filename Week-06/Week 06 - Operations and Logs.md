@@ -2,7 +2,7 @@
 
 # Week 06 - Operations and Logs
 
-Starting ____ · Five hours · Days 6 and 7 off
+Starting ____ · 15 hours · Five 3-hour sessions · Days 6 and 7 off
 
 - **Day 1** [[W06D1 - Analytics architecture]] · [[W06D1 - Practice|Practice]] · [[W06D1 - Analytics architecture.excalidraw|Draw]]
 - **Day 2** [[W06D2 - Centralized logs]] · [[W06D2 - Practice|Practice]] · [[W06D2 - Centralized logs.excalidraw|Draw]]
@@ -21,7 +21,7 @@ SORT day ASC
 
 [[Course progress.base#Week 6|Edit this week's checkboxes]]
 
-## Day 5 reflection · Included in the last hour
+## Day 5 reflection · Included in the final review block
 
 - [ ] Close your notes. Logs spike across every host at the same time. What would you do next? Explain your reasoning.
 

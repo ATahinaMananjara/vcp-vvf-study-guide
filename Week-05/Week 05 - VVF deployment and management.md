@@ -2,7 +2,7 @@
 
 # Week 05 - VVF deployment and management
 
-Starting ____ · Five hours · Days 6 and 7 off
+Starting ____ · 15 hours · Five 3-hour sessions · Days 6 and 7 off
 
 - **Day 1** [[W05D1 - VVF deployment]] · [[W05D1 - Practice|Practice]] · [[W05D1 - VVF deployment.excalidraw|Draw]]
 - **Day 2** [[W05D2 - Identity and authorization]] · [[W05D2 - Practice|Practice]] · [[W05D2 - Identity and authorization.excalidraw|Draw]]
@@ -21,7 +21,7 @@ SORT day ASC
 
 [[Course progress.base#Week 5|Edit this week's checkboxes]]
 
-## Day 5 reflection · Included in the last hour
+## Day 5 reflection · Included in the final review block
 
 - [ ] Close your notes. A user needs inventory visibility without power rights. What would you do next? Explain your reasoning.
 

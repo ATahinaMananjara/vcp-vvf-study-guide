@@ -1,6 +1,7 @@
 ---
 course: VCP-VVF
 session: 1
+hours: 3
 week: 1
 day: 1
 done: false
@@ -10,12 +11,14 @@ revisit: false
 
 # How one server runs two operating systems
 
-Week 1 · Day 1 · 20 min lesson + 40 min practice · Objectives 2.1, 2.2
+Week 1 · Day 1 · 3 hours · Objectives 2.1 2.2
 
 > [!info] Lab setup
 > Start with a browser and a sheet of paper. You can follow the example even if you haven’t installed anything yet.
 
-## 5 min · Start with a problem
+## 10 min · Recall and predict
+
+Start with your own description of a physical host. Then attempt the question below.
 
 > [!goal] Exam target
 > Distinguish the component that runs guests from the one that manages many hosts. Use the failure described in the question to choose between ESXi and vCenter.
@@ -24,7 +27,7 @@ A small business has one physical server. It needs a Windows application for pay
 
 - [ ] Predict what would happen if payroll needed a restart during business hours. Would the website have to go down too? Save your guess.
 
-## 15 min · Learn
+## 30 min · Learn
 
 ### What makes a computer a server?
 
@@ -76,6 +79,22 @@ An **appliance** is software delivered with its operating system already configu
 - **Stage 2** configures services, time and Single Sign-On (SSO), which lets related services trust a shared login.
 
 If vCenter stops, ESXi still runs the guests. Central management is unavailable. If the physical host stops, every VM running there stops, including vCenter if it lives there. Later you’ll learn how another host can restart them.
+
+## 20 min · Reference diagram
+
+An installation target is where software is written. A boot device starts the host. A datastore holds VM files. Confusing these roles can erase a working machine. A management address lets the administrator reach ESXi independently of the guest networks.
+
+```mermaid
+flowchart TD
+    N0["Hardware"] --> N1["ESXi"] --> N2["VM"] --> N3["Guest OS"] --> N4["Application"]
+    N5["vCenter"] --> N1["ESXi"]
+```
+
+Follow one arrow at a time. Explain whether it represents data flow, control or a dependency. Hide the reference and reproduce it on [[W01D1 - Host and appliance.excalidraw|your drawing]]. Mark the first affected component if one connection fails.
+
+**vSphere 8 lab.** Use a supported training environment. For unavailable features use the case and label the result simulated.
+
+**Reading** · [Broadcom exam guide](https://docs.broadcom.com/docs/vmware-vsphere-foundation-administrator-exam-guide) · [Vendor reference or worked support case](https://blogs.vmware.com/cloud-foundation/2025/06/17/now-available-vmware-vsphere-foundation-9-0/) · [[Blueprint evidence map]]
 
 ## Continue
 

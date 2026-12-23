@@ -1,6 +1,6 @@
 # VCP-VVF Administrator study guide
 
-Prepare for **VMware vSphere Foundation 9.0 Administrator (2V0-16.25)** with an eight-week Obsidian course. Study one hour a day, five days a week. The first lesson starts with a question about running Windows and Linux on a single physical server.
+Prepare for **VMware vSphere Foundation 9.0 Administrator (2V0-16.25)** with an eight-week Obsidian course. Study five days per week for **123 hours** across 37 three-hour study sessions and three four-hour exam sessions. The first lesson starts with a question about running Windows and Linux on a single physical server.
 
 [First lesson](Week-01/Day-01/W01D1%20-%20Host%20and%20appliance.md) · [Study dashboard](Study%20dashboard.md) · [Official exam guide](https://docs.broadcom.com/docs/vmware-vsphere-foundation-administrator-exam-guide) · [Broadcom certification page](https://www.broadcom.com/support/education/vmware/certification/vcp-vvf-administrator)
 
@@ -42,7 +42,9 @@ Use an isolated ESXi 8 and vCenter 8 lab for the core exercises. Some exercises 
 
 ## How to study
 
-During each of the 37 teaching sessions, spend five minutes predicting an outcome, 15 learning how it works, 25 practicing, ten explaining your answers and five recording evidence. Keep a diagram, observation or calculation. On a later attempt, change one assumption and explain whether your decision changes.
+Each teaching day combines 10 minutes of retrieval, 30 of fundamentals, 20 of diagram work, 60 of guided practice, 30 of independent application, 20 of questions and 10 of evidence tracking. Use the supplied cases when the relevant services are unavailable. Label simulated results separately from live administration.
+
+[Detailed blueprint map](Resources/Blueprint%20evidence%20map.md) · [Infrastructure fieldwork](Resources/Infrastructure%20fieldwork.md) · [Kubernetes workshop](Resources/Kubernetes%20workshop.md) · [VVF 9 workbook](Resources/VVF%209%20field%20workbook.md) · [Operations dataset lab](Resources/Operations%20workbook.md)
 
 | Week | Focus | Decision to practice |
 |---|---|---|
@@ -55,7 +57,7 @@ During each of the 37 teaching sessions, spend five minutes predicting an outcom
 | 7 | Monitoring and capacity | Which measurement supports the decision? |
 | 8 | Automation and exam review | What should happen next in a mixed scenario? |
 
-The [practice bank](Exam%20prep/Practice%20bank.md) contains 100 original short-answer scenarios with explanations. The last three sessions use 60 timed prompts and nine additional scenarios. Use the [readiness guide](Exam%20prep/Exam%20readiness.md) to identify gaps. These exercises are independent study materials. They do not reproduce the certification exam or predict a passing score.
+The [practice bank](Exam%20prep/Practice%20bank.md) contains 100 original short-answer scenarios with explanations. The [incident workshop](Exam%20prep/Incident%20workshop.md) adds 50 cases with four linked decisions each. The last three days each include a 60-item, 135-minute practice exam with a break and structured corrections. Download the repository and open [Exam room.html](Exam%20prep/Exam%20room.html) locally for automatic scoring by objective. The forms share concept groups. Markdown versions, 60 short-answer retests and nine additional scenarios are included. Use [the recall deck](Exam%20prep/Retrieval%20deck.md) or import the [240-card Anki file](Exam%20prep/VVF%20recall.tsv). Use the [readiness guide](Exam%20prep/Exam%20readiness.md) to identify gaps. These exercises are independent study materials. They do not reproduce the certification exam or predict a passing score.
 
 ## Sources and corrections
 

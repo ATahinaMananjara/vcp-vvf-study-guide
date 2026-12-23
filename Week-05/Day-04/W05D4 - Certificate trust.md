@@ -1,6 +1,7 @@
 ---
 course: VCP-VVF
 session: 24
+hours: 3
 week: 5
 day: 4
 done: false
@@ -10,12 +11,14 @@ revisit: false
 
 # Certificate trust
 
-Week 5 · Day 4 · 20 min lesson + 40 min practice · Objectives 4.2
+Week 5 · Day 4 · 3 hours · Objectives 4.2
 
 > [!info] Lab setup
 > vSphere 8 • Use your lab inventory or model missing resources.
 
-## 5 min · Start with a problem
+## 10 min · Recall and predict
+
+From memory, revisit [[W05D3 - Licensing and appliance protection]], [[W05D1 - VVF deployment]], [[W04D2 - Supervisor network design]]. Name the constraint that changed each answer. Then attempt the question below.
 
 > [!goal] Exam target
 > Identify which trust relationship changed after certificate replacement.
@@ -24,7 +27,7 @@ Week 5 · Day 4 · 20 min lesson + 40 min practice · Objectives 4.2
 
 - [ ] Make a prediction in your own words. If you need a refresher, revisit [[W05D2 - Identity and authorization|Identity and authorization]].
 
-## 15 min · Learn
+## 30 min · Learn
 
 ### What the terms mean
 
@@ -58,6 +61,22 @@ A certificate binds identity to a public key. Clients check the issuer chain, va
 - Replacing only the machine SSL certificate changes endpoint trust without making VMCA a subordinate CA.
 
 - Treat subordinate mode as a design scenario subject to PKI approval.
+
+## 20 min · Reference diagram
+
+A trust store contains accepted issuers. The server presents its certificate and required intermediates. A client checks the intended identity, validity and trust chain. A pinned endpoint may need explicit reapproval even with an otherwise valid chain.
+
+```mermaid
+flowchart TD
+    N0["Root CA"] --> N1["Issuer"] --> N2["Machine SSL certificate"]
+    N3["Collector"] --> N4["Validated endpoint"]
+```
+
+Follow one arrow at a time. Explain whether it represents data flow, control or a dependency. Hide the reference and reproduce it on [[W05D4 - Certificate trust.excalidraw|your drawing]]. Mark the first affected component if one connection fails.
+
+**Version boundary.** Practice the transferable steps on vSphere 8. Check the linked reading and the VVF 9 workflow before assuming a menu, license or lifecycle path is identical.
+
+**Reading** · [Broadcom exam guide](https://docs.broadcom.com/docs/vmware-vsphere-foundation-administrator-exam-guide) · [Vendor reference or worked support case](https://knowledge.broadcom.com/external/article/340180/virtual-volumes-and-vmware-certificate-a.html) · [[Blueprint evidence map]]
 
 ## Continue
 

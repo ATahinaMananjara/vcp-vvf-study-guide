@@ -1,6 +1,7 @@
 ---
 course: VCP-VVF
 session: 2
+hours: 3
 week: 1
 day: 2
 done: false
@@ -10,12 +11,14 @@ revisit: false
 
 # Placement and resource controls
 
-Week 1 · Day 2 · 20 min lesson + 40 min practice · Objectives 2.2
+Week 1 · Day 2 · 3 hours · Objectives 2.2
 
 > [!info] Lab setup
 > vSphere 8 • Use your lab inventory or model missing resources.
 
-## 5 min · Start with a problem
+## 10 min · Recall and predict
+
+From memory, revisit [[W01D1 - Host and appliance]]. Name the constraint that changed each answer. Then attempt the question below.
 
 > [!goal] Exam target
 > Decide whether a scenario calls for failover capacity, workload placement or a resource limit.
@@ -24,7 +27,7 @@ Week 1 · Day 2 · 20 min lesson + 40 min practice · Objectives 2.2
 
 - [ ] Make a prediction in your own words. If you need a refresher, revisit [[W01D1 - Host and appliance|Host and appliance]].
 
-## 15 min · Learn
+## 30 min · Learn
 
 ### What the terms mean
 
@@ -62,6 +65,22 @@ HA restarts affected guests after failure. DRS recommends or performs placement 
 - A per-VM Disabled override prevents automatic DRS moves.
 
 - Check explicit rules and capacity separately.
+
+## 20 min · Reference diagram
+
+A restart must satisfy reservations and VM overhead on an eligible surviving host. Aggregate spare memory is necessary but placement rules and large individual VMs can still block recovery. HA admission policies reserve capacity using different calculations.
+
+```mermaid
+flowchart TD
+    N0["Cluster"] --> N1["Resource pool"] --> N2["VM"]
+    N3["HA admission control"] --> N0["Cluster"]
+```
+
+Follow one arrow at a time. Explain whether it represents data flow, control or a dependency. Hide the reference and reproduce it on [[W01D2 - Placement and resource controls.excalidraw|your drawing]]. Mark the first affected component if one connection fails.
+
+**vSphere 8 lab.** Use a supported training environment. For unavailable features use the case and label the result simulated.
+
+**Reading** · [Broadcom exam guide](https://docs.broadcom.com/docs/vmware-vsphere-foundation-administrator-exam-guide) · [Vendor reference or worked support case](https://knowledge.broadcom.com/external/article/427723/how-vsphere-ha-respects-affinity-rules-w.html) · [[Blueprint evidence map]]
 
 ## Continue
 
