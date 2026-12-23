@@ -1,0 +1,101 @@
+filters:
+  and:
+    - 'file.inFolder("Lessons")'
+    - 'file.ext == "md"'
+    - 'course == "VCP-VVF"'
+properties:
+  note.done:
+    displayName: Complete
+  note.revisit:
+    displayName: Revisit
+  note.week:
+    displayName: Week
+  note.day:
+    displayName: Day
+  note.session:
+    displayName: Session
+views:
+  - type: table
+    name: "Up next"
+    filters: 'done == false'
+    limit: 5
+    order: [file.name, note.done, note.revisit, note.session]
+    sort:
+      - property: note.session
+        direction: ASC
+  - type: table
+    name: "Review queue"
+    filters: 'revisit == true'
+    order: [file.name, note.done, note.revisit, note.session]
+    sort:
+      - property: note.session
+        direction: ASC
+  - type: table
+    name: "Completed"
+    filters: 'done == true'
+    order: [file.name, note.done, note.revisit, note.session]
+    sort:
+      - property: note.session
+        direction: ASC
+  - type: table
+    name: "All sessions"
+    order: [file.name, note.done, note.revisit, note.session]
+    sort:
+      - property: note.session
+        direction: ASC
+  - type: table
+    name: "Week 1"
+    filters: 'week == 1'
+    order: [file.name, note.done, note.revisit, note.session]
+    sort:
+      - property: note.session
+        direction: ASC
+  - type: table
+    name: "Week 2"
+    filters: 'week == 2'
+    order: [file.name, note.done, note.revisit, note.session]
+    sort:
+      - property: note.session
+        direction: ASC
+  - type: table
+    name: "Week 3"
+    filters: 'week == 3'
+    order: [file.name, note.done, note.revisit, note.session]
+    sort:
+      - property: note.session
+        direction: ASC
+  - type: table
+    name: "Week 4"
+    filters: 'week == 4'
+    order: [file.name, note.done, note.revisit, note.session]
+    sort:
+      - property: note.session
+        direction: ASC
+  - type: table
+    name: "Week 5"
+    filters: 'week == 5'
+    order: [file.name, note.done, note.revisit, note.session]
+    sort:
+      - property: note.session
+        direction: ASC
+  - type: table
+    name: "Week 6"
+    filters: 'week == 6'
+    order: [file.name, note.done, note.revisit, note.session]
+    sort:
+      - property: note.session
+        direction: ASC
+  - type: table
+    name: "Week 7"
+    filters: 'week == 7'
+    order: [file.name, note.done, note.revisit, note.session]
+    sort:
+      - property: note.session
+        direction: ASC
+  - type: table
+    name: "Week 8"
+    filters: 'week == 8'
+    order: [file.name, note.done, note.revisit, note.session]
+    sort:
+      - property: note.session
+        direction: ASC

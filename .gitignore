@@ -1,0 +1,11 @@
+.obsidian/
+.trash/
+.DS_Store
+Thumbs.db
+*.pdf
+*.txt
+*.zip
+*.log
+.env*
+Private/
+Evidence/
