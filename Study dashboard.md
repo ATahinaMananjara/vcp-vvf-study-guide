@@ -12,6 +12,12 @@
 
 [[Blueprint evidence map]] · [[Retrieval deck]] · [[Incident workshop]] · [[Exam readiness]]
 
+## Quick references
+
+- [[Exam Defaults and Limits]]
+- [[ESXCLI and Troubleshooting Commands]]
+- [[vSphere 8 vs vSphere 9 Differences]]
+
 ## Progress by week
 
 Update **done** and **revisit** in lesson Properties or the [[Course progress.base|editable tracker]]. 37 study sessions × 3 hours plus three assessment sessions × 4 hours. Clear **revisit** once you can explain the decision without notes.
